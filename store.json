@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-11-28T23:22:12.298Z",
+ "updated": "2026-11-29T06:31:01.408Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -4790,7 +4790,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 1765,
+   "installs": 1766,
    "updated": "2026-11-22T21:44:04Z",
    "langs": [
     "fr",
@@ -4815,7 +4815,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 1309,
+   "installs": 1310,
    "updated": "2026-11-22T19:18:21Z",
    "langs": [
     "fr",
@@ -4940,7 +4940,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1306,
+   "installs": 1307,
    "updated": "2026-11-22T19:19:19Z",
    "langs": [
     "fr",
