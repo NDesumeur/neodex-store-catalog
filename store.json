@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-11-30T14:25:41.301Z",
+ "updated": "2026-11-30T16:25:32.988Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -665,7 +665,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 64,
+   "installs": 65,
    "updated": "2026-11-24T16:14:39Z",
    "langs": [
     "fr",
@@ -790,7 +790,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 26,
+   "installs": 27,
    "updated": "2026-11-25T17:21:27Z",
    "langs": [
     "fr",
@@ -1165,7 +1165,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1783,
+   "installs": 1800,
    "updated": "2026-11-22T19:21:22Z",
    "langs": [
     "fr",
@@ -1190,7 +1190,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1863,
+   "installs": 1880,
    "updated": "2026-11-22T19:21:08Z",
    "langs": [
     "fr",
@@ -1215,7 +1215,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1708,
+   "installs": 1723,
    "updated": "2026-11-22T19:22:23Z",
    "langs": [
     "fr",
@@ -1240,7 +1240,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1717,
+   "installs": 1732,
    "updated": "2026-11-22T19:23:33Z",
    "langs": [
     "fr",
@@ -1265,7 +1265,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1713,
+   "installs": 1728,
    "updated": "2026-11-22T19:22:53Z",
    "langs": [
     "fr",
@@ -1290,7 +1290,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1710,
+   "installs": 1725,
    "updated": "2026-11-22T19:22:58Z",
    "langs": [
     "fr",
@@ -1315,7 +1315,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2196,
+   "installs": 2214,
    "updated": "2026-11-22T19:20:40Z",
    "langs": [
     "fr",
@@ -1340,7 +1340,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1714,
+   "installs": 1730,
    "updated": "2026-11-22T19:22:43Z",
    "langs": [
     "fr",
@@ -1365,7 +1365,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1892,
+   "installs": 1909,
    "updated": "2026-11-22T19:21:02Z",
    "langs": [
     "fr",
@@ -1390,7 +1390,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1726,
+   "installs": 1742,
    "updated": "2026-11-22T19:21:58Z",
    "langs": [
     "fr",
@@ -1415,7 +1415,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1737,
+   "installs": 1753,
    "updated": "2026-11-22T19:21:42Z",
    "langs": [
     "fr",
@@ -1440,7 +1440,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1716,
+   "installs": 1731,
    "updated": "2026-11-22T19:23:23Z",
    "langs": [
     "fr",
@@ -1465,7 +1465,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2075,
+   "installs": 2093,
    "updated": "2026-11-22T19:20:46Z",
    "langs": [
     "fr",
@@ -1490,7 +1490,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1708,
+   "installs": 1723,
    "updated": "2026-11-22T19:22:33Z",
    "langs": [
     "fr",
@@ -1515,7 +1515,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1715,
+   "installs": 1730,
    "updated": "2026-11-22T19:23:19Z",
    "langs": [
     "fr",
@@ -1540,7 +1540,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1751,
+   "installs": 1767,
    "updated": "2026-11-22T19:21:37Z",
    "langs": [
     "fr",
@@ -1565,7 +1565,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1708,
+   "installs": 1723,
    "updated": "2026-11-22T19:22:18Z",
    "langs": [
     "fr",
@@ -1590,7 +1590,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1718,
+   "installs": 1733,
    "updated": "2026-11-22T19:23:38Z",
    "langs": [
     "fr",
@@ -1615,7 +1615,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1709,
+   "installs": 1724,
    "updated": "2026-11-22T19:23:09Z",
    "langs": [
     "fr",
@@ -1640,7 +1640,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1709,
+   "installs": 1724,
    "updated": "2026-11-22T19:23:03Z",
    "langs": [
     "fr",
@@ -1665,7 +1665,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1921,
+   "installs": 1938,
    "updated": "2026-11-22T19:20:57Z",
    "langs": [
     "fr",
@@ -1690,7 +1690,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1953,
+   "installs": 1970,
    "updated": "2026-11-22T19:20:52Z",
    "langs": [
     "fr",
@@ -1715,7 +1715,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1708,
+   "installs": 1723,
    "updated": "2026-11-22T19:22:28Z",
    "langs": [
     "fr",
@@ -1740,7 +1740,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1766,
+   "installs": 1782,
    "updated": "2026-11-22T19:21:27Z",
    "langs": [
     "fr",
@@ -1765,7 +1765,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1725,
+   "installs": 1740,
    "updated": "2026-11-22T19:22:03Z",
    "langs": [
     "fr",
@@ -1790,7 +1790,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1723,
+   "installs": 1738,
    "updated": "2026-11-22T19:22:08Z",
    "langs": [
     "fr",
@@ -1815,7 +1815,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1707,
+   "installs": 1722,
    "updated": "2026-11-22T19:22:48Z",
    "langs": [
     "fr",
@@ -1840,7 +1840,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1762,
+   "installs": 1778,
    "updated": "2026-11-22T19:21:32Z",
    "langs": [
     "fr",
@@ -1865,7 +1865,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1820,
+   "installs": 1837,
    "updated": "2026-11-22T19:21:13Z",
    "langs": [
     "fr",
@@ -1890,7 +1890,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1721,
+   "installs": 1736,
    "updated": "2026-11-22T19:22:13Z",
    "langs": [
     "fr",
@@ -1915,7 +1915,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1733,
+   "installs": 1749,
    "updated": "2026-11-22T19:21:52Z",
    "langs": [
     "fr",
@@ -1940,7 +1940,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2223,
+   "installs": 2241,
    "updated": "2026-11-22T19:20:35Z",
    "langs": [
     "fr",
@@ -1965,7 +1965,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1708,
+   "installs": 1723,
    "updated": "2026-11-22T19:22:38Z",
    "langs": [
     "fr",
@@ -1990,7 +1990,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1729,
+   "installs": 1745,
    "updated": "2026-11-22T19:21:47Z",
    "langs": [
     "fr",
@@ -2015,7 +2015,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1716,
+   "installs": 1731,
    "updated": "2026-11-22T19:23:28Z",
    "langs": [
     "fr",
@@ -2040,7 +2040,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1709,
+   "installs": 1724,
    "updated": "2026-11-22T19:23:14Z",
    "langs": [
     "fr",
@@ -2065,7 +2065,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1797,
+   "installs": 1813,
    "updated": "2026-11-22T19:21:17Z",
    "langs": [
     "fr",
@@ -2265,7 +2265,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 30,
    "updated": "2026-11-25T17:22:38Z",
    "langs": [
     "fr",
@@ -2340,7 +2340,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 42,
+   "installs": 43,
    "updated": "2026-11-19T23:35:53Z",
    "langs": [
     "fr",
@@ -2790,7 +2790,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 60,
+   "installs": 61,
    "updated": "2026-11-24T16:14:32Z",
    "langs": [
     "fr",
@@ -2815,7 +2815,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 31,
+   "installs": 32,
    "updated": "2026-11-25T17:24:06Z",
    "langs": [
     "fr",
@@ -2840,7 +2840,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 321,
+   "installs": 322,
    "updated": "2026-11-24T16:14:12Z",
    "langs": [
     "fr",
@@ -3065,7 +3065,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 288,
+   "installs": 289,
    "updated": "2026-11-25T17:24:46Z",
    "langs": [
     "fr",
@@ -3365,7 +3365,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 63,
+   "installs": 64,
    "updated": "2026-11-19T23:35:42Z",
    "langs": [
     "fr",
@@ -3440,7 +3440,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 76,
+   "installs": 77,
    "updated": "2026-11-25T17:25:44Z",
    "langs": [
     "fr",
@@ -3665,7 +3665,7 @@
    "category": "Bureautique",
    "approved": true,
    "stars": 1,
-   "installs": 48,
+   "installs": 49,
    "updated": "2026-11-24T16:13:11Z",
    "langs": [
     "fr",
@@ -4040,7 +4040,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 129,
+   "installs": 130,
    "updated": "2026-11-25T17:27:00Z",
    "langs": [
     "fr",
@@ -4165,7 +4165,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 31,
    "updated": "2026-11-25T17:27:20Z",
    "langs": [
     "fr",
@@ -4765,7 +4765,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:19:13Z",
    "langs": [
     "fr",
@@ -4790,7 +4790,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 2292,
+   "installs": 2310,
    "updated": "2026-11-22T21:44:04Z",
    "langs": [
     "fr",
@@ -4815,7 +4815,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 1713,
+   "installs": 1728,
    "updated": "2026-11-22T19:18:21Z",
    "langs": [
     "fr",
@@ -4840,7 +4840,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:19:29Z",
    "langs": [
     "fr",
@@ -4865,7 +4865,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1701,
+   "installs": 1716,
    "updated": "2026-11-22T19:19:34Z",
    "langs": [
     "fr",
@@ -4890,7 +4890,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1700,
+   "installs": 1715,
    "updated": "2026-11-22T19:20:19Z",
    "langs": [
     "fr",
@@ -4915,7 +4915,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1705,
+   "installs": 1720,
    "updated": "2026-11-22T19:20:30Z",
    "langs": [
     "fr",
@@ -4940,7 +4940,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1706,
+   "installs": 1721,
    "updated": "2026-11-22T19:19:19Z",
    "langs": [
     "fr",
@@ -4965,7 +4965,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1700,
+   "installs": 1715,
    "updated": "2026-11-22T19:19:24Z",
    "langs": [
     "fr",
@@ -4990,7 +4990,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1699,
+   "installs": 1714,
    "updated": "2026-11-22T19:19:49Z",
    "langs": [
     "fr",
@@ -5015,7 +5015,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:18:48Z",
    "langs": [
     "fr",
@@ -5040,7 +5040,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1707,
+   "installs": 1722,
    "updated": "2026-11-22T19:19:59Z",
    "langs": [
     "fr",
@@ -5065,7 +5065,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1704,
+   "installs": 1719,
    "updated": "2026-11-22T19:20:04Z",
    "langs": [
     "fr",
@@ -5090,7 +5090,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1706,
+   "installs": 1721,
    "updated": "2026-11-22T19:20:09Z",
    "langs": [
     "fr",
@@ -5115,7 +5115,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1702,
+   "installs": 1717,
    "updated": "2026-11-22T19:19:44Z",
    "langs": [
     "fr",
@@ -5140,7 +5140,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:19:03Z",
    "langs": [
     "fr",
@@ -5165,7 +5165,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1705,
+   "installs": 1720,
    "updated": "2026-11-22T19:20:14Z",
    "langs": [
     "fr",
@@ -5190,7 +5190,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:18:58Z",
    "langs": [
     "fr",
@@ -5215,7 +5215,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1704,
+   "installs": 1719,
    "updated": "2026-11-22T19:18:37Z",
    "langs": [
     "fr",
@@ -5240,7 +5240,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:19:08Z",
    "langs": [
     "fr",
@@ -5265,7 +5265,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1703,
+   "installs": 1718,
    "updated": "2026-11-22T19:19:54Z",
    "langs": [
     "fr",
@@ -5290,7 +5290,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1706,
+   "installs": 1721,
    "updated": "2026-11-22T19:20:24Z",
    "langs": [
     "fr",
@@ -5315,7 +5315,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1697,
+   "installs": 1712,
    "updated": "2026-11-22T19:18:42Z",
    "langs": [
     "fr",
@@ -5340,7 +5340,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1706,
+   "installs": 1721,
    "updated": "2026-11-22T19:18:32Z",
    "langs": [
     "fr",
@@ -5365,7 +5365,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1698,
+   "installs": 1713,
    "updated": "2026-11-22T19:19:39Z",
    "langs": [
     "fr",
@@ -5390,7 +5390,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1697,
+   "installs": 1712,
    "updated": "2026-11-22T19:18:53Z",
    "langs": [
     "fr",
@@ -5490,7 +5490,7 @@
    "category": "Voyage",
    "approved": true,
    "stars": 1,
-   "installs": 66,
+   "installs": 67,
    "updated": "2026-11-24T16:16:19Z",
    "langs": [
     "fr",
@@ -5615,7 +5615,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 58,
+   "installs": 59,
    "updated": "2026-11-24T16:14:51Z",
    "langs": [
     "fr",
