@@ -42,7 +42,8 @@ async function build() {
     if (!m || typeof m.id !== 'string') return;
     const en = json(await raw(r.full_name, 'locales/en.json')), a = approved.get(m.id);
     const rels = await all('/repos/' + r.full_name + '/releases?per_page=100').catch(() => []);
-    const installs = rels.reduce((n, rel) => n + (rel.assets || []).filter(x => /\.zip$/i.test(x.name)).reduce((s, x) => s + (x.download_count || 0), 0), 0);
+    // les installations : la version la plus téléchargée, pas la somme (chaque mise à jour retéléchargerait le zip et compterait la même personne plusieurs fois)
+    const installs = rels.reduce((n, rel) => Math.max(n, (rel.assets || []).filter(x => /\.zip$/i.test(x.name)).reduce((s, x) => s + (x.download_count || 0), 0)), 0);
     const name = String(m.name || r.name), description = String(m.description || r.description || '');
     plugins.push({
       id: m.id, repo: r.full_name, name, description, version: String(m.version || ''), category: m.category || '',
