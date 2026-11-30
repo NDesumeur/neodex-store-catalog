@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updated": "2026-11-25T17:30:20Z",
+  "updated": "2026-11-30T22:17:20Z",
   "topic": "neodex-plugin",
   "plugins": [
     {
@@ -2277,7 +2277,7 @@
       "id": "neodex.orbe",
       "name": "Orbe",
       "repo": "NDesumeur/neodex-plugin-orbe",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "category": "Jeux · Rythme",
       "system": false,
       "type": "app",
@@ -5142,6 +5142,28 @@
       "permissions": [],
       "description": "Des lilas en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9"
+    },
+    {
+      "id": "neodex.fracas",
+      "name": "Fracas",
+      "repo": "NDesumeur/neodex-plugin-fracas",
+      "version": "1.0.0",
+      "category": "Jeux",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "rooms"
+      ],
+      "description": "Jeu de combat à plateformes : 22 combattants dessinés et animés à la main, chacun avec ses 26 coups (attaques, smashs chargés, coups en l'air, 4 spéciaux, prises et projections), 8 couleurs par combattant. Plus on a de pourcentage, plus on vole loin : on gagne en éjectant l'autre de l'arène. Boucliers, esquives, roulades, rebords, chutes amorties, des arènes animées avec musique. Tutoriel en 10 leçons, entraînement, profils de touches. À deux sur le même PC (manettes ou clavier), contre l'ordinateur du niveau 1 au niveau 9, ou en ligne avec un ami dans un salon (connexion directe, sans attente grâce au retour en arrière). 250 succès et des records, 2 tenues spéciales par combattant.",
+      "syncMode": "fusion",
+      "syncInfo": "Seuls tes profils de joueur (nom, touches, perso préféré) voyagent entre tes PC. Succès, records, statistiques et réglages restent sur cet appareil.",
+      "compatibility": [
+        "windows",
+        "linux"
+      ]
     }
   ],
   "revoked": [
