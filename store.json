@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-11-30T21:22:35.725Z",
+ "updated": "2026-11-30T22:24:37.660Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -11,7 +11,7 @@
    "category": "Système",
    "approved": true,
    "stars": 0,
-   "installs": 9,
+   "installs": 5,
    "updated": "2026-11-24T16:15:55Z",
    "langs": [
     "fr",
@@ -36,7 +36,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 0,
-   "installs": 14,
+   "installs": 4,
    "updated": "2026-11-25T17:19:15Z",
    "langs": [
     "fr",
@@ -61,7 +61,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 9,
    "updated": "2026-11-16T04:15:24Z",
    "langs": [
     "fr",
@@ -86,7 +86,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:19:21Z",
    "langs": [
     "fr",
@@ -111,7 +111,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:19:29Z",
    "langs": [
     "fr",
@@ -136,7 +136,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 7,
    "updated": "2026-11-25T17:19:35Z",
    "langs": [
     "fr",
@@ -161,7 +161,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 45,
+   "installs": 11,
    "updated": "2026-11-25T17:19:42Z",
    "langs": [
     "fr",
@@ -186,7 +186,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 51,
+   "installs": 11,
    "updated": "2026-11-25T17:19:48Z",
    "langs": [
     "fr",
@@ -211,7 +211,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 27,
+   "installs": 10,
    "updated": "2026-11-25T17:19:55Z",
    "langs": [
     "fr",
@@ -236,7 +236,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 372,
+   "installs": 162,
    "updated": "2026-11-25T17:20:01Z",
    "langs": [
     "fr",
@@ -269,7 +269,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 49,
+   "installs": 11,
    "updated": "2026-11-25T17:20:07Z",
    "langs": [
     "fr",
@@ -294,7 +294,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 38,
+   "installs": 9,
    "updated": "2026-11-24T16:14:05Z",
    "langs": [
     "fr",
@@ -319,7 +319,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 21,
+   "installs": 9,
    "updated": "2026-11-25T17:20:12Z",
    "langs": [
     "fr",
@@ -344,7 +344,7 @@
    "category": "Jeux",
    "approved": false,
    "stars": 1,
-   "installs": 23,
+   "installs": 11,
    "updated": "2026-11-06T21:21:10Z",
    "langs": [
     "fr"
@@ -365,7 +365,7 @@
    "category": "Création",
    "approved": true,
    "stars": 1,
-   "installs": 494,
+   "installs": 180,
    "updated": "2026-11-22T19:17:51Z",
    "langs": [
     "fr",
@@ -390,7 +390,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 10,
    "updated": "2026-11-25T17:20:18Z",
    "langs": [
     "fr",
@@ -415,7 +415,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 10,
    "updated": "2026-11-25T17:20:24Z",
    "langs": [
     "fr",
@@ -440,7 +440,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 22,
+   "installs": 9,
    "updated": "2026-11-25T17:20:30Z",
    "langs": [
     "fr",
@@ -465,7 +465,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 21,
+   "installs": 9,
    "updated": "2026-11-24T16:12:27Z",
    "langs": [
     "fr",
@@ -490,7 +490,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 9,
    "updated": "2026-11-16T04:24:00Z",
    "langs": [
     "fr",
@@ -515,7 +515,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 49,
+   "installs": 11,
    "updated": "2026-11-25T17:20:36Z",
    "langs": [
     "fr",
@@ -540,7 +540,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 45,
+   "installs": 11,
    "updated": "2026-11-25T17:20:43Z",
    "langs": [
     "fr",
@@ -565,7 +565,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 25,
+   "installs": 10,
    "updated": "2026-11-25T17:20:50Z",
    "langs": [
     "fr",
@@ -590,7 +590,7 @@
    "category": "Finance",
    "approved": true,
    "stars": 1,
-   "installs": 62,
+   "installs": 11,
    "updated": "2026-11-24T16:16:26Z",
    "langs": [
     "fr",
@@ -615,7 +615,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 10,
    "updated": "2026-11-25T17:20:56Z",
    "langs": [
     "fr",
@@ -640,7 +640,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 11,
+   "installs": 3,
    "updated": "2026-11-25T17:21:02Z",
    "langs": [
     "fr",
@@ -665,7 +665,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 65,
+   "installs": 12,
    "updated": "2026-11-24T16:14:39Z",
    "langs": [
     "fr",
@@ -690,7 +690,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 7,
+   "installs": 3,
    "updated": "2026-11-24T16:14:20Z",
    "langs": [
     "fr",
@@ -715,7 +715,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 23,
+   "installs": 9,
    "updated": "2026-11-25T17:21:08Z",
    "langs": [
     "fr",
@@ -740,7 +740,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 278,
+   "installs": 121,
    "updated": "2026-11-25T17:21:14Z",
    "langs": [
     "fr",
@@ -765,7 +765,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 48,
+   "installs": 11,
    "updated": "2026-11-25T17:21:20Z",
    "langs": [
     "fr",
@@ -790,7 +790,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 27,
+   "installs": 9,
    "updated": "2026-11-25T17:21:27Z",
    "langs": [
     "fr",
@@ -815,7 +815,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 7,
    "updated": "2026-11-25T17:21:32Z",
    "langs": [
     "fr",
@@ -840,7 +840,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 19,
+   "installs": 9,
    "updated": "2026-11-25T17:21:39Z",
    "langs": [
     "fr",
@@ -865,7 +865,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 11,
+   "installs": 7,
    "updated": "2026-11-24T16:14:26Z",
    "langs": [
     "fr",
@@ -890,7 +890,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 8,
+   "installs": 3,
    "updated": "2026-11-24T16:15:20Z",
    "langs": [
     "fr",
@@ -915,7 +915,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 9,
    "updated": "2026-11-16T04:30:24Z",
    "langs": [
     "fr",
@@ -940,7 +940,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 22,
+   "installs": 9,
    "updated": "2026-11-24T16:12:41Z",
    "langs": [
     "fr",
@@ -965,7 +965,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 10,
    "updated": "2026-11-25T17:21:44Z",
    "langs": [
     "fr",
@@ -990,7 +990,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 34,
+   "installs": 11,
    "updated": "2026-11-25T17:21:50Z",
    "langs": [
     "fr",
@@ -1015,7 +1015,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 0,
-   "installs": 11,
+   "installs": 3,
    "updated": "2026-11-25T17:21:56Z",
    "langs": [
     "fr",
@@ -1040,7 +1040,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 44,
+   "installs": 11,
    "updated": "2026-11-24T16:14:45Z",
    "langs": [
     "fr",
@@ -1065,7 +1065,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 41,
+   "installs": 11,
    "updated": "2026-11-24T16:13:40Z",
    "langs": [
     "fr",
@@ -1090,7 +1090,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 22,
+   "installs": 9,
    "updated": "2026-11-25T17:22:03Z",
    "langs": [
     "fr",
@@ -1115,7 +1115,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 46,
+   "installs": 11,
    "updated": "2026-11-25T17:22:09Z",
    "langs": [
     "fr",
@@ -1140,7 +1140,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 9,
    "updated": "2026-11-24T16:15:32Z",
    "langs": [
     "fr",
@@ -1165,7 +1165,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1931,
+   "installs": 1965,
    "updated": "2026-11-22T19:21:22Z",
    "langs": [
     "fr",
@@ -1190,7 +1190,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2013,
+   "installs": 2047,
    "updated": "2026-11-22T19:21:08Z",
    "langs": [
     "fr",
@@ -1215,7 +1215,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1852,
+   "installs": 1884,
    "updated": "2026-11-22T19:22:23Z",
    "langs": [
     "fr",
@@ -1240,7 +1240,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1861,
+   "installs": 1895,
    "updated": "2026-11-22T19:23:33Z",
    "langs": [
     "fr",
@@ -1265,7 +1265,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1857,
+   "installs": 1890,
    "updated": "2026-11-22T19:22:53Z",
    "langs": [
     "fr",
@@ -1290,7 +1290,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1854,
+   "installs": 1885,
    "updated": "2026-11-22T19:22:58Z",
    "langs": [
     "fr",
@@ -1315,7 +1315,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2368,
+   "installs": 2403,
    "updated": "2026-11-22T19:20:40Z",
    "langs": [
     "fr",
@@ -1340,7 +1340,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1859,
+   "installs": 1892,
    "updated": "2026-11-22T19:22:43Z",
    "langs": [
     "fr",
@@ -1365,7 +1365,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2043,
+   "installs": 2077,
    "updated": "2026-11-22T19:21:02Z",
    "langs": [
     "fr",
@@ -1390,7 +1390,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1871,
+   "installs": 1905,
    "updated": "2026-11-22T19:21:58Z",
    "langs": [
     "fr",
@@ -1415,7 +1415,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1883,
+   "installs": 1917,
    "updated": "2026-11-22T19:21:42Z",
    "langs": [
     "fr",
@@ -1440,7 +1440,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1860,
+   "installs": 1894,
    "updated": "2026-11-22T19:23:23Z",
    "langs": [
     "fr",
@@ -1465,7 +1465,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2236,
+   "installs": 2271,
    "updated": "2026-11-22T19:20:46Z",
    "langs": [
     "fr",
@@ -1490,7 +1490,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1851,
+   "installs": 1883,
    "updated": "2026-11-22T19:22:33Z",
    "langs": [
     "fr",
@@ -1515,7 +1515,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1859,
+   "installs": 1892,
    "updated": "2026-11-22T19:23:19Z",
    "langs": [
     "fr",
@@ -1540,7 +1540,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1898,
+   "installs": 1932,
    "updated": "2026-11-22T19:21:37Z",
    "langs": [
     "fr",
@@ -1565,7 +1565,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1852,
+   "installs": 1884,
    "updated": "2026-11-22T19:22:18Z",
    "langs": [
     "fr",
@@ -1590,7 +1590,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1861,
+   "installs": 1895,
    "updated": "2026-11-22T19:23:38Z",
    "langs": [
     "fr",
@@ -1615,7 +1615,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1853,
+   "installs": 1885,
    "updated": "2026-11-22T19:23:09Z",
    "langs": [
     "fr",
@@ -1640,7 +1640,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1853,
+   "installs": 1885,
    "updated": "2026-11-22T19:23:03Z",
    "langs": [
     "fr",
@@ -1665,7 +1665,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2075,
+   "installs": 2109,
    "updated": "2026-11-22T19:20:57Z",
    "langs": [
     "fr",
@@ -1690,7 +1690,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2109,
+   "installs": 2143,
    "updated": "2026-11-22T19:20:52Z",
    "langs": [
     "fr",
@@ -1715,7 +1715,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1852,
+   "installs": 1884,
    "updated": "2026-11-22T19:22:28Z",
    "langs": [
     "fr",
@@ -1740,7 +1740,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1913,
+   "installs": 1947,
    "updated": "2026-11-22T19:21:27Z",
    "langs": [
     "fr",
@@ -1765,7 +1765,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1869,
+   "installs": 1903,
    "updated": "2026-11-22T19:22:03Z",
    "langs": [
     "fr",
@@ -1790,7 +1790,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1866,
+   "installs": 1900,
    "updated": "2026-11-22T19:22:08Z",
    "langs": [
     "fr",
@@ -1815,7 +1815,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1850,
+   "installs": 1882,
    "updated": "2026-11-22T19:22:48Z",
    "langs": [
     "fr",
@@ -1840,7 +1840,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1909,
+   "installs": 1943,
    "updated": "2026-11-22T19:21:32Z",
    "langs": [
     "fr",
@@ -1865,7 +1865,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1970,
+   "installs": 2004,
    "updated": "2026-11-22T19:21:13Z",
    "langs": [
     "fr",
@@ -1890,7 +1890,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1865,
+   "installs": 1899,
    "updated": "2026-11-22T19:22:13Z",
    "langs": [
     "fr",
@@ -1915,7 +1915,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1879,
+   "installs": 1913,
    "updated": "2026-11-22T19:21:52Z",
    "langs": [
     "fr",
@@ -1940,7 +1940,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 2397,
+   "installs": 2432,
    "updated": "2026-11-22T19:20:35Z",
    "langs": [
     "fr",
@@ -1965,7 +1965,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1851,
+   "installs": 1883,
    "updated": "2026-11-22T19:22:38Z",
    "langs": [
     "fr",
@@ -1990,7 +1990,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1874,
+   "installs": 1908,
    "updated": "2026-11-22T19:21:47Z",
    "langs": [
     "fr",
@@ -2015,7 +2015,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1860,
+   "installs": 1894,
    "updated": "2026-11-22T19:23:28Z",
    "langs": [
     "fr",
@@ -2040,7 +2040,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1853,
+   "installs": 1885,
    "updated": "2026-11-22T19:23:14Z",
    "langs": [
     "fr",
@@ -2065,7 +2065,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1945,
+   "installs": 1979,
    "updated": "2026-11-22T19:21:17Z",
    "langs": [
     "fr",
@@ -2090,7 +2090,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 279,
+   "installs": 121,
    "updated": "2026-11-25T17:22:15Z",
    "langs": [
     "fr",
@@ -2115,7 +2115,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 39,
+   "installs": 11,
    "updated": "2026-11-16T04:38:46Z",
    "langs": [
     "fr",
@@ -2140,7 +2140,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 42,
+   "installs": 11,
    "updated": "2026-11-25T17:22:21Z",
    "langs": [
     "fr",
@@ -2165,7 +2165,7 @@
    "category": "Communication",
    "approved": true,
    "stars": 1,
-   "installs": 39,
+   "installs": 11,
    "updated": "2026-11-16T16:43:11Z",
    "langs": [
     "fr",
@@ -2190,7 +2190,7 @@
    "category": "Bureautique",
    "approved": true,
    "stars": 1,
-   "installs": 49,
+   "installs": 11,
    "updated": "2026-11-24T16:12:53Z",
    "langs": [
     "fr",
@@ -2215,7 +2215,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 46,
+   "installs": 11,
    "updated": "2026-11-25T17:22:26Z",
    "langs": [
     "fr",
@@ -2240,7 +2240,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 43,
+   "installs": 11,
    "updated": "2026-11-25T17:22:32Z",
    "langs": [
     "fr",
@@ -2265,7 +2265,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 11,
    "updated": "2026-11-25T17:22:38Z",
    "langs": [
     "fr",
@@ -2290,7 +2290,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 295,
+   "installs": 134,
    "updated": "2026-11-25T17:22:44Z",
    "langs": [
     "fr",
@@ -2315,7 +2315,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 10,
    "updated": "2026-11-25T17:22:49Z",
    "langs": [
     "fr",
@@ -2340,7 +2340,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 43,
+   "installs": 14,
    "updated": "2026-11-19T23:35:53Z",
    "langs": [
     "fr",
@@ -2365,7 +2365,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 23,
+   "installs": 9,
    "updated": "2026-11-25T17:22:55Z",
    "langs": [
     "fr",
@@ -2390,7 +2390,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:23:00Z",
    "langs": [
     "fr",
@@ -2415,7 +2415,7 @@
    "category": "Internet",
    "approved": true,
    "stars": 1,
-   "installs": 122,
+   "installs": 61,
    "updated": "2026-11-16T04:46:06Z",
    "langs": [
     "fr",
@@ -2440,7 +2440,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 38,
+   "installs": 12,
    "updated": "2026-11-24T16:16:07Z",
    "langs": [
     "fr",
@@ -2465,7 +2465,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 0,
-   "installs": 11,
+   "installs": 3,
    "updated": "2026-11-25T17:23:06Z",
    "langs": [
     "fr",
@@ -2482,6 +2482,31 @@
    }
   },
   {
+   "id": "neodex.fracas",
+   "repo": "NDesumeur/neodex-plugin-fracas",
+   "name": "Fracas",
+   "description": "Jeu de combat à plateformes : 22 combattants dessinés et animés à la main, chacun avec ses 26 coups (attaques, smashs chargés, coups en l'air, 4 spéciaux, prises et projections), 8 couleurs par combattant. Plus on a de pourcentage, plus on vole loin : on gagne en éjectant l'autre de l'arène. Boucliers, esquives, roulades, rebords, chutes amorties, des arènes animées avec musique. Tutoriel en 10 leçons, entraînement, profils de touches. À deux sur le même PC (manettes ou clavier), contre l'ordinateur du niveau 1 au niveau 9, ou en ligne avec un ami dans un salon (connexion directe, sans attente grâce au retour en arrière). 250 succès et des records, 2 tenues spéciales par combattant.",
+   "version": "1.0.0",
+   "category": "Jeux",
+   "approved": true,
+   "stars": 0,
+   "installs": 0,
+   "updated": "2026-11-30T22:17:10Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Fracas",
+    "description": "Platform fighting game: 22 fighters drawn and animated by hand, each with 26 moves (attacks, charged smashes, aerials, 4 specials, grabs and throws), 8 colours per fighter. The higher your percentage, the farther you fly: you win by knocking the other player out of the arena. Shields, dodges, rolls, ledges, techs, animated arenas with music. 10-lesson tutorial, training, control profiles. Two players on the same PC (gamepads or keyboard), against the computer from level 1 to level 9, or online with a friend in a lobby (direct connection, no lag thanks to rollback). 250 achievements and records, 2 special outfits per fighter."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
    "id": "neodex.frappe",
    "repo": "NDesumeur/neodex-plugin-frappe",
    "name": "Test de frappe",
@@ -2490,7 +2515,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 284,
+   "installs": 121,
    "updated": "2026-11-25T17:23:12Z",
    "langs": [
     "fr",
@@ -2515,7 +2540,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 34,
+   "installs": 12,
    "updated": "2026-11-25T17:23:17Z",
    "langs": [
     "fr",
@@ -2540,7 +2565,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 47,
+   "installs": 11,
    "updated": "2026-11-25T17:23:23Z",
    "langs": [
     "fr",
@@ -2565,7 +2590,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 20,
+   "installs": 9,
    "updated": "2026-11-25T17:23:29Z",
    "langs": [
     "fr",
@@ -2590,7 +2615,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 9,
    "updated": "2026-11-24T16:15:26Z",
    "langs": [
     "fr",
@@ -2615,7 +2640,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 11,
+   "installs": 3,
    "updated": "2026-11-25T17:23:35Z",
    "langs": [
     "fr",
@@ -2640,7 +2665,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 40,
+   "installs": 11,
    "updated": "2026-11-24T16:13:46Z",
    "langs": [
     "fr",
@@ -2665,7 +2690,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 12,
+   "installs": 3,
    "updated": "2026-11-25T17:23:41Z",
    "langs": [
     "fr",
@@ -2690,7 +2715,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 9,
    "updated": "2026-11-16T04:48:54Z",
    "langs": [
     "fr",
@@ -2715,7 +2740,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 32,
+   "installs": 12,
    "updated": "2026-11-25T17:23:47Z",
    "langs": [
     "fr",
@@ -2740,7 +2765,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 25,
+   "installs": 9,
    "updated": "2026-11-25T17:23:54Z",
    "langs": [
     "fr",
@@ -2765,7 +2790,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 334,
+   "installs": 151,
    "updated": "2026-11-25T17:24:00Z",
    "langs": [
     "fr",
@@ -2790,7 +2815,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 61,
+   "installs": 15,
    "updated": "2026-11-24T16:14:32Z",
    "langs": [
     "fr",
@@ -2815,7 +2840,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 32,
+   "installs": 10,
    "updated": "2026-11-25T17:24:06Z",
    "langs": [
     "fr",
@@ -2840,7 +2865,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 322,
+   "installs": 152,
    "updated": "2026-11-24T16:14:12Z",
    "langs": [
     "fr",
@@ -2865,7 +2890,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:24:12Z",
    "langs": [
     "fr",
@@ -2890,7 +2915,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:24:17Z",
    "langs": [
     "fr",
@@ -2915,7 +2940,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 227,
+   "installs": 118,
    "updated": "2026-11-25T17:24:23Z",
    "langs": [
     "fr",
@@ -2940,7 +2965,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 48,
+   "installs": 11,
    "updated": "2026-11-24T16:12:04Z",
    "langs": [
     "fr",
@@ -2965,7 +2990,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:24:29Z",
    "langs": [
     "fr",
@@ -2990,7 +3015,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 21,
+   "installs": 9,
    "updated": "2026-11-25T17:24:34Z",
    "langs": [
     "fr",
@@ -3015,7 +3040,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 43,
+   "installs": 11,
    "updated": "2026-11-25T17:24:40Z",
    "langs": [
     "fr",
@@ -3040,7 +3065,7 @@
    "category": "Voyage",
    "approved": true,
    "stars": 1,
-   "installs": 41,
+   "installs": 12,
    "updated": "2026-11-24T16:16:13Z",
    "langs": [
     "fr",
@@ -3065,7 +3090,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 289,
+   "installs": 122,
    "updated": "2026-11-25T17:24:46Z",
    "langs": [
     "fr",
@@ -3090,7 +3115,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 1,
-   "installs": 5,
+   "installs": 3,
    "updated": "2026-11-24T16:12:21Z",
    "langs": [
     "fr",
@@ -3115,7 +3140,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 32,
+   "installs": 10,
    "updated": "2026-11-25T17:24:52Z",
    "langs": [
     "fr",
@@ -3140,7 +3165,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:24:57Z",
    "langs": [
     "fr",
@@ -3165,7 +3190,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 11,
+   "installs": 3,
    "updated": "2026-11-25T17:25:03Z",
    "langs": [
     "fr",
@@ -3190,7 +3215,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 33,
+   "installs": 11,
    "updated": "2026-11-24T16:16:01Z",
    "langs": [
     "fr",
@@ -3215,7 +3240,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 46,
+   "installs": 11,
    "updated": "2026-11-25T17:25:08Z",
    "langs": [
     "fr",
@@ -3240,7 +3265,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:25:14Z",
    "langs": [
     "fr",
@@ -3265,7 +3290,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 272,
+   "installs": 120,
    "updated": "2026-11-25T17:25:20Z",
    "langs": [
     "fr",
@@ -3290,7 +3315,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 20,
+   "installs": 9,
    "updated": "2026-11-24T16:12:47Z",
    "langs": [
     "fr",
@@ -3315,7 +3340,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 47,
+   "installs": 11,
    "updated": "2026-11-25T17:25:26Z",
    "langs": [
     "fr",
@@ -3340,7 +3365,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 1,
-   "installs": 591,
+   "installs": 194,
    "updated": "2026-11-25T17:25:32Z",
    "langs": [
     "fr",
@@ -3365,7 +3390,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 64,
+   "installs": 13,
    "updated": "2026-11-19T23:35:42Z",
    "langs": [
     "fr",
@@ -3390,7 +3415,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 23,
+   "installs": 9,
    "updated": "2026-11-25T17:25:38Z",
    "langs": [
     "fr",
@@ -3415,7 +3440,7 @@
    "category": "Compagnon",
    "approved": true,
    "stars": 1,
-   "installs": 57,
+   "installs": 11,
    "updated": "2026-11-22T19:17:57Z",
    "langs": [
     "fr",
@@ -3440,7 +3465,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 77,
+   "installs": 32,
    "updated": "2026-11-25T17:25:44Z",
    "langs": [
     "fr",
@@ -3465,7 +3490,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 1,
-   "installs": 332,
+   "installs": 135,
    "updated": "2026-11-22T19:17:40Z",
    "langs": [
     "fr",
@@ -3490,7 +3515,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 9,
    "updated": "2026-11-16T04:58:49Z",
    "langs": [
     "fr",
@@ -3511,12 +3536,12 @@
    "repo": "NDesumeur/neodex-plugin-orbe",
    "name": "Orbe",
    "description": "Jeu de rythme à la souris : des orbes numérotés apparaissent sur le terrain, un cercle se resserre sur chacun ; vise et clique (ou W / X) quand il le touche, suis les glissières bouton enfoncé et fais tourner les toupies. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ou NeoMusic. Les sensations d'osu! : 300, 100 et 50, barre de vie, mods (EZ, NF, HT, HR, DT, HD, FL, SD, PF, RX, AP, Auto), hitsounds, barre d'erreur, glissières avec tics et retours, notes de SS à D, pp et classement de chaque niveau. Des maps variées inspirées d'osu!, avec d'autres variantes au choix, et un onglet de statistiques. Plein écran, compte à rebours et décalage réglé tout seul. Un menu façon osu! : carrousel des chansons à la molette et au clavier, ta meilleure note, recherche, filtres, au hasard, refrain en aperçu, rang, médailles bronze, argent et or, carte de joueur, ta visée et l'écart avec ton record en partie, trois volumes, écran de fin animé. Dix thèmes de terrain selon le morceau. Replays (revoir, ralenti, export .osr), carte des erreurs, boucle sur un passage raté, exercices d'entraînement, paliers de pp, amis, navigateur de maps osu!, mods NC et DC, sons de chaque note et storyboard des maps osu!.",
-   "version": "1.5.0",
+   "version": "1.5.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 74,
-   "updated": "2026-11-25T17:25:52Z",
+   "installs": 7,
+   "updated": "2026-11-30T22:17:17Z",
    "langs": [
     "fr",
     "en"
@@ -3540,7 +3565,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 33,
+   "installs": 11,
    "updated": "2026-11-25T17:25:58Z",
    "langs": [
     "fr",
@@ -3565,7 +3590,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 44,
+   "installs": 11,
    "updated": "2026-11-24T16:15:03Z",
    "langs": [
     "fr",
@@ -3590,7 +3615,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 42,
+   "installs": 11,
    "updated": "2026-11-24T16:13:17Z",
    "langs": [
     "fr",
@@ -3615,7 +3640,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 20,
+   "installs": 9,
    "updated": "2026-11-25T17:26:04Z",
    "langs": [
     "fr",
@@ -3640,7 +3665,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 16,
+   "installs": 9,
    "updated": "2026-11-16T05:00:23Z",
    "langs": [
     "fr",
@@ -3665,7 +3690,7 @@
    "category": "Bureautique",
    "approved": true,
    "stars": 1,
-   "installs": 49,
+   "installs": 11,
    "updated": "2026-11-24T16:13:11Z",
    "langs": [
     "fr",
@@ -3690,7 +3715,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 53,
+   "installs": 14,
    "updated": "2026-11-25T17:26:10Z",
    "langs": [
     "fr",
@@ -3715,7 +3740,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 46,
+   "installs": 12,
    "updated": "2026-11-25T17:26:16Z",
    "langs": [
     "fr",
@@ -3740,7 +3765,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 7,
+   "installs": 3,
    "updated": "2026-11-19T23:30:52Z",
    "langs": [
     "fr",
@@ -3765,7 +3790,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 21,
+   "installs": 9,
    "updated": "2026-11-24T16:13:28Z",
    "langs": [
     "fr",
@@ -3790,7 +3815,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 9,
    "updated": "2026-11-24T16:13:23Z",
    "langs": [
     "fr",
@@ -3815,7 +3840,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 34,
+   "installs": 11,
    "updated": "2026-11-25T17:26:22Z",
    "langs": [
     "fr",
@@ -3840,7 +3865,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 24,
+   "installs": 10,
    "updated": "2026-11-25T17:26:28Z",
    "langs": [
     "fr",
@@ -3865,7 +3890,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 33,
+   "installs": 10,
    "updated": "2026-11-25T17:26:35Z",
    "langs": [
     "fr",
@@ -3890,7 +3915,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 9,
    "updated": "2026-11-25T17:26:41Z",
    "langs": [
     "fr",
@@ -3915,7 +3940,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 9,
    "updated": "2026-11-24T16:15:09Z",
    "langs": [
     "fr",
@@ -3940,7 +3965,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 133,
+   "installs": 54,
    "updated": "2026-11-25T17:26:48Z",
    "langs": [
     "fr",
@@ -3965,7 +3990,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 30,
+   "installs": 12,
    "updated": "2026-11-24T16:12:10Z",
    "langs": [
     "fr",
@@ -3990,7 +4015,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 39,
+   "installs": 11,
    "updated": "2026-11-24T16:15:42Z",
    "langs": [
     "fr",
@@ -4015,7 +4040,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 43,
+   "installs": 12,
    "updated": "2026-11-25T17:26:54Z",
    "langs": [
     "fr",
@@ -4040,7 +4065,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 130,
+   "installs": 54,
    "updated": "2026-11-25T17:27:00Z",
    "langs": [
     "fr",
@@ -4065,7 +4090,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 14,
+   "installs": 12,
    "updated": "2026-11-24T16:13:52Z",
    "langs": [
     "fr",
@@ -4090,7 +4115,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 22,
+   "installs": 9,
    "updated": "2026-11-25T17:27:06Z",
    "langs": [
     "fr",
@@ -4115,7 +4140,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 1,
-   "installs": 8,
+   "installs": 4,
    "updated": "2026-11-24T17:36:58Z",
    "langs": [
     "fr",
@@ -4140,7 +4165,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 12,
+   "installs": 3,
    "updated": "2026-11-25T17:27:12Z",
    "langs": [
     "fr",
@@ -4165,7 +4190,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 31,
+   "installs": 10,
    "updated": "2026-11-25T17:27:20Z",
    "langs": [
     "fr",
@@ -4190,7 +4215,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 25,
+   "installs": 11,
    "updated": "2026-11-24T16:15:48Z",
    "langs": [
     "fr",
@@ -4215,7 +4240,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 10,
    "updated": "2026-11-25T17:27:26Z",
    "langs": [
     "fr",
@@ -4240,7 +4265,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:27:32Z",
    "langs": [
     "fr",
@@ -4265,7 +4290,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 7,
    "updated": "2026-11-25T17:27:38Z",
    "langs": [
     "fr",
@@ -4290,7 +4315,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 1,
-   "installs": 352,
+   "installs": 139,
    "updated": "2026-11-21T17:49:05Z",
    "langs": [
     "fr",
@@ -4315,7 +4340,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 25,
+   "installs": 9,
    "updated": "2026-11-25T17:27:50Z",
    "langs": [
     "fr",
@@ -4340,7 +4365,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 289,
+   "installs": 125,
    "updated": "2026-11-25T17:27:44Z",
    "langs": [
     "fr",
@@ -4365,7 +4390,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 21,
+   "installs": 9,
    "updated": "2026-11-25T17:27:56Z",
    "langs": [
     "fr",
@@ -4390,7 +4415,7 @@
    "category": "Bureautique",
    "approved": true,
    "stars": 1,
-   "installs": 46,
+   "installs": 11,
    "updated": "2026-11-24T16:12:59Z",
    "langs": [
     "fr",
@@ -4415,7 +4440,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 132,
+   "installs": 55,
    "updated": "2026-11-25T17:28:02Z",
    "langs": [
     "fr",
@@ -4440,7 +4465,7 @@
    "category": "Bureautique",
    "approved": true,
    "stars": 1,
-   "installs": 44,
+   "installs": 11,
    "updated": "2026-11-24T16:13:05Z",
    "langs": [
     "fr",
@@ -4465,7 +4490,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 49,
+   "installs": 11,
    "updated": "2026-11-25T17:28:08Z",
    "langs": [
     "fr",
@@ -4490,7 +4515,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 5,
+   "installs": 3,
    "updated": "2026-11-24T16:15:14Z",
    "langs": [
     "fr",
@@ -4515,7 +4540,7 @@
    "category": "Anime",
    "approved": true,
    "stars": 1,
-   "installs": 48,
+   "installs": 11,
    "updated": "2026-11-24T16:16:32Z",
    "langs": [
     "fr",
@@ -4540,7 +4565,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 14,
    "updated": "2026-11-24T16:12:34Z",
    "langs": [
     "fr",
@@ -4565,7 +4590,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 19,
+   "installs": 9,
    "updated": "2026-11-25T17:28:14Z",
    "langs": [
     "fr",
@@ -4590,7 +4615,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 299,
+   "installs": 145,
    "updated": "2026-11-24T16:13:58Z",
    "langs": [
     "fr",
@@ -4615,7 +4640,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 44,
+   "installs": 11,
    "updated": "2026-11-25T17:28:20Z",
    "langs": [
     "fr",
@@ -4640,7 +4665,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 40,
+   "installs": 11,
    "updated": "2026-11-16T16:49:32Z",
    "langs": [
     "fr",
@@ -4665,7 +4690,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 27,
+   "installs": 7,
    "updated": "2026-11-25T17:28:26Z",
    "langs": [
     "fr",
@@ -4690,7 +4715,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 41,
+   "installs": 12,
    "updated": "2026-11-25T17:28:33Z",
    "langs": [
     "fr",
@@ -4715,7 +4740,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 19,
+   "installs": 9,
    "updated": "2026-11-25T17:28:39Z",
    "langs": [
     "fr",
@@ -4740,7 +4765,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 43,
+   "installs": 11,
    "updated": "2026-11-24T16:17:17Z",
    "langs": [
     "fr",
@@ -4765,7 +4790,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1839,
+   "installs": 1871,
    "updated": "2026-11-22T19:19:13Z",
    "langs": [
     "fr",
@@ -4790,7 +4815,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 2468,
+   "installs": 2463,
    "updated": "2026-11-22T21:44:04Z",
    "langs": [
     "fr",
@@ -4815,7 +4840,7 @@
    "category": "",
    "approved": true,
    "stars": 0,
-   "installs": 1855,
+   "installs": 1887,
    "updated": "2026-11-22T19:18:21Z",
    "langs": [
     "fr",
@@ -4840,7 +4865,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1839,
+   "installs": 1871,
    "updated": "2026-11-22T19:19:29Z",
    "langs": [
     "fr",
@@ -4865,7 +4890,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1843,
+   "installs": 1875,
    "updated": "2026-11-22T19:19:34Z",
    "langs": [
     "fr",
@@ -4890,7 +4915,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1842,
+   "installs": 1874,
    "updated": "2026-11-22T19:20:19Z",
    "langs": [
     "fr",
@@ -4915,7 +4940,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1847,
+   "installs": 1879,
    "updated": "2026-11-22T19:20:30Z",
    "langs": [
     "fr",
@@ -4940,7 +4965,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1848,
+   "installs": 1880,
    "updated": "2026-11-22T19:19:19Z",
    "langs": [
     "fr",
@@ -4965,7 +4990,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1842,
+   "installs": 1874,
    "updated": "2026-11-22T19:19:24Z",
    "langs": [
     "fr",
@@ -4990,7 +5015,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1841,
+   "installs": 1873,
    "updated": "2026-11-22T19:19:49Z",
    "langs": [
     "fr",
@@ -5015,7 +5040,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1839,
+   "installs": 1871,
    "updated": "2026-11-22T19:18:48Z",
    "langs": [
     "fr",
@@ -5040,7 +5065,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1849,
+   "installs": 1881,
    "updated": "2026-11-22T19:19:59Z",
    "langs": [
     "fr",
@@ -5065,7 +5090,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1846,
+   "installs": 1878,
    "updated": "2026-11-22T19:20:04Z",
    "langs": [
     "fr",
@@ -5090,7 +5115,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1848,
+   "installs": 1880,
    "updated": "2026-11-22T19:20:09Z",
    "langs": [
     "fr",
@@ -5115,7 +5140,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1844,
+   "installs": 1876,
    "updated": "2026-11-22T19:19:44Z",
    "langs": [
     "fr",
@@ -5140,7 +5165,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1840,
+   "installs": 1872,
    "updated": "2026-11-22T19:19:03Z",
    "langs": [
     "fr",
@@ -5165,7 +5190,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1847,
+   "installs": 1879,
    "updated": "2026-11-22T19:20:14Z",
    "langs": [
     "fr",
@@ -5190,7 +5215,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1839,
+   "installs": 1871,
    "updated": "2026-11-22T19:18:58Z",
    "langs": [
     "fr",
@@ -5215,7 +5240,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1846,
+   "installs": 1878,
    "updated": "2026-11-22T19:18:37Z",
    "langs": [
     "fr",
@@ -5240,7 +5265,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1839,
+   "installs": 1871,
    "updated": "2026-11-22T19:19:08Z",
    "langs": [
     "fr",
@@ -5265,7 +5290,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1845,
+   "installs": 1877,
    "updated": "2026-11-22T19:19:54Z",
    "langs": [
     "fr",
@@ -5290,7 +5315,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1848,
+   "installs": 1880,
    "updated": "2026-11-22T19:20:24Z",
    "langs": [
     "fr",
@@ -5315,7 +5340,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1838,
+   "installs": 1870,
    "updated": "2026-11-22T19:18:42Z",
    "langs": [
     "fr",
@@ -5340,7 +5365,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1848,
+   "installs": 1880,
    "updated": "2026-11-22T19:18:32Z",
    "langs": [
     "fr",
@@ -5365,7 +5390,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1840,
+   "installs": 1872,
    "updated": "2026-11-22T19:19:39Z",
    "langs": [
     "fr",
@@ -5390,7 +5415,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 1838,
+   "installs": 1870,
    "updated": "2026-11-22T19:18:53Z",
    "langs": [
     "fr",
@@ -5415,7 +5440,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 12,
+   "installs": 8,
    "updated": "2026-11-24T16:13:34Z",
    "langs": [
     "fr",
@@ -5440,7 +5465,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 20,
+   "installs": 9,
    "updated": "2026-11-25T17:28:44Z",
    "langs": [
     "fr",
@@ -5465,7 +5490,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 59,
+   "installs": 15,
    "updated": "2026-11-24T16:14:57Z",
    "langs": [
     "fr",
@@ -5490,7 +5515,7 @@
    "category": "Voyage",
    "approved": true,
    "stars": 1,
-   "installs": 67,
+   "installs": 15,
    "updated": "2026-11-24T16:16:19Z",
    "langs": [
     "fr",
@@ -5515,7 +5540,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 28,
+   "installs": 10,
    "updated": "2026-11-25T17:28:50Z",
    "langs": [
     "fr",
@@ -5540,7 +5565,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 38,
+   "installs": 11,
    "updated": "2026-11-25T17:28:55Z",
    "langs": [
     "fr",
@@ -5565,7 +5590,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 33,
+   "installs": 10,
    "updated": "2026-11-25T17:29:01Z",
    "langs": [
     "fr",
@@ -5590,7 +5615,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 0,
-   "installs": 9,
+   "installs": 3,
    "updated": "2026-11-25T17:29:08Z",
    "langs": [
     "fr",
@@ -5615,7 +5640,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 59,
+   "installs": 13,
    "updated": "2026-11-24T16:14:51Z",
    "langs": [
     "fr",
@@ -5640,7 +5665,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 29,
+   "installs": 7,
    "updated": "2026-11-25T17:29:15Z",
    "langs": [
     "fr",
@@ -5665,7 +5690,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 20,
+   "installs": 9,
    "updated": "2026-11-25T17:29:20Z",
    "langs": [
     "fr",
@@ -5690,7 +5715,7 @@
    "category": "Outils",
    "approved": true,
    "stars": 1,
-   "installs": 18,
+   "installs": 9,
    "updated": "2026-11-16T16:50:28Z",
    "langs": [
     "fr",
@@ -5715,7 +5740,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 23,
+   "installs": 9,
    "updated": "2026-11-25T17:29:26Z",
    "langs": [
     "fr",
@@ -5740,7 +5765,7 @@
    "category": "Système",
    "approved": true,
    "stars": 1,
-   "installs": 6,
+   "installs": 4,
    "updated": "2026-11-16T05:30:50Z",
    "langs": [
     "fr",
@@ -5765,7 +5790,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 26,
+   "installs": 11,
    "updated": "2026-11-25T17:29:32Z",
    "langs": [
     "fr",
