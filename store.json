@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-03T00:57:23.545Z",
+ "updated": "2026-12-03T13:30:06.792Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -82,12 +82,12 @@
    "repo": "NDesumeur/neodex-plugin-alignements",
    "name": "Alignements",
    "description": "Jeu de réflexion sur un plateau de 9 × 9 : clique sur une bille puis sur une case libre pour la déplacer par un chemin dégagé, et forme des lignes de cinq billes de la même couleur, droites ou en diagonale. Chaque coup sans ligne fait tomber trois nouvelles billes ; plus la ligne est longue, plus elle rapporte. La partie se termine quand le plateau est plein. Mode puzzle : dix plateaux à vider en un nombre de coups donné.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:19:21Z",
+   "updated": "2026-12-03T13:22:36Z",
    "langs": [
     "fr",
     "en"
@@ -132,12 +132,12 @@
    "repo": "NDesumeur/neodex-plugin-anagrammes",
    "name": "Anagrammes",
    "description": "Anagrammes en pixel art : les lettres d'un mot sont mélangées, remets-les dans l'ordre avant la fin du temps. Près de 1700 mots courants de 4 à 9 lettres, chacun avec sa définition. Combo pour les mots trouvés vite, bonus pour un autre mot, bilan à étoiles. Clavier, souris ou manette, plein écran. Anagrammes en pixel art : les lettres d'un mot sont mélangées, remets-les dans l'ordre avant la fin du temps. Près de 1700 mots courants de 4 à 9 lettres, chacun avec sa définition. Nouveau mode « tous les mots » : sept lettres et tous les mots qu'elles cachent à trouver, mots bonus, sans chrono ; et une partie du jour avec sa série. Combo, bilan à étoiles, clavier, souris ou manette, plein écran.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 7,
-   "updated": "2026-11-25T17:19:35Z",
+   "updated": "2026-12-03T13:22:42Z",
    "langs": [
     "fr",
     "en"
@@ -207,12 +207,12 @@
    "repo": "NDesumeur/neodex-plugin-archer",
    "name": "Archer",
    "description": "Jeu de tir à l'arc en pixel art : maintiens le clic et tire la souris en arrière pour viser et doser la force, puis lâche. Un tournoi de 15 épreuves dans des lieux différents (pré, verger, forêt, château, plage, nuit, falaises), avec cibles, ballons et plateaux, du vent, et 1 à 3 étoiles par épreuve. La caméra suit la flèche, une loupe montre l'impact. Et un tir rapide de 60 secondes. Nouveau : flèches lourde (contre le vent) et fendante (trois flèches au sommet), cerfs-volants et chariot qui bougent, trois épreuves de plus, un arc à améliorer avec tes points (puissance, viseur, carquois) et un tournoi de saison chaque mois contre sept archers, avec son classement.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:19:55Z",
+   "updated": "2026-12-03T13:22:48Z",
    "langs": [
     "fr",
     "en"
@@ -315,12 +315,12 @@
    "repo": "NDesumeur/neodex-plugin-beffroi",
    "name": "Beffroi",
    "description": "Jeu de saut en pixel art : monte les étages d'un clocher en courant et en sautant. Plus tu cours vite et plus tu gardes la touche, plus tu sautes haut, et les murs te renvoient l'élan. Le clocher change en montant (caves, charpente, salle des cloches, horloge, vitraux, sommet sous les étoiles) ; des cloches pour rebondir, des notes à ramasser, des oiseaux qui gênent, des poutres qui bougent, cassent ou glissent. Dès le 5e étage, il défile de plus en plus vite. Combos, record, manette et plein écran. Nouveau : les gros combos annoncés en grand (de BIEN à LÉGENDAIRE, avec étincelles et arpège), trois personnages aux sauts différents (le sonneur, la funambule, l'acrobate et son second saut) et six succès de figure.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:20:12Z",
+   "updated": "2026-12-03T13:22:54Z",
    "langs": [
     "fr",
     "en"
@@ -411,12 +411,12 @@
    "repo": "NDesumeur/neodex-plugin-binaire",
    "name": "Binaire",
    "description": "Casse-tête de logique : remplis la grille de soleils et de lunes, jamais trois pareils à la suite, autant de chaque par ligne et par colonne, et deux lignes jamais identiques. Grilles de 6, 8 ou 10 cases générées avec une solution unique, grands soleils et lunes dessinés, ciel qui passe du jour à la nuit, vague dorée à la victoire ; clic pour alterner, clic droit pour une lune, compteurs au bord, chrono en pause quand tu quittes l'onglet, plein écran, et l'affichage s'adapte à la taille de la fenêtre. Grille du jour avec série de jours, et des indices qui apprennent les techniques (paire, encadrement, comptage).",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:20:24Z",
+   "updated": "2026-12-03T13:23:01Z",
    "langs": [
     "fr",
     "en"
@@ -611,12 +611,12 @@
    "repo": "NDesumeur/neodex-plugin-bulles",
    "name": "Bulles",
    "description": "Jeu de tir de bulles en pixel art : vise à la souris, au clavier ou à la manette (le pointillé montre les rebonds), tire, et regroupe au moins trois bulles de la même couleur pour les faire éclater en gouttes ; tout ce qui ne tient plus au plafond tombe, et plusieurs grappes d'un coup font un combo. Bombe, bulle arc-en-ciel et pierres qui ne cassent jamais ; le plafond descend tous les 7 tirs, X échange la bulle avec la suivante, chaque plateau vidé en amène un nouveau avec une couleur de plus. Plein écran, et l'aquarium s'adapte à la taille de la fenêtre. Un mode aventure de 12 niveaux faits main (libérer les poissons, faire tomber le coffre), avec la bulle de glace et l'aimant.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:20:56Z",
+   "updated": "2026-12-03T13:23:07Z",
    "langs": [
     "fr",
     "en"
@@ -736,12 +736,12 @@
    "repo": "NDesumeur/neodex-plugin-cascade",
    "name": "Cascade",
    "description": "Des pièces de 3 à 5 blocs tombent dans un puits de 10 × 20 : complète des lignes pour les casser, mais aussi des groupes de 9 blocs de la même couleur. Ce qui reste suspendu retombe et peut déclencher des chaînes qui multiplient les points ; bombes, cristaux et réserve. Marathon qui accélère toutes les 8 lignes, Zen sans accélération, et 24 défis à trois étoiles. Jouable à la manette, en plein écran, avec ses sons et une petite musique qui accélère avec le niveau ; les chaînes font flasher et trembler le puits. Réglages fins : délai avant répétition, vitesse de répétition et descente rapide.",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 121,
-   "updated": "2026-11-25T17:21:14Z",
+   "updated": "2026-12-03T13:23:13Z",
    "langs": [
     "fr",
     "en"
@@ -761,12 +761,12 @@
    "repo": "NDesumeur/neodex-plugin-casse-briques",
    "name": "Casse-briques",
    "description": "Renvoie la balle avec ta raquette pour casser toutes les briques : 40 niveaux conçus un par un, puis des niveaux générés à l'infini, de plus en plus rapides. Briques à 1, 2 ou 3 coups, métal indestructible, explosives qui cassent leurs voisines, et huit capsules : raquette large, multi-balle, lasers, balle lente, colle, boule de feu, vie en plus… et un piège. Chaque niveau atteint devient un point de départ. Jouable à la manette et en plein écran, avec ses sons et une petite musique ; briques en léger relief qui partent en éclats. Un boss tous les 10 niveaux, l'effet donné par la raquette, des briques qui glissent et d'autres qui repoussent.",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:21:20Z",
+   "updated": "2026-12-03T13:23:20Z",
    "langs": [
     "fr",
     "en"
@@ -836,12 +836,12 @@
    "repo": "NDesumeur/neodex-plugin-cheminee",
    "name": "Cheminée",
    "description": "Jeu d'escalade : un mineur grimpe une cheminée de volcan en sautant d'une paroi à l'autre. Maintiens pour charger le saut (plus tu maintiens, plus il monte, la trajectoire s'affiche), lâche pour sauter. Évite les crocs plantés dans les parois et les scies qui vont et viennent, ramasse les gemmes, et monte plus vite que la lave. Hauteur, gemmes et record. Magasin de gemmes (piolet, bottes, casque), trois paliers de décor (roche, cristaux, sortie du volcan sous les étoiles), manette, plein écran. Parois de glace et de mousse, pluie de cendres et éruptions.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:21:39Z",
+   "updated": "2026-12-03T13:23:25Z",
    "langs": [
     "fr",
     "en"
@@ -986,12 +986,12 @@
    "repo": "NDesumeur/neodex-plugin-compote",
    "name": "Compote",
    "description": "Jeu de fusion de fruits : vise à la souris et lâche des fruits dans la caisse ; deux fruits pareils qui se touchent fusionnent en un plus gros, parfois en cascade. Onze fruits de la cerise à la citrouille, des fruits qui roulent et se poussent, et deux citrouilles qui disparaissent avec un gros bonus. La partie s'arrête quand un fruit reste au-dessus de la ligne rouge. Fruits plus gros et souriants, fusion animée, cuisine autour de la caisse, fruits gelés ou gâtés de temps en temps, manette, plein écran, s'adapte à la taille de l'écran. Un défi du jour : la même suite de fruits pour tout le monde.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:21:50Z",
+   "updated": "2026-12-03T13:23:30Z",
    "langs": [
     "fr",
     "en"
@@ -2136,12 +2136,12 @@
    "repo": "NDesumeur/neodex-plugin-demineur",
    "name": "Démineur",
    "description": "Le démineur classique : ouvre toutes les cases sans mine en lisant les chiffres, pose des drapeaux au clic droit et ouvre les voisines d'un chiffre en un clic. Débutant, Intermédiaire, Expert ou plateau sur mesure, premier clic toujours sûr, mode « sans hasard » qui se résout entièrement par la logique, indices, et meilleurs temps et séries par niveau. En pixel art, avec des cases en relief et de gros chiffres colorés, une grille qui prend toute la place de l'écran, et le plein écran.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:22:21Z",
+   "updated": "2026-12-03T13:23:36Z",
    "langs": [
     "fr",
     "en"
@@ -2361,12 +2361,12 @@
    "repo": "NDesumeur/neodex-plugin-faisceaux",
    "name": "Faisceaux",
    "description": "Jeu d'esquive : un petit robot doit survivre dans une salle d'essai où des émetteurs tirent des rayons. Un trait qui clignote annonce chaque tir : lignes, grilles avec un passage, croix visées sur toi et balayages qui tournent. Un élan pour filer d'un coup, des piles à ramasser, des bonus (bouclier qui encaisse un rayon, ralenti des rayons), de plus en plus de rayons. Plein écran, score, temps et record. Trois boss de salle à tenir 20 secondes : le Projecteur, le Prisme et l'Horloge.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:22:55Z",
+   "updated": "2026-12-03T13:23:42Z",
    "langs": [
     "fr",
     "en"
@@ -2511,12 +2511,12 @@
    "repo": "NDesumeur/neodex-plugin-frappe",
    "name": "Test de frappe",
    "description": "Mesure ta vitesse de frappe : tape les mots affichés, le chrono démarre à la première lettre et les fautes s'allument en rouge. Modes au temps (15 s à 2 min) ou aux mots (25 ou 50), option ponctuation et majuscules, résultat en mots par minute avec vitesse brute et précision, record par mode et graphique de tes 20 dernières parties. Nouveau style pixel art, texte à taper bien gros qui suit la taille de la fenêtre, et les touches que tu rates le plus colorées sur le clavier.",
-   "version": "1.5.0",
+   "version": "1.5.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 121,
-   "updated": "2026-11-25T17:23:12Z",
+   "updated": "2026-12-03T13:23:47Z",
    "langs": [
     "fr",
     "en"
@@ -2536,12 +2536,12 @@
    "repo": "NDesumeur/neodex-plugin-funambule",
    "name": "Funambule",
    "description": "Jeu d'équilibre : un funambule avance tout seul sur un fil tendu au-dessus de quatre villes qui se suivent avec la distance (Paris, Venise, New York la nuit, un canyon), et tu le rattrapes en penchant sa perche avec ← et → ou à la souris. Plus il penche, plus il tombe vite, et ses bras se mettent à mouliner ; le vent forcit avec la distance et des rafales, annoncées par des traits blancs, le bousculent. Plein écran, distance, poteaux franchis et record. Des pigeons et des ballons qui gênent, et huit contrats avec un plateau de verres.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 12,
-   "updated": "2026-11-25T17:23:17Z",
+   "updated": "2026-12-03T13:23:53Z",
    "langs": [
     "fr",
     "en"
@@ -2586,12 +2586,12 @@
    "repo": "NDesumeur/neodex-plugin-gabarit",
    "name": "Gabarit",
    "description": "Jeu de formes : dans une forge, une pièce de métal chaud tombe vers un moule creusé dans le sol. Tourne-la, retourne-la et place-la pour qu'elle le remplisse exactement avant qu'elle ne touche le sol. Des moules de plus en plus grands, des faux moules presque pareils pour te piéger et une chute de plus en plus rapide. Trois ratés permis. Score et record. Plein écran. Six commandes de clients à forger contre la montre, et des pièces en relief.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:23:29Z",
+   "updated": "2026-12-03T13:23:59Z",
    "langs": [
     "fr",
     "en"
@@ -2736,12 +2736,12 @@
    "repo": "NDesumeur/neodex-plugin-grattciel",
    "name": "Gratte-ciel",
    "description": "Jeu de rythme : chaque étage glisse au-dessus de la tour, lâche-le d'un clic ou à Espace pour qu'il tombe pile sur le précédent. Ce qui dépasse est coupé et la tour rétrécit ; un étage pile dessus garde sa largeur, et trois parfaits à la suite l'élargissent. Les étages vont de plus en plus vite et le ciel change jusqu'à l'espace : monte le plus haut possible. Étages dessinés (hall, fenêtres allumées, balcons), une note plus haut à chaque parfait de la série, un toit avec antenne pour la tour finie. Souris, clavier ou manette, plein écran, à la taille de la fenêtre.",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 12,
-   "updated": "2026-11-25T17:23:47Z",
+   "updated": "2026-12-03T13:24:05Z",
    "langs": [
     "fr",
     "en"
@@ -2761,12 +2761,12 @@
    "repo": "NDesumeur/neodex-plugin-grimpette",
    "name": "Grimpette",
    "description": "Jeu de conduite : un véhicule sur des collines sans fin, avec une vraie physique. Au garage, choisis parmi 13 mondes (prairie, désert, neige, lune, forêt, plage, jungle, marais, canyon, volcan, Mars, cristaux, ville la nuit) et 12 véhicules (Jeep, Monster, Bolide, Quad, Moto, Buggy, Tracteur, Van, Camion, Rallye, Rover, Hot-rod), et améliore moteur, pneus et réservoir avec tes pièces. En course, accélère, freine, lance le nitro, décolle des tremplins et des bosses, fais des saltos et atterris à plat : le vol remplit le nitro et rapporte des pièces. Chaque véhicule a le son de son moteur. Attention au toit. Un record par monde. Scène plus large sur grand écran, plein écran. Figures : salto avant ou arrière, double, triple, cabré, et combos jusqu'à ×5 quand tu les enchaînes.",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:23:54Z",
+   "updated": "2026-12-03T13:24:10Z",
    "langs": [
     "fr",
     "en"
@@ -2886,12 +2886,12 @@
    "repo": "NDesumeur/neodex-plugin-joyaux",
    "name": "Joyaux",
    "description": "Jeu d'alignement : échange deux pierres voisines, au clic ou en glissant, pour en aligner trois ou plus de la même sorte. Elles disparaissent, les autres tombent, et chaque alignement en cascade multiplie les points. 25 coups par partie, un échange inutile ne coûte rien, le plateau se mélange s'il est bloqué, et chaque pierre a sa forme pour se passer des couleurs. Aligne 4 pierres pour une bombe qui explose en 3 × 3, 5 pour une étoile qui efface toute une couleur. Les pierres brillent, le jeu prend la taille de l'écran et passe en plein écran. Nouveau mode Combat : chacun son tour contre six monstres, les pierres rouges frappent, les vertes soignent, les bleues protègent et les autres chargent un sort.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:24:12Z",
+   "updated": "2026-12-03T13:24:16Z",
    "langs": [
     "fr",
     "en"
@@ -2936,12 +2936,12 @@
    "repo": "NDesumeur/neodex-plugin-lanterne",
    "name": "Lanterne",
    "description": "Vol sans fin dans une grotte obscure : maintiens Espace ou le clic pour monter, relâche pour descendre. La flamme de la lanterne baisse sans arrêt ; ramasse les fioles d'huile, les cristaux et un feu de camp tous les 1000 m, évite la roche, les stalactites et les chauves-souris, que l'éclat de lumière fait fuir. Une nouvelle zone tous les 500 m, avec sa créature (araignées, poissons qui sautent, feux follets) et sa musique d'ambiance. Quatre lanternes à débloquer avec les cristaux (plus d'huile, éclat plus large). La voyageuse tient sa lanterne au bout du bras ; jeu à la taille de l'écran et plein écran. Des ombres qui fondent dans ta lumière et des braseros à allumer.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 118,
-   "updated": "2026-11-25T17:24:23Z",
+   "updated": "2026-12-03T13:24:22Z",
    "langs": [
     "fr",
     "en"
@@ -3036,12 +3036,12 @@
    "repo": "NDesumeur/neodex-plugin-memoire",
    "name": "Mémoire",
    "description": "Le jeu de mémoire avec les logos de NeoDex : retourne les cartes deux par deux et retrouve toutes les paires en un minimum de coups. De 6 à 24 paires, logos tirés au hasard à chaque partie, chrono, et record de coups pour chaque taille. Pixel art : cartes au dos décoré qui se retournent pour de vrai, plateau à la taille de l'écran, plein écran, clavier et manette.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:24:40Z",
+   "updated": "2026-12-03T13:24:28Z",
    "langs": [
     "fr",
     "en"
@@ -3086,12 +3086,12 @@
    "repo": "NDesumeur/neodex-plugin-meteores",
    "name": "Météores",
    "description": "Jeu de tir spatial vertical : ton vaisseau tire tout seul, déplace-le au clavier ou à la souris pour détruire des météores qui se divisent, des drones en vagues et un vaisseau amiral toutes les 5 vagues. Seul le cockpit est vulnérable ; bombes, bouclier, aimant, vies et arme jusqu'au niveau 5, multiplicateur jusqu'à ×8, record de score et de vague. Grands textes en pixel art, musique et sons faits en direct, manette, plein écran. Frôler les tirs rapporte des points et remplit la jauge de bombe ; la bombe change les tirs en pièces ; Maj pour la visée lente.",
-   "version": "1.6.0",
+   "version": "1.6.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 122,
-   "updated": "2026-11-25T17:24:46Z",
+   "updated": "2026-12-03T13:24:34Z",
    "langs": [
     "fr",
     "en"
@@ -3286,12 +3286,12 @@
    "repo": "NDesumeur/neodex-plugin-mot-du-jour",
    "name": "Mot du jour",
    "description": "Trouve un mot français en 6 essais : la première lettre est donnée et la longueur change chaque jour (5 à 8 lettres), le même mot pour tout le monde. Vert : bien placée, jaune : ailleurs dans le mot, gris : absente ; les accents ne comptent pas et le mot doit exister. Partie libre de 5 à 8 lettres, grille de couleurs à partager, séries et statistiques par mode. Grandes cases et gros clavier en pixel art à la taille de l'écran, lettres qui se retournent une par une avec un son, et la définition du mot à la fin (Wiktionnaire). Trouve un mot français en 6 essais : la première lettre est donnée et la longueur change chaque jour (5 à 8 lettres), le même mot pour tout le monde. Vert : bien placée, jaune : ailleurs dans le mot, gris : absente ; les accents ne comptent pas et le mot doit exister. Partie libre de 5 à 8 lettres, grille de couleurs à partager, séries et statistiques par mode. Lettres qui se retournent une par une avec un son, et à la fin le mot expliqué : sa définition et son origine (Wiktionnaire).",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 120,
-   "updated": "2026-11-25T17:25:20Z",
+   "updated": "2026-12-03T13:24:41Z",
    "langs": [
     "fr",
     "en"
@@ -3411,12 +3411,12 @@
    "repo": "NDesumeur/neodex-plugin-neoman",
    "name": "Neo-Man",
    "description": "Jeu de labyrinthe en pixel art : NeoMe mange toutes les notes de musique pendant que quatre petits fantômes la poursuivent, chacun à sa façon (Prune la traque, Menthe lui coupe la route, Miel la prend à revers, Groseille rôde). Les disques les font fuir : c'est le moment de les attraper. Objets bonus du Studio, niveaux de plus en plus rapides, une vie de plus à 10 000 points. NeoMe a ses vrais sprites de NeoBestiary Studio. Quatre labyrinthes (Disco, Cristal, Jardin, Braise) qui changent tous les 3 niveaux ; plein écran et jeu à la taille de l'écran. Un mode Championnat de 5 minutes avec des fantômes endormis qui s'accrochent en file, et sept labyrinthes.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:25:38Z",
+   "updated": "2026-12-03T13:24:47Z",
    "langs": [
     "fr",
     "en"
@@ -3461,12 +3461,12 @@
    "repo": "NDesumeur/neodex-plugin-neonrush",
    "name": "Néon Rush",
    "description": "Course sans fin sur une autoroute synthwave à trois voies, sous un grand soleil rayé : saute les lasers, glisse sous les barres, change de voie devant les camions (certains foncent vers toi). Les obstacles arrivent sur le temps de la musique synthwave. Trois missions à la fois qui font monter ton multiplicateur de score ; bonus aimant, jetpack et pièces ×2 ; une chasse aux lettres chaque jour ; cinq personnages et quatre planches, chacun avec son pouvoir, à acheter avec tes pièces ; clavier, souris ou glissé au doigt ; plein écran.",
-   "version": "2.1.0",
+   "version": "2.1.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 32,
-   "updated": "2026-11-25T17:25:44Z",
+   "updated": "2026-12-03T13:24:53Z",
    "langs": [
     "fr",
     "en"
@@ -3561,12 +3561,12 @@
    "repo": "NDesumeur/neodex-plugin-orbite",
    "name": "Orbite",
    "description": "Jeu d'adresse à une touche : ton vaisseau tourne seul autour d'un soleil sur trois orbites, tu choisis seulement laquelle. Évite les astéroïdes qui traversent l'écran, quitte l'orbite intérieure quand le soleil clignote avant l'éruption, ramasse les cristaux à la suite pour un multiplicateur jusqu'à ×5. La vitesse monte, record et statistiques gardés. Plein écran et jeu à la taille de l'écran. Des systèmes stellaires aux orbites en ellipse, un turbo, un frein, un canon et quatre bonus.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:25:58Z",
+   "updated": "2026-12-03T13:24:59Z",
    "langs": [
     "fr",
     "en"
@@ -3636,12 +3636,12 @@
    "repo": "NDesumeur/neodex-plugin-panier",
    "name": "Panier",
    "description": "Jeu d'adresse : du basket en 60 secondes dans un gymnase en pixel art. Tire en arrière pour viser, le ballon rebondit vraiment sur le cercle et la planche. Paniers à 2 et 3 points, bonus sans toucher le cercle, séries EN FEU qui comptent double et un panier qui se met à bouger. Meilleur score et plus longue série. Un public qui se lève après tes paniers et applaudit quand tu es EN FEU, un ballon doré qui vaut 3 fois plus, plein écran et jeu à la taille de l'écran. Six ballons à débloquer, chacun avec sa physique.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:26:04Z",
+   "updated": "2026-12-03T13:25:12Z",
    "langs": [
     "fr",
     "en"
@@ -4336,12 +4336,12 @@
    "repo": "NDesumeur/neodex-plugin-sauterelle",
    "name": "Sauterelle",
    "description": "Jeu de saut en pixel art : une sauterelle bondit de feuille en feuille, toujours plus haut, du jardin au ciel, au crépuscule, à la nuit puis aux étoiles. Feuilles qui glissent, feuilles sèches qui cassent, nuages d'un seul saut, champignons ressorts, ailes de libellule et guêpes à écraser. Un record en mètres. Le décor change en montant (herbes hautes, arbres, gros nuages, puis la lune), les feuilles sont dessinées une à une, une coccinelle amie te porte un moment, et un bouton met le jeu en plein écran. Sept costumes à gagner, une fusée, une bulle protectrice et des araignées.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:27:50Z",
+   "updated": "2026-12-03T13:25:25Z",
    "langs": [
     "fr",
     "en"
@@ -4361,12 +4361,12 @@
    "repo": "NDesumeur/neodex-plugin-saut-stellaire",
    "name": "Saut stellaire",
    "description": "Course sans fin redessinée de zéro, à travers cinq biomes qui changent tous les 600 m : désert rouge, forêt de cristal, banquise, volcans, jungle alien. Saute (double saut, maintiens pour monter plus haut), reste au sol sous les météores, attrape les étoiles en série. Le Dévoreur te poursuit : chaque étoile le repousse. Pouvoirs à acheter avec les étoiles (aimant, triple saut, bouclier, seconde chance) et défi du jour.",
-   "version": "2.1.0",
+   "version": "2.1.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 125,
-   "updated": "2026-11-25T17:27:44Z",
+   "updated": "2026-12-03T13:25:18Z",
    "langs": [
     "fr",
     "en"
@@ -4386,12 +4386,12 @@
    "repo": "NDesumeur/neodex-plugin-sesame",
    "name": "Sésame",
    "description": "Jeu de logique : invente un mot de passe qui respecte seize règles de plus en plus tordues. Chaque règle respectée en dévoile une nouvelle et les anciennes doivent rester vraies : les chiffres doivent faire 20 alors qu'il faut aussi un calcul et l'heure qu'il est, un fromage mais pas plus de trois E, une capitale, une devinette, une longueur qui est un nombre premier… Meilleur temps. Bouton plein écran : la case et les règles prennent tout l'écran. Des règles tirées au hasard à chaque partie, et une partie du jour.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:27:56Z",
+   "updated": "2026-12-03T13:25:31Z",
    "langs": [
     "fr",
     "en"
@@ -4486,12 +4486,12 @@
    "repo": "NDesumeur/neodex-plugin-snuke",
    "name": "Snuke",
    "description": "Le jeu du serpent sur 24 × 24 cases, en six modes : classique (les bords tuent), sans bords, labyrinthe à quatre plateaux, mue (la queue se change en pierre tous les 5 fruits), chrono 60 secondes où rien ne tue, et vergers, où dix fruits donnent chacun leur vitesse et leurs points. Étoiles bonus, record par mode et statistiques. Nouveau style pixel art : serpent dessiné avec sa tête, ses yeux et sa langue, fruits et murs dessinés, panneau des records, bouton plein écran. Huit apparences de serpent à gagner en jouant.",
-   "version": "1.5.0",
+   "version": "1.5.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:28:08Z",
+   "updated": "2026-12-03T13:25:37Z",
    "langs": [
     "fr",
     "en"
@@ -4586,12 +4586,12 @@
    "repo": "NDesumeur/neodex-plugin-spirale",
    "name": "Spirale",
    "description": "Jeu d'adresse : une balle rebondit sur les plateaux d'une tour en spirale dessinée en pixel art. Tourne la tour pour la faire tomber par les trous, évite les cases rouges, et enchaîne trois plateaux pour arriver lancée et tout casser. Des niveaux de plus en plus serrés, une arrivée dorée au fond. Meilleur niveau et meilleur score. Bouton plein écran, et la tour grandit avec la fenêtre.",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:28:14Z",
+   "updated": "2026-12-03T13:25:43Z",
    "langs": [
     "fr",
     "en"
@@ -4711,12 +4711,12 @@
    "repo": "NDesumeur/neodex-plugin-taquin",
    "name": "Taquin",
    "description": "Le jeu de pièces à faire glisser, de 3 × 3 à 8 × 8 : remets dans l'ordre des chiffres, ton fond d'écran NeoDex ou ta propre image, à la souris (une ligne entière glisse d'un clic) ou aux flèches. Grilles toujours solubles, modèle visible en maintenant un bouton, numéros sur l'image en option ; record de coups et de temps pour chaque taille. Nouveau style pixel art, plateau à la taille de la fenêtre et sept images toutes prêtes en pixel art (paysages et animaux). Les moyennes de 5 et de 12 comme en compétition.",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 12,
-   "updated": "2026-11-25T17:28:33Z",
+   "updated": "2026-12-03T13:25:49Z",
    "langs": [
     "fr",
     "en"
@@ -4736,12 +4736,12 @@
    "repo": "NDesumeur/neodex-plugin-taupiniere",
    "name": "Taupinière",
    "description": "Jeu de réflexe : pendant une minute, des taupes sortent de neuf trous dans un potager. Tape-les avant qu'elles ne rentrent, à la souris, au doigt ou au pavé numérique. Taupes dorées qui rapportent gros, taupes casquées qui demandent deux coups, hérissons à ne pas toucher, et un multiplicateur pour les séries. Score et record. Bouton plein écran ; un jardinier râle quand on rate ; mode survie : une taupe qui s'échappe coûte une vie.",
-   "version": "1.2.0",
+   "version": "1.2.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:28:39Z",
+   "updated": "2026-12-03T13:25:55Z",
    "langs": [
     "fr",
     "en"
@@ -5536,12 +5536,12 @@
    "repo": "NDesumeur/neodex-plugin-traversee",
    "name": "Traversée",
    "description": "Un poussin avance le plus loin possible sur un chemin sans fin : prairies avec des arbres à contourner, routes pleines de voitures et de camions, rivières à franchir de tronc en tronc. L'écran avance tout seul et la difficulté monte jusqu'à la rangée 160. Au clavier ou à la souris. Le jeu s'adapte à la taille de l'écran, et un bouton le met en plein écran. Trois personnages à débloquer avec ton record (canard, lapin, robot) et de nouveaux terrains plus loin : voie ferrée, glace et lave. Huit personnages, et cinq d'entre eux emmènent dans leur monde (ville du futur, banquise, cimetière, jungle, planète).",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 10,
-   "updated": "2026-11-25T17:28:50Z",
+   "updated": "2026-12-03T13:26:01Z",
    "langs": [
     "fr",
     "en"
@@ -5561,12 +5561,12 @@
    "repo": "NDesumeur/neodex-plugin-triexpress",
    "name": "Tri express",
    "description": "Un jeu de réflexes au centre de tri : envoie chaque colis du tapis dans le bac de sa couleur avec ← ↓ →, avant qu'il passe la ligne. Les bacs se mélangent tous les 15 colis, les bombes doivent passer sans être triées, le combo multiplie les points jusqu'à ×5 et le tapis accélère. Trois erreurs et la journée est finie. Bouton plein écran et jeu à la taille de l'écran, tapis et colis plus grands, colis fragiles et doubles, et les bombes ne bloquent plus le jeu : elles filent vers le trou, et ↑ les y jette tout de suite. La règle change en route : par couleur, par forme ou par poids, annoncée par le patron.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 11,
-   "updated": "2026-11-25T17:28:55Z",
+   "updated": "2026-12-03T13:26:06Z",
    "langs": [
     "fr",
     "en"
@@ -5611,12 +5611,12 @@
    "repo": "NDesumeur/neodex-plugin-typenova",
    "name": "TypeNova",
    "description": "Le jeu de frappe spatial : des mots traversent l'écran, tape-les avant qu'ils n'atteignent ta fusée. Cinq difficultés, combos, mots dorés et bonus, modificateurs de partie, tutoriel et guide du jeu. Affronte le boss NEXUS-7 dans des duels au clavier, découvre l'histoire, monte de niveau pour débloquer skins de fusée, curseurs, thèmes, sons de frappe et 94 succès. Profil, records et historique de tes parties ; 16 polices et 4 langues (français, anglais, espagnol, allemand).",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "category": "Jeux",
    "approved": true,
    "stars": 0,
    "installs": 3,
-   "updated": "2026-11-25T17:29:08Z",
+   "updated": "2026-12-03T13:26:13Z",
    "langs": [
     "fr",
     "en"
@@ -5686,12 +5686,12 @@
    "repo": "NDesumeur/neodex-plugin-veillee",
    "name": "Veillée",
    "description": "Jeu de survie en pixel art : seul dans un pré la nuit, lanterne à la main, tu fais face à des vagues de chauves-souris, d'ombres, de citrouilles et de golems. Tes armes tirent toutes seules, tu te déplaces et tu ramasses des cristaux pour monter de niveau et choisir tes améliorations. Tiens 10 minutes jusqu'à l'aube. Le noir autour de la lanterne, les yeux qui brillent, deux grands corbeaux. Une arme au niveau 5 avec son objet complice évolue (Phare, Mille lames, Essaim, Orage). Version 1.1.0 : bouton plein écran, quatre personnages à débloquer avec leur arme de départ, trois nouvelles cartes (cimetière, forêt, ferme) et les améliorations choisies affichées pendant la partie.",
-   "version": "1.3.0",
+   "version": "1.3.1",
    "category": "Jeux",
    "approved": true,
    "stars": 1,
    "installs": 9,
-   "updated": "2026-11-25T17:29:20Z",
+   "updated": "2026-12-03T13:26:19Z",
    "langs": [
     "fr",
     "en"
