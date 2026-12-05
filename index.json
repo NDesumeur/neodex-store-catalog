@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updated": "2026-12-03T13:26:38Z",
+  "updated": "2026-12-05T22:54:29Z",
   "topic": "neodex-plugin",
   "plugins": [
     {
@@ -286,7 +286,7 @@
       "id": "neodex.music",
       "name": "NeoMusic",
       "repo": "NDesumeur/neodex-plugin-music",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "category": "Musique",
       "system": false,
       "type": "app",
@@ -298,7 +298,7 @@
         "system:main",
         "widget"
       ],
-      "description": "Lecteur de musique : playlists en streaming ou téléchargées, ajout depuis YouTube, SoundCloud, Deezer ou un fichier CSV, favoris, radar des sorties et découvertes chaque semaine. Égaliseur 10 bandes, limiteur, ReplayGain, mode sommeil, réveil, petit lecteur flottant et raccourcis globaux. Statistiques détaillées, 33 succès (aussi dans la page Trophées de NeoDex), niveaux qui débloquent thèmes, visualiseur et platine vinyle.",
+      "description": "Lecteur de musique : playlists en streaming ou téléchargées, ajout depuis YouTube, SoundCloud, Deezer ou un fichier CSV, favoris, radar des sorties et découvertes chaque semaine. Égaliseur 10 bandes, limiteur, ReplayGain, mode sommeil, réveil, petit lecteur flottant et raccourcis globaux. Statistiques détaillées, 58 succès (aussi dans la page Trophées de NeoDex), niveaux qui débloquent thèmes, visualiseur et platine vinyle.",
       "screenshots": [
         "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/1.jpg"
       ],
@@ -3634,7 +3634,7 @@
       "id": "neodex.radio",
       "name": "Radio",
       "repo": "NDesumeur/neodex-plugin-radio",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "category": "Musique",
       "system": false,
       "type": "app",
@@ -3648,7 +3648,7 @@
         "storage",
         "network"
       ],
-      "description": "Les radios web françaises en direct dans un vieux poste en pixel art : France Inter, franceinfo, France Culture, FIP et ses webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations par genre, favoris, volume et minuterie d'arrêt. Le son continue si tu changes d'onglet. Le titre en cours s'affiche pour les stations de Radio France.",
+      "description": "Les radios web françaises en direct dans un vieux poste en pixel art : France Inter, franceinfo, France Culture, FIP et ses webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations par genre, favoris, volume et minuterie d'arrêt. Le son continue si tu changes d'onglet. Le titre en cours s'affiche pour les stations de Radio France. Avec Radio Ado installée, elle devient une station du poste, habillé en bleu avec une fleur.",
       "syncMode": "fusion",
       "syncInfo": "Station, volume et favoris."
     },
