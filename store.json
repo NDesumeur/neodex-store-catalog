@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-03T13:30:06.792Z",
+ "updated": "2026-12-05T23:22:25.969Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -3281,20 +3281,20 @@
    "id": "neodex.music",
    "repo": "NDesumeur/neodex-plugin-music",
    "name": "NeoMusic",
-   "description": "Lecteur de musique : playlists en streaming ou téléchargées, ajout depuis YouTube, SoundCloud, Deezer ou un fichier CSV, favoris, radar des sorties et découvertes chaque semaine. Égaliseur 10 bandes, limiteur, ReplayGain, mode sommeil, réveil, petit lecteur flottant et raccourcis globaux. Statistiques détaillées, 33 succès (aussi dans la page Trophées de NeoDex), niveaux qui débloquent thèmes, visualiseur et platine vinyle.",
-   "version": "2.6.0",
+   "description": "Lecteur de musique : playlists en streaming ou téléchargées, ajout depuis YouTube, SoundCloud, Deezer ou un fichier CSV, favoris, radar des sorties et découvertes chaque semaine. Égaliseur 10 bandes, limiteur, ReplayGain, mode sommeil, réveil, petit lecteur flottant et raccourcis globaux. Statistiques détaillées, 58 succès (aussi dans la page Trophées de NeoDex), niveaux qui débloquent thèmes, visualiseur et platine vinyle.",
+   "version": "2.7.0",
    "category": "Musique",
    "approved": true,
    "stars": 1,
    "installs": 194,
-   "updated": "2026-11-25T17:25:32Z",
+   "updated": "2026-12-05T22:54:13Z",
    "langs": [
     "fr",
     "en"
    ],
    "en": {
     "name": "NeoMusic",
-    "description": "A music player: streamed or downloaded playlists, adding from YouTube, SoundCloud, Deezer or a CSV file, favourites, a release radar and weekly discoveries. 10-band equaliser, limiter, ReplayGain, sleep mode, alarm, a floating mini player and global shortcuts. Detailed statistics, 33 achievements (also in the NeoDex Trophies page), levels that unlock themes, a visualiser and a vinyl turntable."
+    "description": "A music player: streamed or downloaded playlists, adding from YouTube, SoundCloud, Deezer or a CSV file, favourites, a release radar and weekly discoveries. 10-band equaliser, limiter, ReplayGain, sleep mode, alarm, a floating mini player and global shortcuts. Detailed statistics, 58 achievements (also in the NeoDex Trophies page), levels that unlock themes, a visualiser and a vinyl turntable."
    },
    "rating": {
     "average": 0,
@@ -4056,20 +4056,45 @@
    "id": "neodex.radio",
    "repo": "NDesumeur/neodex-plugin-radio",
    "name": "Radio",
-   "description": "Les radios web françaises en direct dans un vieux poste en pixel art : France Inter, franceinfo, France Culture, FIP et ses webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations par genre, favoris, volume et minuterie d'arrêt. Le son continue si tu changes d'onglet. Le titre en cours s'affiche pour les stations de Radio France.",
-   "version": "1.2.0",
+   "description": "Les radios web françaises en direct dans un vieux poste en pixel art : France Inter, franceinfo, France Culture, FIP et ses webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations par genre, favoris, volume et minuterie d'arrêt. Le son continue si tu changes d'onglet. Le titre en cours s'affiche pour les stations de Radio France. Avec Radio Ado installée, elle devient une station du poste, habillé en bleu avec une fleur.",
+   "version": "1.3.0",
    "category": "Musique",
    "approved": true,
    "stars": 1,
    "installs": 6,
-   "updated": "2026-11-24T17:36:58Z",
+   "updated": "2026-12-05T22:54:24Z",
    "langs": [
     "fr",
     "en"
    ],
    "en": {
     "name": "Radio",
-    "description": "French web radio live in an old pixel art set: France Inter, franceinfo, France Culture, FIP and its webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations by genre, favourites, volume and sleep timer. Sound keeps playing if you switch tabs. The current track is shown for Radio France stations."
+    "description": "French web radio live in an old pixel art set: France Inter, franceinfo, France Culture, FIP and its webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations by genre, favourites, volume and sleep timer. Sound keeps playing if you switch tabs. The current track is shown for Radio France stations. With Radio Ado installed, it becomes a station of the set, dressed in blue with a flower."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
+   "id": "neodex.radioado",
+   "repo": "NDesumeur/neodex-plugin-radioado",
+   "name": "Radio Ado",
+   "description": "Une vraie radio qui ne passe que des chansons d'Ado, prises sur sa chaîne YouTube officielle : ses titres, ses reprises (歌ってみた) et les nouveautés dès leur sortie. On ne choisit pas : tout le monde entend la même chanson au même moment, comme à la radio. Ce qui passe ensuite avec l'heure, tes favoris et l'heure de leur prochain passage, avec la pochette de chaque chanson et un spectre qui suit la musique. Le son continue si tu changes d'onglet, s'allume depuis son widget sur l'accueil, et Radio Ado est aussi une station de l'appli Radio.",
+   "version": "1.0.0",
+   "category": "Musique",
+   "approved": true,
+   "stars": 0,
+   "installs": 1,
+   "updated": "2026-12-05T22:54:18Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Radio Ado",
+    "description": "A real radio that only plays songs by Ado, taken from her official YouTube channel: her own songs, her covers (歌ってみた) and new releases as soon as they come out. You don't pick: everyone hears the same song at the same moment, like on the radio. What plays next with its time, your favourites and when they play next, with each song's cover art and a spectrum that follows the music. The sound keeps playing when you switch tabs, turns on from its widget on the home page, and Radio Ado is also a station in the Radio app."
    },
    "rating": {
     "average": 0,
