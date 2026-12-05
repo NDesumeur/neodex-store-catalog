@@ -32,6 +32,8 @@ function ratings(issues) {
   return out;
 }
 
+// retirés du NeoStore (décision de Nolan, 05/12/2026) : leurs dépôts gardent le topic, mais NeoStore ne les montre plus
+const RETIRES = new Set(['neodex.bestiaire', 'neodex.bestiarystudio', 'neodex.arene']);
 async function build() {
   const index = json(fs.readFileSync(path.join(ROOT, 'index.json'), 'utf8')) || {}, approved = new Map((index.plugins || []).map(p => [p.id, p]));
   const repos = await all('/search/repositories?q=topic:neodex-plugin&per_page=100');
@@ -39,7 +41,7 @@ async function build() {
   const plugins = [];
   for (let i = 0; i < repos.length; i += 8) await Promise.all(repos.slice(i, i + 8).map(async r => {
     const m = json(await raw(r.full_name, 'plugin.json'));
-    if (!m || typeof m.id !== 'string') return;
+    if (!m || typeof m.id !== 'string' || RETIRES.has(m.id)) return;
     const en = json(await raw(r.full_name, 'locales/en.json')), a = approved.get(m.id);
     const rels = await all('/repos/' + r.full_name + '/releases?per_page=100').catch(() => []);
     // les installations : la version la plus téléchargée, pas la somme (chaque mise à jour retéléchargerait le zip et compterait la même personne plusieurs fois)

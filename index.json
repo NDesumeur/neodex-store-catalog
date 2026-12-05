@@ -1457,65 +1457,6 @@
       ]
     },
     {
-      "id": "neodex.bestiarystudio",
-      "name": "NeoBestiary Studio",
-      "repo": "NDesumeur/neodex-plugin-bestiarystudio",
-      "version": "1.10.0",
-      "category": "Création",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "system:main",
-        "notifications"
-      ],
-      "description": "Décris une créature en français : l'IA dessine 3 esquisses, tu choisis, et elle sort en personnage de jeu 64×64 dans les 4 directions avec une marche en 5 images, une fiche de bestiaire (types, rareté, statistiques, 2 à 4 attaques animées) et un portrait de combat. Crée aussi des objets, des attaques, des musiques et des mondes entiers (continents, rivières, villes, factions) où vivent tes créatures. Tout tourne en local sur ton PC (ComfyUI, carte NVIDIA 8 Go), modèles installés automatiquement. Nouveau : la file de nuit (écris tes créatures une par ligne, le Studio les invoque l'une après l'autre puis s'arrête) et la palette commune (les couleurs de 1 à 3 créatures de référence, imposées aux autres pour un bestiaire cohérent).",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bestiarystudio/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bestiarystudio/main/screenshots/2-directions.png",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bestiarystudio/main/screenshots/3-spritelab.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bestiarystudio/main/screenshots/4-bibliotheque.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : les créatures, modèles et images générés restent sur le PC qui a la carte graphique.",
-      "notifications": [
-        {
-          "type": "invocation",
-          "name": "Créature invoquée",
-          "description": "Chaque créature finie par l'invocation en boucle, avec son image."
-        }
-      ],
-      "compatibility": [
-        "windows"
-      ]
-    },
-    {
-      "id": "neodex.arene",
-      "name": "NeoBestiary Arène",
-      "repo": "NDesumeur/neodex-plugin-arene",
-      "version": "1.7.0",
-      "category": "Jeux · Aventure",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "system:main"
-      ],
-      "description": "Combats au tour par tour entre les créatures de NeoBestiary Studio, contre l'ordinateur ou à deux sur le même PC. Chaque créature a 2 à 4 attaques tirées de 204 techniques : statuts (brûlure, poison, gel, sommeil, paralysie…), crans de statistiques, précision, coups multiples, vol de vie, soins et renforts, avec une table des types de ×4 à ×¼. Garde, variantes de couleur, palmarès, et NeoMe avec ses attaques signature. Nouveau : les équipes de 3, avec des changements en cours de combat (l'ordinateur sait aussi changer quand il est en danger). Chaque créature a un talent passif (Rage, Carapace, Éclaireur, Régénération…), et le mode Draft fait choisir 3 créatures à tour de rôle parmi 9. Les coups se voient et s'entendent : un son par geste et par élément, la cible recule et blanchit sous le coup, la garde fait s'accroupir, les statuts se voient sur le corps (brûlure, gel, poison, sommeil), et les attaques épiques ou légendaires ont leur mise en scène.",
-      "dependencies": {
-        "neodex.bestiarystudio": ">=1.0.7"
-      },
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows"
-      ]
-    },
-    {
       "id": "neodex.enigmes",
       "name": "Valcendre",
       "repo": "NDesumeur/neodex-plugin-enigmes",
@@ -3710,6 +3651,31 @@
       "description": "Les radios web françaises en direct dans un vieux poste en pixel art : France Inter, franceinfo, France Culture, FIP et ses webradios, Mouv', France Musique, RFI, Nova, TSF Jazz, Radio Classique, Oui FM, Skyrock… 26 stations par genre, favoris, volume et minuterie d'arrêt. Le son continue si tu changes d'onglet. Le titre en cours s'affiche pour les stations de Radio France.",
       "syncMode": "fusion",
       "syncInfo": "Station, volume et favoris."
+    },
+    {
+      "id": "neodex.radioado",
+      "name": "Radio Ado",
+      "repo": "NDesumeur/neodex-plugin-radioado",
+      "version": "1.0.0",
+      "category": "Musique",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "compatibility": [
+        "windows",
+        "linux"
+      ],
+      "approved": true,
+      "permissions": [
+        "storage",
+        "music",
+        "widget",
+        "network:neodex-serveur.neodex.workers.dev",
+        "network:i.ytimg.com"
+      ],
+      "description": "Une vraie radio qui ne passe que des chansons d'Ado, prises sur sa chaîne YouTube officielle : ses titres, ses reprises (歌ってみた) et les nouveautés dès leur sortie. On ne choisit pas : tout le monde entend la même chanson au même moment, comme à la radio. Ce qui passe ensuite avec l'heure, tes favoris et l'heure de leur prochain passage, avec la pochette de chaque chanson et un spectre qui suit la musique. Le son continue si tu changes d'onglet, s'allume depuis son widget sur l'accueil, et Radio Ado est aussi une station de l'appli Radio.",
+      "syncMode": "fusion",
+      "syncInfo": "Favoris, volume et nombre de chansons écoutées. La liste des chansons n'est redemandée au serveur qu'une fois par semaine ; la chanson qui passe est calculée à partir de l'heure, sans rien demander."
     },
     {
       "id": "neodex.soldes",
