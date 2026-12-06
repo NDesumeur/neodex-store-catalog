@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-06T04:23:54.682Z",
+ "updated": "2026-12-06T05:22:41.207Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -1836,7 +1836,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1941,
+   "installs": 0,
    "updated": "2026-11-22T19:21:52Z",
    "langs": [
     "fr",
