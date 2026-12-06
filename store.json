@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-06T00:44:16.563Z",
+ "updated": "2026-12-06T04:23:54.682Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -2261,7 +2261,7 @@
    "category": "Sport",
    "approved": true,
    "stars": 1,
-   "installs": 14,
+   "installs": 15,
    "updated": "2026-11-19T23:35:53Z",
    "langs": [
     "fr",
