@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-05T23:22:25.969Z",
+ "updated": "2026-12-06T00:44:16.563Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -4086,7 +4086,7 @@
    "category": "Musique",
    "approved": true,
    "stars": 0,
-   "installs": 1,
+   "installs": 2,
    "updated": "2026-12-05T22:54:18Z",
    "langs": [
     "fr",
