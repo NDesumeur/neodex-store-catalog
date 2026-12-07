@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-07T00:44:24.956Z",
+ "updated": "2026-12-07T01:23:56.425Z",
  "plugins": [
   {
    "id": "neodex.adblock",
@@ -886,7 +886,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 0,
+   "installs": 10,
    "updated": "2026-11-25T17:21:44Z",
    "langs": [
     "fr",
@@ -3161,7 +3161,7 @@
    "category": "NeoDle",
    "approved": true,
    "stars": 1,
-   "installs": 0,
+   "installs": 11,
    "updated": "2026-11-25T17:25:08Z",
    "langs": [
     "fr",
