@@ -1,18 +1,18 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-07T17:23:04.964Z",
+ "updated": "2026-12-08T01:23:44.788Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
    "repo": "MrKazar/neodex-plugin-serveridle",
    "name": "Server Idle",
    "description": "Jeu idle de gestion de serveurs : remplis des racks de CPU, GPU, NPU et RAM, améliore chaque composant, l'alimentation et le refroidissement (de l'air au watercooling, à l'immersion puis à la cryogénie), honore les commandes des clients et fais grandir ton datacenter sur 4 générations de racks. Électricité, pannes, incidents, recherche, équipe et prestige.",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "category": "Jeux",
    "approved": false,
    "stars": 0,
    "installs": 2,
-   "updated": "2026-12-07T16:29:12Z",
+   "updated": "2026-12-08T01:08:29Z",
    "langs": [
     "fr",
     "en"
