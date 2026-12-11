@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-10T07:29:01.322Z",
+ "updated": "2026-12-11T14:27:56.764Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -1111,7 +1111,7 @@
    "category": "Décors",
    "approved": true,
    "stars": 0,
-   "installs": 1993,
+   "installs": 1994,
    "updated": "2026-11-22T19:21:22Z",
    "langs": [
     "fr",
