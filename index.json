@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updated": "2026-12-05T22:54:29Z",
+  "updated": "2026-12-14T00:10:10Z",
   "topic": "neodex-plugin",
   "plugins": [
     {
@@ -5130,6 +5130,27 @@
         "windows",
         "linux"
       ]
+    },
+    {
+      "id": "neodex.rupture",
+      "name": "Rupture",
+      "repo": "NDesumeur/neodex-plugin-rupture",
+      "version": "1.0.0",
+      "category": "Jeux",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage"
+      ],
+      "description": "Rogue-lite d'action en 3D : treize héros de marbre, chacun avec ses trois armes et sa capacité, descendent dans un temple qui se reconstruit à chaque descente. Plus de six cents créatures et cent vingt gardiens sur vingt-quatre étages et cinq routes, huit dieux et plus de deux cents bienfaits, trois cents reliques, des familiers, des salles consacrées, des modes La Relève et Le Panthéon, dix fins et une musique qui passe des cloches à l'orchestre.",
+      "syncMode": "fusion",
+      "compatibility": [
+        "windows",
+        "linux"
+      ],
+      "gamepad": true
     }
   ],
   "revoked": [
