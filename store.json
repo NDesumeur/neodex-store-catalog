@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-17T07:23:59.105Z",
+ "updated": "2026-12-17T08:24:19.423Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -211,7 +211,7 @@
    "category": "Jeux",
    "approved": true,
    "stars": 1,
-   "installs": 0,
+   "installs": 11,
    "updated": "2026-11-25T17:19:48Z",
    "langs": [
     "fr",
