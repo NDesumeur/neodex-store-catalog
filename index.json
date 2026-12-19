@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updated": "2026-12-14T00:10:10Z",
+  "updated": "2026-12-19T00:44:26Z",
   "topic": "neodex-plugin",
   "plugins": [
     {
@@ -5145,6 +5145,29 @@
         "storage"
       ],
       "description": "Rogue-lite d'action en 3D : treize héros de marbre, chacun avec ses trois armes et sa capacité, descendent dans un temple qui se reconstruit à chaque descente. Plus de six cents créatures et cent vingt gardiens sur vingt-quatre étages et cinq routes, huit dieux et plus de deux cents bienfaits, trois cents reliques, des familiers, des salles consacrées, des modes La Relève et Le Panthéon, dix fins et une musique qui passe des cloches à l'orchestre.",
+      "syncMode": "fusion",
+      "compatibility": [
+        "windows",
+        "linux"
+      ],
+      "gamepad": true
+    },
+    {
+      "id": "neodex.podium",
+      "name": "Podium",
+      "repo": "NDesumeur/neodex-plugin-podium",
+      "version": "1.0.0",
+      "category": "Jeux",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "files",
+        "rooms"
+      ],
+      "description": "Treize sports en 3D en 1 contre 1 : tennis, boxe, bowling, tirs au but, tir à l'arc, 100 m, golf, baseball, natation, tir au pigeon, billard, pétanque et basket. Contre l'ordi, à deux sur le même PC ou entre amis en ligne. Une saison de 20 tournois avec classement mondial, rivaux et sponsors, des coupes, 65 défis et un vestiaire à débloquer. Jour, nuit sous les projecteurs ou pluie.",
       "syncMode": "fusion",
       "compatibility": [
         "windows",
