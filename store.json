@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-17T13:25:08.935Z",
+ "updated": "2026-12-19T01:23:12.388Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -3820,6 +3820,31 @@
    "en": {
     "name": "Higher or Lower",
     "description": "Trivia game: the left card shows its number, guess whether the right one is higher or lower. Fourteen categories of real rounded numbers: population and area of countries, height of mountains, length of rivers, weight, speed and lifespan of animals, height of monuments, size of celestial bodies, year of inventions, population of French cities, calories in foods, birth year of famous people and release year of video games. Or all mixed. Best streak per category. A small pixel-art picture on each card (flags, mountains, rivers, animals, monuments, celestial bodies), end screen in a strip under the cards, full screen and a game that fits the screen. Trivia game: the left card shows its number, guess if the right one is higher or lower. Twenty categories of real numbers and a score to share."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
+   "id": "neodex.podium",
+   "repo": "NDesumeur/neodex-plugin-podium",
+   "name": "Podium",
+   "description": "Treize sports en 3D en 1 contre 1 : tennis, boxe, bowling, tirs au but, tir à l'arc, 100 m, golf, baseball, natation, tir au pigeon, billard, pétanque et basket. Contre l'ordi, à deux sur le même PC ou entre amis en ligne. Une saison de 20 tournois avec classement mondial, rivaux et sponsors, des coupes, 65 défis et un vestiaire à débloquer. Jour, nuit sous les projecteurs ou pluie.",
+   "version": "1.0.0",
+   "category": "Jeux",
+   "approved": true,
+   "stars": 0,
+   "installs": 1,
+   "updated": "2026-12-19T00:44:21Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Podium",
+    "description": "Thirteen one-on-one 3D sports: tennis, boxing, bowling, penalties, archery, 100 m, golf, baseball, swimming, clay shooting, pool, pétanque and basketball. Against the CPU, two players on the same PC or with friends online. A 20-tournament season with a world ranking, rivals and sponsors, cups, 65 challenges and a locker room to unlock. Day, night under floodlights, or rain."
    },
    "rating": {
     "average": 0,
