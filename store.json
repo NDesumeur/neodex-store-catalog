@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-21T00:44:57.950Z",
+ "updated": "2026-12-24T16:23:52.818Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -3803,31 +3803,6 @@
    }
   },
   {
-   "id": "neodex.plusmoins",
-   "repo": "NDesumeur/neodex-plugin-plusmoins",
-   "name": "Plus ou Moins",
-   "description": "Jeu de culture : la carte de gauche montre son chiffre, devine si celle de droite est plus haute ou plus basse. Quatorze catégories de vrais chiffres arrondis : population et superficie des pays, altitude des montagnes, longueur des fleuves, poids, vitesse et longévité des animaux, hauteur des monuments, taille des astres, année des inventions, habitants des villes de France, calories des aliments, naissance de personnages célèbres et sortie des jeux vidéo. Ou tout mélangé. Meilleure série par catégorie. Une petite image en pixel art sur chaque carte (drapeaux, montagnes, fleuves, animaux, monuments, astres), écran de fin dans un bandeau sous les cartes, plein écran et jeu à la taille de l'écran. Jeu de culture : la carte de gauche montre son chiffre, devine si celle de droite est plus haute ou plus basse. Vingt catégories de vrais chiffres et le score à partager.",
-   "version": "1.4.0",
-   "category": "Jeux",
-   "approved": true,
-   "stars": 1,
-   "installs": 10,
-   "updated": "2026-11-25T17:26:28Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Higher or Lower",
-    "description": "Trivia game: the left card shows its number, guess whether the right one is higher or lower. Fourteen categories of real rounded numbers: population and area of countries, height of mountains, length of rivers, weight, speed and lifespan of animals, height of monuments, size of celestial bodies, year of inventions, population of French cities, calories in foods, birth year of famous people and release year of video games. Or all mixed. Best streak per category. A small pixel-art picture on each card (flags, mountains, rivers, animals, monuments, celestial bodies), end screen in a strip under the cards, full screen and a game that fits the screen. Trivia game: the left card shows its number, guess if the right one is higher or lower. Twenty categories of real numbers and a score to share."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.podium",
    "repo": "NDesumeur/neodex-plugin-podium",
    "name": "Podium",
@@ -4039,13 +4014,9 @@
    "installs": 54,
    "updated": "2026-11-25T17:27:00Z",
    "langs": [
-    "fr",
-    "en"
+    "fr"
    ],
-   "en": {
-    "name": "Pulsar",
-    "description": "A circular rhythm game: notes rush towards a star from eight directions. Turn the shield with the mouse or arrows to catch the blue notes, and hit the pink rings with Space or a click as they land on the circle. The 1200 Rythme tracks rated from 1 to 10 stars, or levels created from your own music; combo and grades from S to D. The central star beats with the music and changes colour, end screen with the accuracy curve along the song. Red notes to dodge, spirals to follow, adjustable shield size, hidden notes, supernova on full combo, gamepad stick."
-   },
+   "en": null,
    "rating": {
     "average": 0,
     "count": 0,
@@ -4214,13 +4185,9 @@
    "installs": 11,
    "updated": "2026-11-24T16:15:48Z",
    "langs": [
-    "fr",
-    "en"
+    "fr"
    ],
-   "en": {
-    "name": "Network",
-    "description": "Tests your connection in about fifteen seconds: ping, jitter and loss to your router, to the internet and to a game server, DNS speed, and a sentence saying where the problem comes from (router, provider, DNS, slow Wi-Fi). Also lists the Wi-Fi networks saved on your PC, with their password to show or copy. The game server is picked from a list: Riot EUW (League of Legends, Valorant), Steam (Paris, Frankfurt, Amsterdam), Fortnite Europe or Battle.net Europe; your choice is kept. The app adapts to the screen size (cards and Wi-Fi on several columns on large screens). It also monitors outages continuously (every 10 s) and keeps a dated log with the cause (router or provider), to copy or save as CSV for your provider."
-   },
+   "en": null,
    "rating": {
     "average": 0,
     "count": 0,
