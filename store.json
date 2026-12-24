@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-24T19:38:51.249Z",
+ "updated": "2026-12-24T20:22:27.357Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -11,7 +11,7 @@
    "category": "Jeux",
    "approved": false,
    "stars": 0,
-   "installs": 3,
+   "installs": 4,
    "updated": "2026-12-08T01:08:29Z",
    "langs": [
     "fr",
@@ -2186,7 +2186,7 @@
    "category": "Jeux · Arcade",
    "approved": true,
    "stars": 0,
-   "installs": 0,
+   "installs": 2,
    "updated": "2026-12-24T19:21:32Z",
    "langs": [
     "fr",
@@ -2211,7 +2211,7 @@
    "category": "Jeux · Quiz et devinettes",
    "approved": true,
    "stars": 0,
-   "installs": 0,
+   "installs": 2,
    "updated": "2026-12-24T19:20:53Z",
    "langs": [
     "fr",
@@ -2261,7 +2261,7 @@
    "category": "Jeux · Cartes et plateau",
    "approved": true,
    "stars": 0,
-   "installs": 0,
+   "installs": 2,
    "updated": "2026-12-24T19:21:25Z",
    "langs": [
     "fr",
@@ -2311,7 +2311,7 @@
    "category": "Jeux · Réflexion",
    "approved": true,
    "stars": 0,
-   "installs": 0,
+   "installs": 2,
    "updated": "2026-12-24T19:21:19Z",
    "langs": [
     "fr",
@@ -2636,7 +2636,7 @@
    "category": "Jeux · Sport et course",
    "approved": true,
    "stars": 0,
-   "installs": 4,
+   "installs": 5,
    "updated": "2026-12-24T19:22:06Z",
    "langs": [
     "fr",
