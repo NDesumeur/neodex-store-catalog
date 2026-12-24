@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-24T19:27:17.609Z",
+ "updated": "2026-12-24T19:38:51.249Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -70,31 +70,6 @@
    "en": {
     "name": "AlgoFlow",
     "description": "Watch algorithms work, step by step: 8 sorts (bubble, insertion, selection, merge, quick, heap, Shell, counting), 2 searches (linear, binary) and 4 graph traversals on a grid you draw (breadth-first, depth-first, Dijkstra, A*) with walls, mud and mazes. The pseudo-code lights up line by line, comparisons and writes are counted, and you step forward, back or change the speed at will. New: a race between two sorts on the same array."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.alignements",
-   "repo": "NDesumeur/neodex-plugin-alignements",
-   "name": "Alignements",
-   "description": "Jeu de réflexion sur un plateau de 9 × 9 : clique sur une bille puis sur une case libre pour la déplacer par un chemin dégagé, et forme des lignes de cinq billes de la même couleur, droites ou en diagonale. Chaque coup sans ligne fait tomber trois nouvelles billes ; plus la ligne est longue, plus elle rapporte. La partie se termine quand le plateau est plein. Mode puzzle : dix plateaux à vider en un nombre de coups donné.",
-   "version": "1.3.1",
-   "category": "Jeux · Arcade",
-   "approved": true,
-   "stars": 1,
-   "installs": 10,
-   "updated": "2026-12-03T13:22:36Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Lineups",
-    "description": "A puzzle game on a 9 × 9 board: click a ball, then an empty square, to move it along a clear path, and make lines of five balls of the same colour, straight or diagonal. Every move without a line drops three new balls; the longer the line, the more it scores. The game ends when the board is full. Puzzle mode: ten boards to clear in a set number of moves."
    },
    "rating": {
     "average": 0,
@@ -420,31 +395,6 @@
    "en": {
     "name": "Cataclysm",
     "description": "Pixel art planet destruction game: each planet is made of thousands of pixels (crust, rock, magma, core) and every pixel torn off becomes debris pulled by gravity. Asteroids, comets that go right through, time bombs and black holes, in limited supply: seven planets to destroy, three stars each. Fullscreen, gamepad, sandbox mode (every weapon at will), slow motion when the planet bursts. Orbital laser, virus and moon; inhabited planets whose cities light up; water and lava flow into the craters."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.cheminee",
-   "repo": "NDesumeur/neodex-plugin-cheminee",
-   "name": "Cheminée",
-   "description": "Jeu d'escalade : un mineur grimpe une cheminée de volcan en sautant d'une paroi à l'autre. Maintiens pour charger le saut (plus tu maintiens, plus il monte, la trajectoire s'affiche), lâche pour sauter. Évite les crocs plantés dans les parois et les scies qui vont et viennent, ramasse les gemmes, et monte plus vite que la lave. Hauteur, gemmes et record. Magasin de gemmes (piolet, bottes, casque), trois paliers de décor (roche, cristaux, sortie du volcan sous les étoiles), manette, plein écran. Parois de glace et de mousse, pluie de cendres et éruptions.",
-   "version": "1.3.1",
-   "category": "Jeux · Adresse",
-   "approved": true,
-   "stars": 1,
-   "installs": 9,
-   "updated": "2026-12-03T13:23:25Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Chimney",
-    "description": "Climbing game: a miner climbs a volcano chimney by jumping from one wall to the other. Hold to charge the jump (the longer you hold, the higher it goes, and the path is shown), release to jump. Avoid the fangs stuck in the walls and the saws moving back and forth, pick up gems, and climb faster than the lava. Height, gems and record. Gem shop (ice axe, boots, helmet), three scenery levels (rock, crystals, the volcano's mouth under the stars), gamepad, fullscreen. Ice and moss walls, ash rain and eruptions."
    },
    "rating": {
     "average": 0,
@@ -2003,31 +1953,6 @@
    }
   },
   {
-   "id": "neodex.lanterne",
-   "repo": "NDesumeur/neodex-plugin-lanterne",
-   "name": "Lanterne",
-   "description": "Vol sans fin dans une grotte obscure : maintiens Espace ou le clic pour monter, relâche pour descendre. La flamme de la lanterne baisse sans arrêt ; ramasse les fioles d'huile, les cristaux et un feu de camp tous les 1000 m, évite la roche, les stalactites et les chauves-souris, que l'éclat de lumière fait fuir. Une nouvelle zone tous les 500 m, avec sa créature (araignées, poissons qui sautent, feux follets) et sa musique d'ambiance. Quatre lanternes à débloquer avec les cristaux (plus d'huile, éclat plus large). La voyageuse tient sa lanterne au bout du bras ; jeu à la taille de l'écran et plein écran. Des ombres qui fondent dans ta lumière et des braseros à allumer.",
-   "version": "1.3.1",
-   "category": "Jeux · Adresse",
-   "approved": true,
-   "stars": 1,
-   "installs": 118,
-   "updated": "2026-12-03T13:24:22Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Lantern",
-    "description": "An endless flight through a dark cave: hold Space or the mouse button to rise, release to fall. The lantern's flame keeps dimming; collect oil flasks, crystals and a campfire every 1000 m, avoid rock, stalactites and bats, which a burst of light scares away. A new zone every 500 m, with its creature (spiders, leaping fish, will-o'-the-wisps) and its ambient music. Four lanterns to unlock with crystals (more oil, wider flash). The traveller holds her lantern at arm's length; the game fits the screen and goes full screen. Shadows that melt in your light and braziers to light up."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.lol",
    "repo": "NDesumeur/neodex-plugin-lol",
    "name": "Invocateur",
@@ -2095,31 +2020,6 @@
    "en": {
     "name": "Metronome",
     "description": "A visual pixel art metronome: a pendulum keeping time, 30 to 260 beats per minute, time signatures from 2/4 to 12/8, per-beat accents (strong, normal, muted), eighths, triplets and sixteenths, four sounds and tap tempo. Clicks are sample-accurate and keep going if you switch tabs."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.mineur",
-   "repo": "NDesumeur/neodex-plugin-mineur",
-   "name": "Mineur",
-   "description": "Jeu de forage : creuse à gauche, à droite ou vers le bas dans une mine de 240 mètres tirée au hasard, à travers cinq couches de terre et de pierre. Ramasse cuivre, fer, argent, or, rubis, saphir, puis émeraude, améthyste, diamant, mithril et étoilite, de plus en plus précieux en profondeur, et remonte les vendre à la surface où le plein se fait tout seul. Améliore réservoir, soute et foret (jusqu'au niveau 5) pour la roche dure et la roche noire ; la lave et la panne sèche coûtent ta soute. Bruit du foret et de la caisse, plein écran. Nouveau : coque et moteur à améliorer, gaz, rochers qui tombent et chutes qui abîment la coque, vente détaillée avec l'amélioration suivante, une ville qui grandit avec les ventes, des paliers tous les 30 m, six reliques à collectionner et une créature tout au fond qui donne un prestige.",
-   "version": "1.3.0",
-   "category": "Jeux · Gestion et stratégie",
-   "approved": true,
-   "stars": 1,
-   "installs": 10,
-   "updated": "2026-11-25T17:24:52Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Minor",
-    "description": "A drilling game: dig left, right or down through a 240-metre random mine, across five layers of earth and stone. Collect copper, iron, silver, gold, ruby, sapphire, then emerald, amethyst, diamond, mithril and starstone, more precious the deeper you go, and bring them back up to sell at the surface, where the tank refills by itself. Upgrade the tank, hold and drill (up to level 5) for hard rock and black rock; lava and running dry cost you your hold. Drill and cash register sounds, full screen. New: hull and engine to upgrade, gas, falling boulders and falls that damage the hull, a detailed sale with the next upgrade, a town that grows with your sales, milestones every 30 m, six relics to collect and a creature at the very bottom that grants a prestige."
    },
    "rating": {
     "average": 0,
@@ -2345,31 +2245,6 @@
    "en": {
     "name": "NeoMe",
     "description": "Your companion: it lives on the home page and walks along the taskbar. Cuddles on click, tickles on double-click, a right-click menu to feed it, play ball (combo and record), put it to bed or rename it. Belly, joy and energy drop over time; it sleeps at night, dances to your music and levels up with every bit of attention. Fits the screen size: the big NeoMe grows with the window without going past its height; the empty wardrobe no longer shows. Three games of the day, one round each per day for a little XP: No Shadow (push crates and lanterns to stay in the shadows), Midnight Waves (mirrors to wake the creatures in order) and Hatching (roll the shell through a night garden). Its 17 auras (some shift colour or breathe) unlock as it levels up. New: never a chore. Time alone never makes it sad, it gently asks for food, and when you come back after a long absence, it throws a party."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.neonrush",
-   "repo": "NDesumeur/neodex-plugin-neonrush",
-   "name": "Néon Rush",
-   "description": "Course sans fin sur une autoroute synthwave à trois voies, sous un grand soleil rayé : saute les lasers, glisse sous les barres, change de voie devant les camions (certains foncent vers toi). Les obstacles arrivent sur le temps de la musique synthwave. Trois missions à la fois qui font monter ton multiplicateur de score ; bonus aimant, jetpack et pièces ×2 ; une chasse aux lettres chaque jour ; cinq personnages et quatre planches, chacun avec son pouvoir, à acheter avec tes pièces ; clavier, souris ou glissé au doigt ; plein écran.",
-   "version": "2.1.1",
-   "category": "Jeux · Adresse",
-   "approved": true,
-   "stars": 1,
-   "installs": 32,
-   "updated": "2026-12-03T13:24:53Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Neon Rush",
-    "description": "An endless run on a three-lane synthwave highway, under a big striped sun: jump over lasers, slide under bars, switch lanes in front of trucks (some rush towards you). Obstacles arrive on the beat of the synthwave music. Three missions at a time that raise your score multiplier; magnet, jetpack and double-coin power-ups; a letter hunt every day; five characters and four boards, each with its own power, to buy with your coins; keyboard, mouse or swipe; full screen."
    },
    "rating": {
     "average": 0,
@@ -2770,31 +2645,6 @@
    "en": {
     "name": "Zingi Sports",
     "description": "Thirteen one-on-one 3D sports: tennis, boxing, bowling, penalties, archery, 100 m, golf, baseball, swimming, clay shooting, pool, pétanque and basketball. Against the CPU, two players on the same PC or with friends online. A 20-tournament season with a world ranking, rivals and sponsors, cups, 65 challenges and a locker room to unlock. Day, night under floodlights, or rain."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.potager",
-   "repo": "NDesumeur/neodex-plugin-potager",
-   "name": "Potager",
-   "description": "Jeu de défense en pixel art : sur 5 rangées de potager, plante trèfles, radis, choux, orties et piments pour arrêter limaces, escargots, corbeaux, taupes et sangliers avant qu'ils atteignent la maison. Des graines à ramasser, une grande vague à chaque niveau, un chat par rangée en dernier recours, 20 niveaux de plus en plus durs : l'été, puis l'automne et l'hiver. Tournesol et citrouille en plus, jardin fleuri, plein écran et jeu à la taille de l'écran. Trois mini-jeux aux règles différentes : bowling de choux, tapis de graines, potager la nuit.",
-   "version": "1.3.0",
-   "category": "Jeux · Gestion et stratégie",
-   "approved": true,
-   "stars": 1,
-   "installs": 9,
-   "updated": "2026-11-25T17:26:41Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Veggie Patch",
-    "description": "Pixel art defense game: on 5 rows of vegetable patch, plant clovers, radishes, cabbages, nettles and chilis to stop slugs, snails, crows, moles and boars before they reach the house. Seeds to pick up, a big wave in every level, one cat per row as a last resort, 20 levels getting harder: summer, then autumn and winter. Sunflower and pumpkin added, a garden in bloom, full screen and a game that fits the screen. Three mini-games with different rules: cabbage bowling, seed conveyor, night garden."
    },
    "rating": {
     "average": 0,
@@ -3970,31 +3820,6 @@
    "en": {
     "name": "Units",
     "description": "A unit converter in 19 categories: length, mass, volume, area, time, speed, temperature, pressure, energy, power, data, internet speed, fuel consumption, cooking, shoe size, currencies and more. The value is shown in the chosen unit and in all the others at once; 31 currencies at the European Central Bank's daily rates. Larger text and table, category tabs that wrap without overlapping, columns sized to the screen."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.veillee",
-   "repo": "NDesumeur/neodex-plugin-veillee",
-   "name": "Veillée",
-   "description": "Jeu de survie en pixel art : seul dans un pré la nuit, lanterne à la main, tu fais face à des vagues de chauves-souris, d'ombres, de citrouilles et de golems. Tes armes tirent toutes seules, tu te déplaces et tu ramasses des cristaux pour monter de niveau et choisir tes améliorations. Tiens 10 minutes jusqu'à l'aube. Le noir autour de la lanterne, les yeux qui brillent, deux grands corbeaux. Une arme au niveau 5 avec son objet complice évolue (Phare, Mille lames, Essaim, Orage). Version 1.1.0 : bouton plein écran, quatre personnages à débloquer avec leur arme de départ, trois nouvelles cartes (cimetière, forêt, ferme) et les améliorations choisies affichées pendant la partie.",
-   "version": "1.3.1",
-   "category": "Jeux · Action et aventure",
-   "approved": true,
-   "stars": 1,
-   "installs": 9,
-   "updated": "2026-12-03T13:26:19Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Nightwatch",
-    "description": "Pixel art survival game: alone in a meadow at night, lantern in hand, you face waves of bats, shades, pumpkins and golems. Your weapons fire by themselves; you move around and pick up crystals to level up and choose your upgrades. Hold out 10 minutes until dawn. The darkness around the lantern, glowing eyes, two great crows. A weapon at level 5 with its partner item evolves (Lighthouse, Thousand blades, Swarm, Thunderstorm). Version 1.1.0: a full screen button, four characters to unlock with their starting weapon, three new maps (graveyard, forest, farm) and the chosen upgrades shown during the game."
    },
    "rating": {
     "average": 0,

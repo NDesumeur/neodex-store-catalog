@@ -39,6 +39,7 @@ const RETIRES = new Set(['neodex.bestiaire', 'neodex.bestiarystudio', 'neodex.ar
   'neodex.echecs', 'neodex.dames', 'neodex.puissance4', 'neodex.reversi', 'neodex.reussite', 'neodex.yams', 'neodex.flotte', 'neodex.bousculade',  // 24/12/2026 : réunis dans NeoTable, à envoyer en même temps que lui
   'neodex.rythme', 'neodex.neotha', 'neodex.pulsar', 'neodex.prisme', 'neodex.sillage', 'neodex.tambour', 'neodex.cavale', 'neodex.valse', 'neodex.ricochet', 'neodex.forge', 'neodex.constellation', 'neodex.aiguillage',  // 24/12/2026 : réunis dans Orbe
   'neodex.sautstellaire', 'neodex.plumo', 'neodex.grattciel', 'neodex.taupiniere', 'neodex.sauterelle', 'neodex.orbite', 'neodex.alunissage', 'neodex.funambule', 'neodex.triexpress', 'neodex.traversee', 'neodex.beffroi', 'neodex.carrefour', 'neodex.culbute', 'neodex.spirale', 'neodex.cassebriques', 'neodex.cascade', 'neodex.joyaux', 'neodex.compote', 'neodex.bulles', 'neodex.snuke', 'neodex.neoman', 'neodex.meteores', 'neodex.raquettes',  // 24/12/2026 : réunis dans NeoArcadex
+  'neodex.neonrush', 'neodex.lanterne', 'neodex.alignements', 'neodex.mineur', 'neodex.cheminee', 'neodex.potager', 'neodex.veillee',  // 24/12/2026 : supprimés par Nolan
   'neodex.reseau', 'neodex.processus', 'neodex.demarrage']);  // 24/12/2026 : réunis dans Mon PC (neodex.systeme)
 // du 23/11 au 02/12/2026, NeoDex retéléchargeait chaque minute les thèmes et décors installés (corrigé dans 3.4.9.1) : boucle.json dit combien
 // de téléchargements de chaque Release étaient cette boucle, et pas des installations

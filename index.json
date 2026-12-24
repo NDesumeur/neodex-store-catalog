@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updated": "2026-12-24T19:22:29Z",
+  "updated": "2026-12-24T19:38:51.242Z",
   "topic": "neodex-plugin",
   "plugins": [
     {
@@ -1031,54 +1031,6 @@
       ]
     },
     {
-      "id": "neodex.neonrush",
-      "name": "Néon Rush",
-      "repo": "NDesumeur/neodex-plugin-neonrush",
-      "version": "2.1.1",
-      "category": "Jeux · Adresse",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Course sans fin sur une autoroute synthwave à trois voies, sous un grand soleil rayé : saute les lasers, glisse sous les barres, change de voie devant les camions (certains foncent vers toi). Les obstacles arrivent sur le temps de la musique synthwave. Trois missions à la fois qui font monter ton multiplicateur de score ; bonus aimant, jetpack et pièces ×2 ; une chasse aux lettres chaque jour ; cinq personnages et quatre planches, chacun avec son pouvoir, à acheter avec tes pièces ; clavier, souris ou glissé au doigt ; plein écran.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neonrush/main/screenshots/1.jpg?v=2.1.1"
-      ]
-    },
-    {
-      "id": "neodex.lanterne",
-      "name": "Lanterne",
-      "repo": "NDesumeur/neodex-plugin-lanterne",
-      "version": "1.3.1",
-      "category": "Jeux · Adresse",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Vol sans fin dans une grotte obscure : maintiens Espace ou le clic pour monter, relâche pour descendre. La flamme de la lanterne baisse sans arrêt ; ramasse les fioles d'huile, les cristaux et un feu de camp tous les 1000 m, évite la roche, les stalactites et les chauves-souris, que l'éclat de lumière fait fuir. Une nouvelle zone tous les 500 m, avec sa créature (araignées, poissons qui sautent, feux follets) et sa musique d'ambiance. Quatre lanternes à débloquer avec les cristaux (plus d'huile, éclat plus large). La voyageuse tient sa lanterne au bout du bras ; jeu à la taille de l'écran et plein écran. Des ombres qui fondent dans ta lumière et des braseros à allumer.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-lanterne/main/screenshots/1.jpg?v=1.3.1"
-      ]
-    },
-    {
       "id": "neodex.football",
       "name": "Football",
       "repo": "NDesumeur/neodex-plugin-football",
@@ -1270,28 +1222,6 @@
       "videoEn": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/video.en.mp4"
     },
     {
-      "id": "neodex.alignements",
-      "name": "Alignements",
-      "repo": "NDesumeur/neodex-plugin-alignements",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de réflexion sur un plateau de 9 × 9 : clique sur une bille puis sur une case libre pour la déplacer par un chemin dégagé, et forme des lignes de cinq billes de la même couleur, droites ou en diagonale. Chaque coup sans ligne fait tomber trois nouvelles billes ; plus la ligne est longue, plus elle rapporte. La partie se termine quand le plateau est plein. Mode puzzle : dix plateaux à vider en un nombre de coups donné.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "gamepad": true
-    },
-    {
       "id": "neodex.archer",
       "name": "Archer",
       "repo": "NDesumeur/neodex-plugin-archer",
@@ -1313,30 +1243,6 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-archer/main/screenshots/1.jpg?v=1.3.1"
-      ]
-    },
-    {
-      "id": "neodex.mineur",
-      "name": "Mineur",
-      "repo": "NDesumeur/neodex-plugin-mineur",
-      "version": "1.3.0",
-      "category": "Jeux · Gestion et stratégie",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de forage : creuse à gauche, à droite ou vers le bas dans une mine de 240 mètres tirée au hasard, à travers cinq couches de terre et de pierre. Ramasse cuivre, fer, argent, or, rubis, saphir, puis émeraude, améthyste, diamant, mithril et étoilite, de plus en plus précieux en profondeur, et remonte les vendre à la surface où le plein se fait tout seul. Améliore réservoir, soute et foret (jusqu'au niveau 5) pour la roche dure et la roche noire ; la lave et la panne sèche coûtent ta soute. Bruit du foret et de la caisse, plein écran. Nouveau : coque et moteur à améliorer, gaz, rochers qui tombent et chutes qui abîment la coque, vente détaillée avec l'amélioration suivante, une ville qui grandit avec les ventes, des paliers tous les 30 m, six reliques à collectionner et une créature tout au fond qui donne un prestige.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mineur/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1781,31 +1687,6 @@
       ]
     },
     {
-      "id": "neodex.cheminee",
-      "name": "Cheminée",
-      "repo": "NDesumeur/neodex-plugin-cheminee",
-      "version": "1.3.1",
-      "category": "Jeux · Adresse",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'escalade : un mineur grimpe une cheminée de volcan en sautant d'une paroi à l'autre. Maintiens pour charger le saut (plus tu maintiens, plus il monte, la trajectoire s'affiche), lâche pour sauter. Évite les crocs plantés dans les parois et les scies qui vont et viennent, ramasse les gemmes, et monte plus vite que la lave. Hauteur, gemmes et record. Magasin de gemmes (piolet, bottes, casque), trois paliers de décor (roche, cristaux, sortie du volcan sous les étoiles), manette, plein écran. Parois de glace et de mousse, pluie de cendres et éruptions.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "phone": "1.0.0",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cheminee/main/screenshots/1.jpg?v=1.3.1"
-      ]
-    },
-    {
       "id": "neodex.bistrot",
       "name": "Bistrot",
       "repo": "NDesumeur/neodex-plugin-bistrot",
@@ -1878,30 +1759,6 @@
       ]
     },
     {
-      "id": "neodex.potager",
-      "name": "Potager",
-      "repo": "NDesumeur/neodex-plugin-potager",
-      "version": "1.3.0",
-      "category": "Jeux · Gestion et stratégie",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de défense en pixel art : sur 5 rangées de potager, plante trèfles, radis, choux, orties et piments pour arrêter limaces, escargots, corbeaux, taupes et sangliers avant qu'ils atteignent la maison. Des graines à ramasser, une grande vague à chaque niveau, un chat par rangée en dernier recours, 20 niveaux de plus en plus durs : l'été, puis l'automne et l'hiver. Tournesol et citrouille en plus, jardin fleuri, plein écran et jeu à la taille de l'écran. Trois mini-jeux aux règles différentes : bowling de choux, tapis de graines, potager la nuit.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-potager/main/screenshots/1.jpg?v=1.3.0"
-      ]
-    },
-    {
       "id": "neodex.grimpette",
       "name": "Grimpette",
       "repo": "NDesumeur/neodex-plugin-grimpette",
@@ -1923,30 +1780,6 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
         "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-grimpette/main/screenshots/1.jpg?v=1.4.1"
-      ]
-    },
-    {
-      "id": "neodex.veillee",
-      "name": "Veillée",
-      "repo": "NDesumeur/neodex-plugin-veillee",
-      "version": "1.3.1",
-      "category": "Jeux · Action et aventure",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de survie en pixel art : seul dans un pré la nuit, lanterne à la main, tu fais face à des vagues de chauves-souris, d'ombres, de citrouilles et de golems. Tes armes tirent toutes seules, tu te déplaces et tu ramasses des cristaux pour monter de niveau et choisir tes améliorations. Tiens 10 minutes jusqu'à l'aube. Le noir autour de la lanterne, les yeux qui brillent, deux grands corbeaux. Une arme au niveau 5 avec son objet complice évolue (Phare, Mille lames, Essaim, Orage). Version 1.1.0 : bouton plein écran, quatre personnages à débloquer avec leur arme de départ, trois nouvelles cartes (cimetière, forêt, ferme) et les améliorations choisies affichées pendant la partie.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-veillee/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
