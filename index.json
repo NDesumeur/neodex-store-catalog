@@ -18,7 +18,7 @@
       ],
       "description": "Calculatrice scientifique : tape une expression entière au clavier ou clique les touches, le résultat s'affiche en direct. Priorités et parenthèses, puissances, factorielle, pourcentage, trigonométrie en degrés ou radians, logarithmes, racines, π, e, Ans et produit implicite (2π). Les 50 derniers calculs restent dans un historique ; un clic sur un résultat le réutilise.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-calculatrice/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-calculatrice/main/screenshots/1.jpg?v=1.4.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : historique de calcul propre au PC.",
@@ -45,7 +45,7 @@
       ],
       "description": "Un convertisseur d'unités en 19 catégories : longueur, masse, volume, surface, temps, vitesse, température, pression, énergie, puissance, données, débit internet, consommation, cuisine, pointure, monnaies et plus. La valeur s'affiche dans l'unité choisie et dans toutes les autres à la fois ; 31 devises aux taux du jour de la Banque centrale européenne. Textes et tableau plus grands, onglets des catégories qui passent à la ligne sans se chevaucher, colonnes selon la taille de l'écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-unites/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-unites/main/screenshots/1.jpg?v=1.4.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien : les taux de change sont demandés à l'ouverture.",
@@ -74,7 +74,7 @@
       ],
       "description": "Traduit pendant que tu écris, entre 16 langues (français, anglais, espagnol, allemand, japonais, chinois, arabe…), avec la détection automatique de la langue de départ, un bouton pour inverser le sens et la copie en un clic. Les longs textes sont découpés aux fins de phrases. Service MyMemory, gratuit et sans compte (environ 5 000 caractères par jour) ; rien n'est enregistré. Zones de texte plus grandes, à la hauteur de la fenêtre, et textes agrandis ; sur un écran étroit, les deux zones passent l'une sous l'autre.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-traducteur/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-traducteur/main/screenshots/1.jpg?v=1.4.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien : le texte et sa traduction restent seulement à l'écran.",
@@ -101,7 +101,7 @@
       ],
       "description": "L'heure en direct dans les villes de ton choix : heure à la seconde, date, décalage avec toi et jour ou nuit, changements d'heure compris. Ajoute une ville en tapant son nom, retire-la d'un clic, et décale toutes les horloges jusqu'à 24 heures pour savoir quelle heure il sera là-bas. Chaque ville a son horloge à aiguilles en pixel art devant son ciel : jour, aube, crépuscule ou nuit étoilée, avec le soleil ou la lune sur leur arc. Textes plus grands, et la grille suit la taille de l'écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-horloge/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-horloge/main/screenshots/1.jpg?v=1.5.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes villes.",
@@ -127,7 +127,7 @@
       ],
       "description": "Laisse le hasard décider, en pixel art : une roue avec tes propres choix (et un mode qui retire le gagnant pour tirer un ordre de passage), de 1 à 6 dés de 4 à 100 faces qui roulent sur un tapis avec leur total, une pièce lancée qui tourne, un nombre entier tiré entre deux bornes et des équipes formées au hasard. Chaque tirage a son son. Tes choix sont gardés et synchronisés.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-hasard/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-hasard/main/screenshots/1.jpg?v=1.5.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes listes (roues, tirages).",
@@ -153,7 +153,7 @@
       ],
       "description": "Mesure ta vitesse de frappe : tape les mots affichés, le chrono démarre à la première lettre et les fautes s'allument en rouge. Modes au temps (15 s à 2 min) ou aux mots (25 ou 50), option ponctuation et majuscules, résultat en mots par minute avec vitesse brute et précision, record par mode et graphique de tes 20 dernières parties. Nouveau style pixel art, texte à taper bien gros qui suit la taille de la fenêtre, et les touches que tu rates le plus colorées sur le clavier.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-frappe/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-frappe/main/screenshots/1.jpg?v=1.5.1"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
@@ -177,7 +177,7 @@
       ],
       "description": "Suis tes comptes et tes livrets : soldes à recopier depuis ta banque d'un clic, dépenses, rentrées et virements, abonnements prélevés tout seuls à leur date. La prévision d'épargne calcule mois par mois sur 12 mois les intérêts (par an ou par mois) et tes versements, déborde sur l'autre livret quand un plafond est atteint et donne la date de ton objectif. Rien n'est relié à ta banque. S'adapte à la taille de l'écran ; chaque dépense a une catégorie (les anciennes sont devinées d'après leur libellé) et un graphique montre les dépenses du mois par catégorie, mois par mois. Import des relevés de banque (CSV de toutes les banques françaises, OFX) : un aperçu à cocher, les doublons écartés, les catégories devinées et apprises de tes choix.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-budget/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-budget/main/screenshots/1.jpg?v=1.4.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Comptes, opérations, abonnements et plan d'épargne.",
@@ -209,7 +209,7 @@
       ],
       "description": "Les matchs NBA de chaque nuit aux heures de Paris avec scores en direct, feuilles de match (quart-temps, stats des équipes et des joueurs, stats avancées eFG %, TS %, rythme), classement Est et Ouest avec playoffs et play-in, page de chaque équipe et fiches joueurs. Étoile sur tes équipes : leurs matchs en premier, dans ton emploi du temps et notifiés (début et score final). Données ESPN. Cartes de match plus grandes et largeur selon l'écran ; comparer deux joueurs côte à côte (moyennes de la saison) ; onglet Playoffs avec le tableau tiré du classement du moment ; moments forts du match avec les liens vers les vidéos.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-nba/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-nba/main/screenshots/1.jpg?v=1.3.1"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes équipes favorites.",
@@ -249,7 +249,7 @@
       ],
       "description": "Les prochains passages de tous les réseaux de France : bus, tram, métro, car et train (TER, Intercités, TGV), choisis dans le catalogue national transport.data.gouv.fr, plusieurs réseaux à la fois (par exemple Tadao, Ilévia et les TER Hauts-de-France). Recherche d'arrêt qui tolère les fautes ; temps réel quand le réseau le donne : retard exact, trajets supprimés, arrêts non desservis, véhicules suivis et alertes du réseau. Une cloche sur un arrêt favori prévient d'une perturbation dans l'heure (suppression, 10 min de retard ou plus, alerte), même onglet fermé. Itinéraire d'un arrêt à un autre, direct ou avec une correspondance ; un clic sur un passage montre le plan de la ligne avec le véhicule qui avance. Arrêts favoris et réseaux synchronisés. « Il faut partir » : une notification quand il est temps de quitter la maison pour un passage choisi, d’après l’heure réelle et ta marche jusqu’à l’arrêt.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-transports/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-transports/main/screenshots/1.png?v=2.1.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Réseaux choisis et arrêts favoris.",
@@ -300,12 +300,12 @@
       ],
       "description": "Lecteur de musique en pixel art : playlists en streaming ou téléchargées, import depuis YouTube, SoundCloud, Spotify, Deezer, Apple Music, une liste ou les fichiers du PC. Cinq mixes faits d'après tes écoutes, radar des sorties et découvertes chaque semaine. Égaliseur 10 bandes, lecture aléatoire intelligente, sommeil, réveil, raccourcis globaux, petit lecteur en trois formes et widget. Statistiques, 89 succès, niveaux qui débloquent thèmes, visualiseur et platine vinyle.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/1.jpg?v=3.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/2.jpg?v=3.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/3.jpg?v=3.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/4.jpg?v=3.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/5.jpg?v=3.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-music/main/screenshots/6.jpg?v=3.0.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Seuls les playlists, le niveau et les succès voyagent. Réglages, morceau en cours, file d'attente et historique d'écoute restent sur chaque appareil.",
@@ -334,7 +334,7 @@
       ],
       "description": "Jeu incrémental en pixel art, refait de zéro : bâtis une ville spatiale qui produit des crédits même NeoDex fermé, zoome sur ses quartiers et leurs habitants, attrape vaisseaux, fêtes, météores et marchand. Quatre couches qui changent les règles : colonies sur six planètes avec doctrines exclusives et défis, singularités et matière noire, puis une galaxie à conquérir.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-astropole/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-astropole/main/screenshots/1.jpg?v=2.1.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
@@ -358,7 +358,7 @@
       ],
       "description": "Défense de tourelles : place et améliore 9 tourelles (laser, plasma, givre, tesla, missiles, rail, acide, nova, relais), chacune avec deux spécialisations au choix au niveau 3, le long de la route pour arrêter des vagues d'ennemis qui éclatent, se blindent, se régénèrent ou ignorent le ralentissement, avec un vaisseau-mère toutes les 10 vagues. 30 cartes, 4 difficultés, une médaille à la vague 50, et des cristaux en bonus quand tu appelles la vague en avance. Route lumineuse avec des flèches qui montrent le sens des ennemis, plein écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-defense-spatiale/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-defense-spatiale/main/screenshots/1.jpg?v=1.5.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
@@ -382,7 +382,7 @@
       ],
       "description": "Le jeu du pendu avec des mots français : 17 thèmes ou tous mélangés, lettres au clic ou au clavier, accents ignorés (E trouve aussi É, È, Ê). Quatre niveaux, de 10 erreurs avec la première et la dernière lettre données jusqu'à 4 erreurs sur des mots longs ; indice contre une erreur, mot dévoilé en cas d'échec, séries de victoires gardées. Tout le jeu en pixel art (potence, mot en cases, clavier dessiné), plein écran et jeu à la taille de l'écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pendu/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pendu/main/screenshots/1.jpg?v=1.3.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
@@ -406,7 +406,7 @@
       ],
       "description": "Mots mêlés en français : retrouve les mots cachés en glissant de la première à la dernière lettre. 17 thèmes (animaux, pays, villes, métiers, sports, mangas…) ou tous mélangés, grilles de 10 × 10 à 20 × 20 avec 8 à 30 mots, et trois niveaux : 2 sens, avec diagonales, ou 8 sens à l'envers compris. Chronomètre et record par taille et niveau. Grille en pixel art à la taille de l'écran, avec un trait de couleur sur chaque mot trouvé.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mots-meles/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mots-meles/main/screenshots/1.jpg?v=1.3.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
@@ -430,7 +430,7 @@
       ],
       "description": "Jeu de pêche : dose ton lancer, attends la vraie touche, ferre vite puis fatigue le poisson en gérant la tension et ses départs à gauche ou à droite. 156 espèces sur 7 lieux, chacune avec ses heures, sa météo et ses appâts préférés ; la pluie, l'orage et le brouillard changent la pêche, et certaines espèces suivent les vraies saisons et la vraie lune. 5 cannes et 3 montages (canne légère pour les petites espèces, moulinet lourd pour les monstres), des appâts à fabriquer avec ce que tu trouves, trois légendes du village à pêcher au terme de leur histoire dans un combat en trois phases, un tournoi chaque semaine contre les pêcheurs du village, coffres au trésor, collection, défis du jour et niveau de pêcheur. Sons, musique douce et plein écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-peche/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-peche/main/screenshots/1.jpg?v=1.5.0"
       ],
       "syncMode": "progression",
       "syncInfo": "Poissons attrapés, matériel, pièces.",
@@ -457,7 +457,7 @@
         "neodex.peche": ">=1.0.0"
       },
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-aquarium/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-aquarium/main/screenshots/1.jpg?v=1.5.0"
       ],
       "syncMode": "progression",
       "syncInfo": "Ton aquarium, poissons, pièces.",
@@ -482,8 +482,8 @@
       ],
       "description": "Un traitement de texte complet : titres et styles, polices, couleurs, listes à puces, numérotées ou de tâches, tableaux, images, liens et sauts de page, rechercher et remplacer, plan du document et correcteur d'orthographe français et anglais. Ouvre les fichiers Word, HTML, Markdown et texte, exporte en PDF, Word, HTML, texte ou Markdown ; tes documents sont enregistrés tout seuls et synchronisés. Mode lecture plein écran (📖 : rien que la page, A− / A+ pour la taille, Échap pour sortir) ; la page s'ajuste à la largeur sur les petits écrans, colonne, barre d'outils et textes plus grands.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-docs/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-docs/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-docs/main/screenshots/1.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-docs/main/screenshots/1.png?v=1.3.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes documents.",
@@ -509,8 +509,8 @@
       ],
       "description": "Un tableur : formules avec près de 40 fonctions en français ou en anglais (SOMME, SI, RECHERCHEV, NB.SI…), recopie vers le bas, mise en forme et formats de nombres, tri, insertion de lignes et colonnes, plusieurs feuilles et graphiques en barres, courbes ou camembert. Ouvre et exporte Excel, OpenDocument, CSV et PDF ; classeurs enregistrés tout seuls et synchronisés. Les colonnes gardent leur largeur et la grille défile de côté, au lieu d'être tassée dans la fenêtre sur un petit écran ; cellules et textes un peu plus grands sur un grand écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sheets/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sheets/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sheets/main/screenshots/1.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sheets/main/screenshots/1.png?v=1.3.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes tableaux.",
@@ -535,8 +535,8 @@
       ],
       "description": "Des présentations : diapositives à partir de modèles (titre, deux colonnes, citation, chiffres clés…), textes, images et formes à placer à la souris, alignement et ordre des éléments, dix thèmes, transitions et notes de l'orateur. Mode présentation plein écran au clavier, export en PDF ; présentations enregistrées toutes seules et synchronisées entre tes PC. Export PowerPoint (.pptx) : textes, listes, formes, images, fonds et transitions restent modifiables dans PowerPoint. Colonnes, miniatures et textes selon la taille de l'écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-slides/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-slides/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-slides/main/screenshots/1.jpg?v=1.4.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-slides/main/screenshots/1.png?v=1.4.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes présentations.",
@@ -563,7 +563,7 @@
       ],
       "description": "Lecteur de PDF avec annotations : ouvre un fichier, glisse-le ou lis un PDF venu d'un site, zoom, pleine largeur et recherche dans tout le texte. Stylo, surligneur, notes posées sur la page et gomme en six couleurs, avec annulation. Les annotations sont gardées pour chaque PDF et synchronisées ; enregistre une copie simple ou annotée sans toucher à l'original. Sur un petit écran, la barre d'outils est plus compacte (deux rangées au lieu de trois) ; « toute la largeur » se réajuste quand la fenêtre change de taille ; textes agrandis. Plusieurs PDF ouverts en même temps, chacun dans son onglet, et un bouton plein écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pdf/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pdf/main/screenshots/1.png?v=1.3.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes annotations (tracés et notes) et tes PDF récents.",
@@ -587,8 +587,8 @@
       ],
       "description": "Trois outils de texte : comparer deux versions ligne par ligne (ajouts, retraits, modifications, majuscules et espaces ignorables), compter en direct mots, caractères, phrases, temps de lecture, mots les plus utilisés et limites Tweet, SMS, SEO ou bio Instagram, et corriger orthographe et typographie en français ou en anglais avec suggestions au clic droit et dictionnaire personnel. Nouvel onglet « Nettoyer » : espaces doubles, espaces en bout de ligne, lignes coupées recollées (copie d'un PDF), lignes vides en trop, caractères invisibles, et majuscules (début de phrase, tout en minuscules ou majuscules, une majuscule à chaque mot). Textes plus grands.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-outils-texte/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-outils-texte/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-outils-texte/main/screenshots/1.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-outils-texte/main/screenshots/1.png?v=1.3.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Mots ajoutés au dictionnaire et mots ignorés.",
@@ -614,7 +614,7 @@
       ],
       "description": "L'outil des couleurs : une pipette qui prend une couleur n'importe où sur l'écran, ses codes HEX, RGB, HSL, CMJN et CSS à copier, les harmonies (complémentaire, analogues, triade, carré, nuances), le contraste WCAG d'un texte sur un fond, et des palettes à créer, tirer d'une image, copier en CSS ou exporter, synchronisées entre tes PC. S'adapte à la taille de l'écran : pastilles, aperçu et noms des harmonies suivent la fenêtre, une colonne sur un écran étroit.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-couleurs/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-couleurs/main/screenshots/1.jpg?v=1.2.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes palettes.",
@@ -642,8 +642,8 @@
       ],
       "description": "Ta bibliothèque de GIF animés et d'images : ajoute-les depuis ton PC, un lien ou une page Giphy, ou colle-les, puis copie-les en un clic pour les coller dans Discord, WhatsApp ou un mail, toujours animés. Favoris, récents, collections par mots-clés, recherche et stickers NeoDex fournis, synchronisés entre tes PC. S'adapte à la taille de l'écran (vignettes et colonne des collections qui suivent la fenêtre) ; une bibliothèque vide affiche de nouveau l'aide au lieu de « Rien ne correspond ».",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gif-stickers/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gif-stickers/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gif-stickers/main/screenshots/1.jpg?v=1.2.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gif-stickers/main/screenshots/1.png?v=1.2.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes favoris.",
@@ -667,8 +667,8 @@
       ],
       "description": "Un journal intime, une page par jour enregistrée pendant que tu écris, avec ton humeur de 1 à 5. Un calendrier montre les jours écrits de la couleur de ton humeur ; clique un jour pour relire ou compléter sa page. Jours écrits ce mois-ci, total et série de jours d'affilée ; tout reste dans NeoDex et ta synchro. Le journal suit la taille de l'écran : la page remplit la hauteur, le calendrier et ses jours grandissent sur un grand écran, et tout passe en une colonne sur une fenêtre étroite.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-journal/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-journal/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-journal/main/screenshots/1.jpg?v=1.2.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-journal/main/screenshots/1.png?v=1.2.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes entrées.",
@@ -693,7 +693,7 @@
       ],
       "description": "Logiciel de dessin : pinceau, gomme, ligne, rectangle, ellipse (pleins ou non), remplissage, pipette, texte et sélection, chacun avec sa lettre au clavier. Annulation sur 40 étapes, zoom, rotation, miroir, recadrage, redimensionnement, 9 filtres et mode net sans lissage. Ouvre une image par glisser-déposer et enregistre en PNG, JPEG ou WebP. Calques : ajoute, duplique, cache, monte, descends, fusionne ou supprime des calques, règle leur opacité et renomme-les ; tous les outils dessinent dans le calque choisi. Colle une image du presse-papiers comme nouvelle image (Ctrl+V ou bouton Coller) ou dans un nouveau calque (Ctrl+Maj+V). Nouveau style pixel art : outils avec icônes dessinées, panneaux en cartes, cadre de l'image.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-paint/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-paint/main/screenshots/1.jpg?v=1.3.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Rien : tes dessins sont des fichiers image sur ton PC.",
@@ -718,7 +718,7 @@
       ],
       "description": "Change le format de tes fichiers : glisse-les, choisis le format de sortie, et le fichier converti est créé à côté de l'original, jamais écrasé. Images (PNG, JPG, WebP, ICO, AVIF…), sons (MP3, WAV, FLAC…), vidéos (MP4, WebM, GIF animé, son seul), tableaux (Excel, ODS, CSV, JSON) et documents (Word, Markdown, HTML vers PDF). Taille, qualité et recadrage en carré réglables ; ffmpeg requis pour les médias. Compression d'une vidéo pour Discord (MP4 sous 10 Mo), avant et après avec la taille gagnée, deux colonnes sur grand écran.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-convertir/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-convertir/main/screenshots/1.jpg?v=1.3.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : les fichiers convertis restent sur le PC.",
@@ -748,7 +748,7 @@
       ],
       "description": "La météo de ta ville ou d'une autre : temps actuel avec ressenti, vent, humidité, pression, UV, lever et coucher du soleil et qualité de l'air ; les 36 prochaines heures en courbe avec le risque de pluie ; les prévisions sur 10 jours avec températures, pluie et vent. Données Open-Meteo, sans compte. S'adapte à la taille de l'écran : largeur, grande température, heures et jours agrandis sur grand écran, graphique qui se redessine quand la fenêtre change ; sur petite fenêtre, la liste des 10 jours garde l'essentiel. La pluie des 2 prochaines heures au quart d’heure (« pluie vers 14 h 30, dans 15 min ») et le radar de pluie animé des 2 dernières heures.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-meteo/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-meteo/main/screenshots/1.png?v=1.3.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien dans le plugin : ta ville est un réglage de NeoDex (Paramètres), synchronisé avec tes autres réglages.",
@@ -799,12 +799,12 @@
       ],
       "description": "Dis-moi ce qui ralentit mon PC. Le résumé regarde le processeur, la mémoire, les disques, la carte graphique, le démarrage et la connexion, puis dit en clair ce qui coince, avec un bouton pour agir. Le boîtier dessiné vit avec tes mesures : ventilateurs, barrettes et disques s'animent selon la charge. Et aussi : les courbes des 5 dernières minutes, les programmes ouverts expliqués en clair et à fermer, ce que prend chaque plugin de NeoDex, les programmes lancés au démarrage, un test de connexion jusqu'au serveur de jeu, un relevé des coupures Internet pour ton opérateur et les Wi-Fi enregistrés. Réunit Système, Réseau, Processus et Démarrage.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/1.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/2.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/3.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/4.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/5.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-systeme/main/screenshots/6.jpg?v=2.0.0"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien : tout est mesuré en direct. Le relevé des coupures reste sur ce PC.",
@@ -830,7 +830,7 @@
       ],
       "description": "Ton compagnon : il vit sur l'accueil et se promène dans la barre des tâches. Câlins au clic, chatouilles au double-clic, menu au clic droit pour le nourrir, jouer à la balle (combo et record), le coucher ou le renommer. Ventre, joie et énergie baissent avec le temps ; il dort la nuit, danse sur ta musique et monte de niveau à chaque attention. S'adapte à la taille de l'écran : le grand NeoMe grandit avec la fenêtre sans dépasser sa hauteur ; la garde-robe vide ne s'affiche plus. Trois jeux du jour, une partie chacun par jour pour un peu d'XP : Pas d'ombre (pousse caisses et lanternes pour rester dans l'ombre), Ondes de minuit (des miroirs pour réveiller les créatures dans l'ordre) et Éclosion (fais rouler la coquille dans un jardin de nuit). Ses 17 auras (certaines changent de couleur ou respirent) se débloquent en montant de niveau. Nouveau : jamais une corvée. Le temps seul ne le rend jamais triste, il réclame doucement à manger, et quand tu reviens après une longue absence, il fait la fête.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neome/main/screenshots/1.png"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neome/main/screenshots/1.png?v=1.5.0"
       ],
       "syncMode": "progression",
       "syncInfo": "Niveau, humeur, objets ; le plus avancé gagne.",
@@ -859,7 +859,7 @@
       ],
       "description": "Le calendrier des sorties d'animes d'après AniList : tous les épisodes du jour, triés par heure ou par popularité, et tes animes suivis avec le compte à rebours jusqu'au prochain épisode. Leurs sorties des 45 prochains jours s'ajoutent à ton emploi du temps, un rappel arrive 10 minutes avant chaque épisode, et ta liste s'importe depuis FRAnime ou une liste de titres. S'adapte à la taille de l'écran : sur grand écran, les sorties du jour se rangent sur deux colonnes, les affiches et les textes grandissent. Un clic sur « ✓ ÉP. 8 VU » note l’épisode vu, chaque anime dit combien il en reste à rattraper, et ta liste « en cours » d’AniList (pseudo public) s’ajoute avec tes épisodes vus.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sorties-anime/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sorties-anime/main/screenshots/1.jpg?v=1.4.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Animes suivis et masqués, réglages de l'agenda et des rappels.",
@@ -890,9 +890,9 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/3.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/1.jpg?v=1.4.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/2.jpg?v=1.4.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-miseajour/main/screenshots/3.jpg?v=1.4.0"
       ]
     },
     {
@@ -939,7 +939,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-atelier/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-atelier/main/screenshots/1.jpg?v=1.4.0"
       ]
     },
     {
@@ -957,8 +957,8 @@
       ],
       "description": "La grande horloge de Valcendre s'est arrêtée : retrouve ses 192 rouages en résolvant les énigmes illustrées des habitants de neuf quartiers. Allumettes, rivières, vases, tuyaux, labyrinthes, picross, carrés latins, cadenas, menteurs et devinettes ; des bougies pour allumer les indices, un brouillon pour griffonner, une explication après chaque énigme et une histoire jusqu'au redémarrage de l'horloge. Version 1.2.0 : un neuvième quartier, la Gare, avec deux nouveaux genres d'énigmes (bagages à pousser, voies à relier), un carnet pour rejouer les énigmes réussies, des buts écrits en clair et des numéros d'énigme dans chaque quartier.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-enigmes/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-enigmes/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-enigmes/main/screenshots/1.jpg?v=1.4.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-enigmes/main/screenshots/2.jpg?v=1.4.0"
       ],
       "syncMode": "progression",
       "syncInfo": "Énigmes résolues, avancement.",
@@ -985,7 +985,7 @@
       ],
       "description": "L'historique de tout ce que tu copies dans Windows, textes et images, même NeoDex en arrière-plan. Ctrl+Alt+H ouvre une petite liste au-dessus de l'appli où tu es : tu tapes pour chercher, Entrée colle directement, toujours sans mise en forme. Recherche, éléments épinglés qui ne partent jamais, doublons remontés en tête, pause et effacement. Les 200 derniers textes et 40 dernières images sont gardés sur ton PC, et les mots de passe copiés depuis un gestionnaire ne sont jamais enregistrés.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-presse-papiers/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-presse-papiers/main/screenshots/1.jpg?v=1.1.1"
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : l'historique du presse-papiers est propre à chaque PC.",
@@ -1012,9 +1012,9 @@
       ],
       "description": "Un lecteur de flux sans algorithme : colle un flux RSS ou Atom, l'adresse d'un site ou une chaîne YouTube, et les articles arrivent dans l'ordre de parution, rangés par date avec extrait et image. Lecture dans un panneau, liste « plus tard », filtre par source, recherche, et mise à jour toutes les 30 minutes même onglet fermé, avec widget d'accueil et notification des nouveautés.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/3.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/1.jpg?v=1.1.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/2.jpg?v=1.1.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-flux/main/screenshots/3.jpg?v=1.1.0"
       ],
       "syncMode": "fusion",
       "syncInfo": "Tes flux RSS et les articles lus.",
@@ -1051,7 +1051,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neonrush/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neonrush/main/screenshots/1.jpg?v=2.1.1"
       ]
     },
     {
@@ -1075,7 +1075,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-lanterne/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-lanterne/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -1106,7 +1106,7 @@
       ],
       "phone": "1.0.1",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-football/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-football/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -1169,7 +1169,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-prixjeux/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-prixjeux/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -1216,7 +1216,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-minigolf/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-minigolf/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1259,12 +1259,12 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/1.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/2.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/3.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/4.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/5.jpg?v=2.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/6.jpg?v=2.0.0"
       ],
       "video": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/video.mp4",
       "videoEn": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-orbe/main/screenshots/video.en.mp4"
@@ -1312,7 +1312,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-archer/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-archer/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -1336,7 +1336,7 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mineur/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mineur/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1362,7 +1362,7 @@
       "syncInfo": "Les derniers nombres et le texte saisis.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bitwise/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bitwise/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1388,7 +1388,7 @@
       "syncInfo": "Le motif en cours et tes motifs gardés.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pattern/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pattern/main/screenshots/1.jpg?v=1.0.1"
       ]
     },
     {
@@ -1414,7 +1414,7 @@
       "syncInfo": "La méthode choisie, le texte et les clés (jamais le mot de passe AES).",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cipher/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cipher/main/screenshots/1.jpg?v=1.0.2"
       ]
     },
     {
@@ -1440,7 +1440,7 @@
       "syncInfo": "Tes fonctions, les curseurs et la vue.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-graphix/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-graphix/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1466,7 +1466,7 @@
       "syncInfo": "La grille, la règle et la vitesse.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-vie/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-vie/main/screenshots/1.jpg?v=1.1.1"
       ]
     },
     {
@@ -1492,7 +1492,7 @@
       "syncInfo": "L'algorithme choisi, la vitesse et la grille dessinée.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-algoflow/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-algoflow/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1518,7 +1518,7 @@
       "syncInfo": "Le circuit dessiné et la vitesse de l'horloge.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gateworks/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-gateworks/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1544,7 +1544,7 @@
       "syncInfo": "Les 3 courbes, la durée et tes préréglages gardés.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-motion/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-motion/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -1571,7 +1571,7 @@
       "syncInfo": "Le contenu (sans mot de passe Wi-Fi), les réglages et les codes gardés.",
       "phone": "1.1.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-qraft/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-qraft/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1597,7 +1597,7 @@
       "syncInfo": "Toutes les lettres dessinées, les réglages et le texte d'aperçu.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pixelfont/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pixelfont/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1623,7 +1623,7 @@
       "syncInfo": "Le dessin, toutes ses images, la palette et la vitesse.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pixelstudio/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-pixelstudio/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -1649,7 +1649,7 @@
       "syncInfo": "Les 4 motifs, l'ordre, le tempo et les réglages des voies.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bittune/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bittune/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1675,7 +1675,7 @@
       "syncInfo": "Le dernier tableau ouvert (s'il n'est pas trop gros).",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-dataforge/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-dataforge/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -1701,7 +1701,7 @@
       "syncInfo": "Le son en cours et les 12 pads.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sounddeck/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sounddeck/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -1727,7 +1727,7 @@
       "syncInfo": "Les dernières adresses et le découpage saisis.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-networld/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-networld/main/screenshots/1.jpg?v=1.0.1"
       ]
     },
     {
@@ -1753,7 +1753,7 @@
       "syncInfo": "Le montage (clips, réglages) et les médias de 15 Mo au plus.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-clipforge/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-clipforge/main/screenshots/1.jpg?v=3.1.0"
       ]
     },
     {
@@ -1777,7 +1777,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-faisceaux/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-faisceaux/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -1802,7 +1802,7 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "phone": "1.0.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cheminee/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cheminee/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -1826,7 +1826,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bistrot/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bistrot/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1850,7 +1850,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cataclysme/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cataclysme/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1874,7 +1874,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-virage/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-virage/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1898,7 +1898,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-potager/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-potager/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -1922,7 +1922,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-grimpette/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-grimpette/main/screenshots/1.jpg?v=1.4.1"
       ]
     },
     {
@@ -1946,7 +1946,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-veillee/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-veillee/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -1970,7 +1970,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-plusmoins/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-plusmoins/main/screenshots/1.jpg?v=1.4.0"
       ]
     },
     {
@@ -1994,7 +1994,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-quatuor/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-quatuor/main/screenshots/1.jpg?v=1.4.0"
       ]
     },
     {
@@ -2018,7 +2018,7 @@
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-panier/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-panier/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -2043,7 +2043,7 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "gamepad": true,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-anagrammes/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-anagrammes/main/screenshots/1.jpg?v=1.3.1"
       ]
     },
     {
@@ -2068,7 +2068,7 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "gamepad": true,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-calcul/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-calcul/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -2094,7 +2094,7 @@
       "syncMode": "fusion",
       "syncInfo": "Tes capsules (scellées ou ouvertes) suivent ton compte.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-capsule/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-capsule/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -2122,7 +2122,7 @@
       "syncMode": "fusion",
       "syncInfo": "Ta ville suit ton compte.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ciel/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ciel/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -2148,7 +2148,7 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "gamepad": true,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-geo/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-geo/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -2172,7 +2172,7 @@
       "syncMode": "fusion",
       "syncInfo": "Tempo, mesure, sons et accents.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-metronome/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-metronome/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -2197,7 +2197,7 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "gamepad": true,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-periodique/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-periodique/main/screenshots/1.jpg?v=1.0.2"
       ]
     },
     {
@@ -2222,7 +2222,7 @@
       "syncMode": "fusion",
       "syncInfo": "Station, volume et favoris.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-radio/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-radio/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -2250,7 +2250,7 @@
       "syncMode": "fusion",
       "syncInfo": "Favoris, volume et nombre de chansons écoutées. La liste des chansons n'est redemandée au serveur qu'une fois par semaine ; la chanson qui passe est calculée à partir de l'heure, sans rien demander.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-radioado/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-radioado/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -2278,7 +2278,7 @@
       "syncInfo": "Tes produits suivis et leur historique de prix suivent ton compte.",
       "neodex": ">=3.4.2",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-soldes/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-soldes/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -2302,7 +2302,7 @@
       "syncMode": "fusion",
       "syncInfo": "Tes cartes suivent ton compte.",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-tilemap/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-tilemap/main/screenshots/1.jpg?v=1.2.0"
       ]
     },
     {
@@ -2327,12 +2327,12 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
       "gamepad": false,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/1.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/2.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/3.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/4.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/5.jpg?v=1.3.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-ramaltman/main/screenshots/6.jpg?v=1.3.0"
       ]
     },
     {
@@ -2357,7 +2357,7 @@
       "gamepad": false,
       "neodex": ">=3.1.16",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-vpn/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-vpn/main/screenshots/1.jpg?v=1.1.0"
       ]
     },
     {
@@ -2409,7 +2409,7 @@
       "phone": "1.0.0",
       "neodex": ">=3.4.2",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-chronobox/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-chronobox/main/screenshots/1.jpg?v=1.3.0"
       ]
     },
     {
@@ -2430,8 +2430,8 @@
       "description": "Un thème bleu et noir en hommage à Ado : son illustration en fond, des roses bleues dans les coins avec des autocollants gyaru qui scintillent, Abo (la peluche du mème « I am Ado ») assis au bord de chaque cadre et qui se promène dans la barre des tâches, la liste de ses chansons qui défile en bas et un titre NeoDex gras et lisible, repris sur la barre des tâches. Thème de fan, sans lien officiel avec l'artiste.",
       "neodex": ">=3.2.2",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ado/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ado/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ado/main/screenshots/1.jpg?v=1.0.2",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ado/main/screenshots/2.jpg?v=1.0.2"
       ]
     },
     {
@@ -2454,8 +2454,8 @@
       ],
       "description": "Le jeu de frappe spatial : des mots traversent l'écran, tape-les avant qu'ils n'atteignent ta fusée. Cinq difficultés, combos, mots dorés et bonus, modificateurs de partie, tutoriel et guide du jeu. Affronte le boss NEXUS-7 dans des duels au clavier, découvre l'histoire, monte de niveau pour débloquer skins de fusée, curseurs, thèmes, sons de frappe et 94 succès. Profil, records et historique de tes parties ; 16 polices et 4 langues (français, anglais, espagnol, allemand).",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-typenova/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-typenova/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-typenova/main/screenshots/1.jpg?v=1.1.1",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-typenova/main/screenshots/2.jpg?v=1.1.1"
       ],
       "syncMode": "progression",
       "syncInfo": "Niveau, succès, records, réglages et historique des parties."
@@ -2478,8 +2478,8 @@
       "description": "NeoDex sous l'eau : ton bassin préféré de l'appli Aquarium devient le fond d'écran, avec tes poissons qui traversent l'écran et des bulles qui montent derrière les cadres. Des cadres en verre bleu au bord turquoise. Sans l'appli Aquarium (ou avant de l'ouvrir), un bassin tropical d'exemple.",
       "neodex": ">=3.2.2",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aquarium/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aquarium/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aquarium/main/screenshots/1.jpg?v=1.0.1",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aquarium/main/screenshots/2.jpg?v=1.0.1"
       ]
     },
     {
@@ -2501,8 +2501,8 @@
       "description": "Écran à phosphore vert : une seule police de console, du texte qui luit, un balayage marqué. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-terminal/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-terminal/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-terminal/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-terminal/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2524,8 +2524,8 @@
       "description": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-poche/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-poche/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-poche/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-poche/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2547,8 +2547,8 @@
       "description": "Coucher de soleil rétro : dégradés rose et orange, titres chromés, grille d’horizon. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-synthwave/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-synthwave/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-synthwave/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-synthwave/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2570,8 +2570,8 @@
       "description": "Les boîtes de dialogue d’un jeu de rôle : double cadre doré sur parchemin sombre. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-grimoire/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-grimoire/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-grimoire/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-grimoire/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2593,8 +2593,8 @@
       "description": "Moderne : panneaux translucides et flous, coins arrondis, texte net. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-verre/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-verre/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-verre/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-verre/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2616,8 +2616,8 @@
       "description": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-plan/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-plan/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-plan/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-plan/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2639,8 +2639,8 @@
       "description": "Noir et blanc, traits épais, ombres portées franches et trame de points. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-manga/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-manga/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-manga/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-manga/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2662,8 +2662,8 @@
       "description": "Pastel doux, rose et vert tendre, coins ronds, sans balayage. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sakura/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sakura/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sakura/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sakura/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2685,8 +2685,8 @@
       "description": "Fond marin : bleus profonds, lueurs bioluminescentes, cadres fins. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-abysses/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-abysses/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-abysses/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-abysses/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2708,8 +2708,8 @@
       "description": "Néon jaune et cyan sur béton nocturne : coins coupés, bandes de danger, texte qui grésille. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-cyber/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-cyber/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-cyber/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-cyber/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2731,8 +2731,8 @@
       "description": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-foret/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-foret/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-foret/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-foret/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2754,8 +2754,8 @@
       "description": "Une salle d’arcade : rouge, jaune et bleu francs, gros contours noirs, chiffres à points. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-arcade/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-arcade/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-arcade/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-arcade/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2777,8 +2777,8 @@
       "description": "Un vrai tableau noir d’école : traits à la craie blanche, rose et bleue, cadre en bois, traces de chiffon. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ardoise/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ardoise/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ardoise/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-ardoise/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2800,8 +2800,8 @@
       "description": "Un vieux bureau d’ordinateur en pastel : fenêtres en relief, barres de titre dégradées, grille rose à l’horizon. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-vapor/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-vapor/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-vapor/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-vapor/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2823,8 +2823,8 @@
       "description": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-lave/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-lave/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-lave/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-lave/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2846,8 +2846,8 @@
       "description": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-givre/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-givre/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-givre/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-givre/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2869,8 +2869,8 @@
       "description": "Une pellicule des années 20 : sépia, rayures et grain qui tremblent, perforations de film autour des barres. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sepia/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sepia/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sepia/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-sepia/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2892,8 +2892,8 @@
       "description": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-holo/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-holo/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-holo/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-holo/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2915,8 +2915,8 @@
       "description": "L’affichage tête haute d’un vaisseau : coins de visée au lieu des cadres, lignes fines cyan, alertes orange. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-hud/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-hud/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-hud/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-hud/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2938,8 +2938,8 @@
       "description": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-jardin/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-jardin/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-jardin/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-jardin/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2961,8 +2961,8 @@
       "description": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-neige/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-neige/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-neige/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-neige/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -2984,8 +2984,8 @@
       "description": "Une nuit polaire : des voiles verts et violets ondulent dans le ciel, les cadres luisent comme la glace. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aurore/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aurore/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aurore/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-aurore/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -3007,8 +3007,8 @@
       "description": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-steampunk/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-steampunk/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-steampunk/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-steampunk/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -3030,8 +3030,8 @@
       "description": "Une confiserie : rayures de sucre d’orge, coins tout ronds, couleurs acidulées, tuiles qui rebondissent. Un thème de couleurs et de cadres pour NeoDex.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-bonbon/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-bonbon/main/screenshots/2.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-bonbon/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-theme-bonbon/main/screenshots/2.jpg?v=1.0.0"
       ]
     },
     {
@@ -3053,7 +3053,7 @@
       "description": "L’espace, ses nébuleuses et ses étoiles filantes : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-space/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-space/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3075,7 +3075,7 @@
       "description": "Une ville néon la nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-city/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-city/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3097,7 +3097,7 @@
       "description": "Une forêt : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-forest/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-forest/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3119,7 +3119,7 @@
       "description": "L’océan : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-ocean/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-ocean/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3141,7 +3141,7 @@
       "description": "Des montagnes au crépuscule : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-mountains/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-mountains/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3163,7 +3163,7 @@
       "description": "Le désert : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-desert/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-desert/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3185,7 +3185,7 @@
       "description": "Une aurore boréale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-aurora/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-aurora/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3207,7 +3207,7 @@
       "description": "Des cerisiers en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-sakura/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-sakura/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3229,7 +3229,7 @@
       "description": "Un volcan : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-volcano/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-volcano/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3251,7 +3251,7 @@
       "description": "Les abysses, au fond de la mer : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-abyss/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-abyss/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3273,7 +3273,7 @@
       "description": "Une station orbitale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-orbit/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-orbit/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3295,7 +3295,7 @@
       "description": "Les toits d’une ville la nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-rooftops/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-rooftops/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3317,7 +3317,7 @@
       "description": "Une cascade dans la jungle : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-jungle/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-jungle/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3339,7 +3339,7 @@
       "description": "Des îles flottantes : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-floating/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-floating/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3361,7 +3361,7 @@
       "description": "Un train de nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-train/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-train/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3383,7 +3383,7 @@
       "description": "Des lanternes qui montent dans le ciel : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-skylanterns/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-skylanterns/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3405,7 +3405,7 @@
       "description": "Des lucioles : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-fireflies/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-fireflies/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3427,7 +3427,7 @@
       "description": "Une plage tropicale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-plage/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-plage/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3449,7 +3449,7 @@
       "description": "La pluie sur la ville : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-pluie/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-pluie/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3471,7 +3471,7 @@
       "description": "La savane : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-savane/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-savane/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3493,7 +3493,7 @@
       "description": "Des champs de lavande : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-lavande/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-lavande/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3515,7 +3515,7 @@
       "description": "L’automne : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-automne/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-automne/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3537,7 +3537,7 @@
       "description": "Un orage sur la mer : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-orage/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-orage/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3559,7 +3559,7 @@
       "description": "Le mont Fuji : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-fuji/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-fuji/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3581,7 +3581,7 @@
       "description": "Un paysage synthwave : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-synthwave/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-synthwave/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3603,7 +3603,7 @@
       "description": "Une grotte de cristaux : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-cristaux/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-cristaux/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3625,7 +3625,7 @@
       "description": "Un récif de corail : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-recif/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-recif/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3647,7 +3647,7 @@
       "description": "La banquise : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-banquise/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-banquise/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3669,7 +3669,7 @@
       "description": "Un château : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-chateau/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-chateau/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3691,7 +3691,7 @@
       "description": "La planète Mars : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-mars/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-mars/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3713,7 +3713,7 @@
       "description": "Un marais : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-marais/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-marais/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3735,7 +3735,7 @@
       "description": "Une nuit étoilée, à la manière de Van Gogh : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-vangogh/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-vangogh/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3757,7 +3757,7 @@
       "description": "Un galion : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-galion/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-galion/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3779,7 +3779,7 @@
       "description": "Une fête foraine : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-foire/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-foire/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3801,7 +3801,7 @@
       "description": "Un trou noir : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-trounoir/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-trounoir/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3823,7 +3823,7 @@
       "description": "Une bambouseraie : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-bambou/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-bambou/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3845,7 +3845,7 @@
       "description": "Des lilas en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
       "neodex": ">=3.3.9",
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-lilas/main/screenshots/1.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-decor-lilas/main/screenshots/1.jpg?v=1.0.0"
       ]
     },
     {
@@ -3871,10 +3871,10 @@
       ],
       "gamepad": true,
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/4.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/1.jpg?v=1.0.1",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/2.jpg?v=1.0.1",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/3.jpg?v=1.0.1",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fracas/main/screenshots/4.jpg?v=1.0.1"
       ]
     },
     {
@@ -3945,12 +3945,12 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/2.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/3.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/4.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/5.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/6.jpg?v=1.0.0"
       ],
       "video": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/video.mp4",
       "videoEn": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neodle/main/screenshots/video.en.mp4"
@@ -3977,12 +3977,12 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/2.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/3.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/4.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/5.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/6.jpg?v=1.0.0"
       ],
       "video": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/video.mp4",
       "videoEn": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neurodex/main/screenshots/video.en.mp4"
@@ -4010,12 +4010,12 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/5.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/6.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/2.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/3.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/4.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/5.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/6.jpg?v=1.0.0"
       ],
       "video": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/video.mp4",
       "videoEn": "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neotable/main/screenshots/video.en.mp4"
@@ -4043,11 +4043,11 @@
         "linux"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/1.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/2.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/3.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/4.jpg",
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/5.jpg"
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/1.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/2.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/3.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/4.jpg?v=1.0.0",
+        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-neoarcadex/main/screenshots/5.jpg?v=1.0.0"
       ]
     }
   ],
