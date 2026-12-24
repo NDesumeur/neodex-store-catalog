@@ -21,6 +21,8 @@
           "type": { "enum": ["app", "mod"] },
           "mobile": { "type": "boolean" },
           "screenshots": { "type": "array", "items": { "type": "string" }, "description": "adresses des captures (screenshots/1.jpg du dépôt)" },
+          "video": { "type": "string", "description": "adresse de la vidéo de présentation (screenshots/video.mp4 du dépôt)" },
+          "videoEn": { "type": "string", "description": "la même vidéo en anglais (screenshots/video.en.mp4 du dépôt), montrée quand NeoDex est en anglais" },
           "approved": { "type": "boolean", "description": "true si une attestation signée existe pour cette version" }
         }
       }

@@ -8,7 +8,7 @@
       "name": "Calculatrice",
       "repo": "NDesumeur/neodex-plugin-calculatrice",
       "version": "1.4.0",
-      "category": "Utilitaires",
+      "category": "Outils",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -34,7 +34,7 @@
       "name": "Unités",
       "repo": "NDesumeur/neodex-plugin-unites",
       "version": "1.4.0",
-      "category": "Utilitaires",
+      "category": "Outils",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -61,7 +61,7 @@
       "name": "Traducteur",
       "repo": "NDesumeur/neodex-plugin-traducteur",
       "version": "1.4.0",
-      "category": "Écriture et langues",
+      "category": "Bureautique",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -90,7 +90,7 @@
       "name": "Horloge mondiale",
       "repo": "NDesumeur/neodex-plugin-horloge",
       "version": "1.5.0",
-      "category": "Utilitaires",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -117,7 +117,7 @@
       "name": "Hasard",
       "repo": "NDesumeur/neodex-plugin-hasard",
       "version": "1.5.0",
-      "category": "Jeux · Cartes et plateau",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -167,7 +167,7 @@
       "name": "Budget",
       "repo": "NDesumeur/neodex-plugin-budget",
       "version": "1.4.0",
-      "category": "Finance",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -193,7 +193,7 @@
       "name": "NBA",
       "repo": "NDesumeur/neodex-plugin-nba",
       "version": "1.3.1",
-      "category": "Sport",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -235,7 +235,7 @@
       "name": "Transports",
       "repo": "NDesumeur/neodex-plugin-transports",
       "version": "2.1.0",
-      "category": "Voyage",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -265,7 +265,7 @@
       "name": "Discord",
       "repo": "NDesumeur/neodex-plugin-discord",
       "version": "1.1.0",
-      "category": "Communication",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -287,7 +287,7 @@
       "name": "NeoMusic",
       "repo": "NDesumeur/neodex-plugin-music",
       "version": "2.7.0",
-      "category": "Musique",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -313,205 +313,11 @@
       "phone": "1.2.3"
     },
     {
-      "id": "neodex.sautstellaire",
-      "name": "Saut stellaire",
-      "repo": "NDesumeur/neodex-plugin-saut-stellaire",
-      "version": "2.1.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Course sans fin redessinée de zéro, à travers cinq biomes qui changent tous les 600 m : désert rouge, forêt de cristal, banquise, volcans, jungle alien. Saute (double saut, maintiens pour monter plus haut), reste au sol sous les météores, attrape les étoiles en série. Le Dévoreur te poursuit : chaque étoile le repousse. Pouvoirs à acheter avec les étoiles (aimant, triple saut, bouclier, seconde chance) et défi du jour.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-saut-stellaire/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.memoire",
-      "name": "Mémoire",
-      "repo": "NDesumeur/neodex-plugin-memoire",
-      "version": "1.3.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le jeu de mémoire avec les logos de NeoDex : retourne les cartes deux par deux et retrouve toutes les paires en un minimum de coups. De 6 à 24 paires, logos tirés au hasard à chaque partie, chrono, et record de coups pour chaque taille. Pixel art : cartes au dos décoré qui se retournent pour de vrai, plateau à la taille de l'écran, plein écran, clavier et manette.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-memoire/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "phone": "1.0.1"
-    },
-    {
-      "id": "neodex.cascade",
-      "name": "Cascade",
-      "repo": "NDesumeur/neodex-plugin-cascade",
-      "version": "1.4.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Des pièces de 3 à 5 blocs tombent dans un puits de 10 × 20 : complète des lignes pour les casser, mais aussi des groupes de 9 blocs de la même couleur. Ce qui reste suspendu retombe et peut déclencher des chaînes qui multiplient les points ; bombes, cristaux et réserve. Marathon qui accélère toutes les 8 lignes, Zen sans accélération, et 24 défis à trois étoiles. Jouable à la manette, en plein écran, avec ses sons et une petite musique qui accélère avec le niveau ; les chaînes font flasher et trembler le puits. Réglages fins : délai avant répétition, vitesse de répétition et descente rapide.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-cascade/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.demineur",
-      "name": "Démineur",
-      "repo": "NDesumeur/neodex-plugin-demineur",
-      "version": "1.3.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le démineur classique : ouvre toutes les cases sans mine en lisant les chiffres, pose des drapeaux au clic droit et ouvre les voisines d'un chiffre en un clic. Débutant, Intermédiaire, Expert ou plateau sur mesure, premier clic toujours sûr, mode « sans hasard » qui se résout entièrement par la logique, indices, et meilleurs temps et séries par niveau. En pixel art, avec des cases en relief et de gros chiffres colorés, une grille qui prend toute la place de l'écran, et le plein écran.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-demineur/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.fusionstellaire",
-      "name": "Fusion stellaire",
-      "repo": "NDesumeur/neodex-plugin-fusion-stellaire",
-      "version": "1.4.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Fais glisser toutes les tuiles d'un côté : deux astres identiques s'attirent et fusionnent en l'astre suivant, de la poussière jusqu'au trou noir, avec un son qui monte avec l'astre. Astres dessinés en pixel art, gros et lumineux ; des débris immobiles coupent les lignes et cassent près d'une fusion ; annulation et trou de ver se rechargent en jouant. Modes Galaxie 5 × 5 et Nébuleuse 4 × 4, 15 défis à étoiles, clavier, souris ou manette, plein écran, partie en cours reprise sur ton autre PC. Quatre formes de grille en plus : Anneau, Croix, Grand espace 6 × 6 et Sablier, avec des cases vides qui coupent les lignes.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-fusion-stellaire/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.snuke",
-      "name": "Snuke",
-      "repo": "NDesumeur/neodex-plugin-snuke",
-      "version": "1.5.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le jeu du serpent sur 24 × 24 cases, en six modes : classique (les bords tuent), sans bords, labyrinthe à quatre plateaux, mue (la queue se change en pierre tous les 5 fruits), chrono 60 secondes où rien ne tue, et vergers, où dix fruits donnent chacun leur vitesse et leurs points. Étoiles bonus, record par mode et statistiques. Nouveau style pixel art : serpent dessiné avec sa tête, ses yeux et sa langue, fruits et murs dessinés, panneau des records, bouton plein écran. Huit apparences de serpent à gagner en jouant.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-snuke/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.meteores",
-      "name": "Météores",
-      "repo": "NDesumeur/neodex-plugin-meteores",
-      "version": "1.6.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de tir spatial vertical : ton vaisseau tire tout seul, déplace-le au clavier ou à la souris pour détruire des météores qui se divisent, des drones en vagues et un vaisseau amiral toutes les 5 vagues. Seul le cockpit est vulnérable ; bombes, bouclier, aimant, vies et arme jusqu'au niveau 5, multiplicateur jusqu'à ×8, record de score et de vague. Grands textes en pixel art, musique et sons faits en direct, manette, plein écran. Frôler les tirs rapporte des points et remplit la jauge de bombe ; la bombe change les tirs en pièces ; Maj pour la visée lente.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-meteores/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.motdujour",
-      "name": "Mot du jour",
-      "repo": "NDesumeur/neodex-plugin-mot-du-jour",
-      "version": "1.4.1",
-      "category": "Jeux · Mots",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "network:fr.wiktionary.org"
-      ],
-      "description": "Trouve un mot français en 6 essais : la première lettre est donnée et la longueur change chaque jour (5 à 8 lettres), le même mot pour tout le monde. Vert : bien placée, jaune : ailleurs dans le mot, gris : absente ; les accents ne comptent pas et le mot doit exister. Partie libre de 5 à 8 lettres, grille de couleurs à partager, séries et statistiques par mode. Grandes cases et gros clavier en pixel art à la taille de l'écran, lettres qui se retournent une par une avec un son, et la définition du mot à la fin (Wiktionnaire). Trouve un mot français en 6 essais : la première lettre est donnée et la longueur change chaque jour (5 à 8 lettres), le même mot pour tout le monde. Vert : bien placée, jaune : ailleurs dans le mot, gris : absente ; les accents ne comptent pas et le mot doit exister. Partie libre de 5 à 8 lettres, grille de couleurs à partager, séries et statistiques par mode. Lettres qui se retournent une par une avec un son, et à la fin le mot expliqué : sa définition et son origine (Wiktionnaire).",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-mot-du-jour/main/screenshots/1.jpg"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.astropole",
       "name": "Astropole",
       "repo": "NDesumeur/neodex-plugin-astropole",
       "version": "2.1.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -531,35 +337,11 @@
       ]
     },
     {
-      "id": "neodex.cassebriques",
-      "name": "Casse-briques",
-      "repo": "NDesumeur/neodex-plugin-casse-briques",
-      "version": "1.4.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Renvoie la balle avec ta raquette pour casser toutes les briques : 40 niveaux conçus un par un, puis des niveaux générés à l'infini, de plus en plus rapides. Briques à 1, 2 ou 3 coups, métal indestructible, explosives qui cassent leurs voisines, et huit capsules : raquette large, multi-balle, lasers, balle lente, colle, boule de feu, vie en plus… et un piège. Chaque niveau atteint devient un point de départ. Jouable à la manette et en plein écran, avec ses sons et une petite musique ; briques en léger relief qui partent en éclats. Un boss tous les 10 niveaux, l'effet donné par la raquette, des briques qui glissent et d'autres qui repoussent.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-casse-briques/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.defensespatiale",
       "name": "Défense spatiale",
       "repo": "NDesumeur/neodex-plugin-defense-spatiale",
       "version": "1.5.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -573,35 +355,6 @@
       ],
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.rythme",
-      "name": "Rythme",
-      "repo": "NDesumeur/neodex-plugin-rythme",
-      "version": "1.9.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme de 4 à 7 voies : appuie sur la bonne touche quand les notes touchent la ligne, et maintiens les notes longues. 1200 morceaux composés et joués par le jeu, des niveaux créés depuis ta musique, et l'import de maps osu!mania, StepMania et Quaver. Taux de lecture sans changer la hauteur, sévérité réglable, mines, exercices par compétence, boucle sur un passage raté, défi du jour, ceintures et parcours de dans. Après chaque partie : l'analyse de tes frappes, colonne par colonne.",
-      "dependencies": {
-        "neodex.music": ">=1.3.0"
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-rythme/main/screenshots/1.jpg"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
       "compatibility": [
         "windows",
         "linux"
@@ -656,111 +409,11 @@
       ]
     },
     {
-      "id": "neodex.sudoku",
-      "name": "Sudoku",
-      "repo": "NDesumeur/neodex-plugin-sudoku",
-      "version": "1.4.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Des grilles générées à la volée et toujours à solution unique, en cinq niveaux, de Facile (40 chiffres donnés) à Diabolique (21). Notes au crayon qui se nettoient toutes seules, surlignage des cases liées, annulation, indices, erreurs à montrer ou non, jeu complet au clavier ; meilleur temps par niveau et partie en cours gardée. Nouveau style pixel art : grille claire et grande qui suit la taille de la fenêtre, du petit portable au grand écran. Les indices expliquent la technique (paire nue, seule place…) avant de poser le chiffre.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-sudoku/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "phone": "1.0.1"
-    },
-    {
-      "id": "neodex.taquin",
-      "name": "Taquin",
-      "repo": "NDesumeur/neodex-plugin-taquin",
-      "version": "1.4.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le jeu de pièces à faire glisser, de 3 × 3 à 8 × 8 : remets dans l'ordre des chiffres, ton fond d'écran NeoDex ou ta propre image, à la souris (une ligne entière glisse d'un clic) ou aux flèches. Grilles toujours solubles, modèle visible en maintenant un bouton, numéros sur l'image en option ; record de coups et de temps pour chaque taille. Nouveau style pixel art, plateau à la taille de la fenêtre et sept images toutes prêtes en pixel art (paysages et animaux). Les moyennes de 5 et de 12 comme en compétition.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-taquin/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "phone": "1.0.1"
-    },
-    {
-      "id": "neodex.echecs",
-      "name": "Échecs",
-      "repo": "NDesumeur/neodex-plugin-echecs",
-      "version": "1.6.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Les échecs contre l'ordinateur, avec toutes les règles : roque, prise en passant, promotion au choix, pat, règle des 50 coups, triple répétition et matériel insuffisant. Sept niveaux du débutant au grand maître, pièces à cliquer ou à glisser, coup annulable, partie notée en notation française, statistiques par niveau, et la partie en cours reprise même sur un autre PC. En pixel art : grandes pièces dessinées à la main, échiquier à la taille de l'écran avec ses coordonnées, à qui le tour en gros, et un panneau des coups lisible où le dernier coup est surligné. Copie et ouvre les parties au format PGN. Mode problèmes : 414 positions de Lichess, avec un classement. À distance contre un ami, par un code.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-echecs/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.dames",
-      "name": "Dames",
-      "repo": "NDesumeur/neodex-plugin-dames",
-      "version": "1.5.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Le jeu de dames international (10 × 10) contre l'ordinateur, en pixel art : damier en bois, pions et dames en relief qui glissent et bondissent, avec leurs sons. Les vraies règles : prise obligatoire en avant comme en arrière (les pions qui doivent prendre et leurs proies sont marqués), rafle la plus longue, dames qui filent sur toute la diagonale, nulles par répétition. Sept niveaux du débutant au grand maître, coup annulable, notation officielle des coups, statistiques par niveau, et la partie en cours reprise même sur un autre PC. 91 combinaisons (coups de dames) à résoudre. À distance contre un ami, par un code.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-dames/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.peche",
       "name": "Pêche",
       "repo": "NDesumeur/neodex-plugin-peche",
       "version": "1.5.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -784,7 +437,7 @@
       "name": "Aquarium",
       "repo": "NDesumeur/neodex-plugin-aquarium",
       "version": "1.5.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -801,131 +454,6 @@
       ],
       "syncMode": "progression",
       "syncInfo": "Ton aquarium, poissons, pièces.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.monodle",
-      "name": "MonogatariDle",
-      "repo": "NDesumeur/neodex-plugin-monodle",
-      "version": "1.6.0",
-      "category": "Jeux · Devinettes",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "files"
-      ],
-      "description": "Jeu de devinettes de la série Monogatari : trouve le personnage mystère en tapant des noms. En mode Classique, chaque essai compare genre, nature, rôle et d'autres colonnes (vert : pareil, orange : proche) ; les modes Indices, Emoji, Image, Ombre et Flou dévoilent un indice de plus à chaque essai raté. Un défi par jour et par mode, le même pour tous, des parties libres et ta série gardée. Version 1.4.0 : bandeau illustré en pixel art (le torii d'un sanctuaire au crépuscule, sous une grande lune, avec les portraits des personnages principaux), textes et zone de saisie plus grands, cases du tableau assez larges pour leur texte.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-monodle/main/screenshots/1.png"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.apothecarydle",
-      "name": "ApothecaryDle",
-      "repo": "NDesumeur/neodex-plugin-apothecarydle",
-      "version": "1.5.0",
-      "category": "Jeux · Devinettes",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "files"
-      ],
-      "description": "Jeu de devinettes des Carnets de l'apothicaire : trouve le personnage mystère en tapant des noms. En mode Classique, chaque essai compare genre, clan, lieu (quartier des plaisirs, palais intérieur, palais extérieur…) et d'autres colonnes (vert : pareil, orange : proche) ; les modes Indices, Emoji, Image, Ombre et Flou dévoilent un indice de plus à chaque essai raté. Un défi par jour et par mode, le même pour tous, des parties libres et ta série gardée. Version 1.4.0 : bandeau illustré en pixel art (le palais intérieur la nuit, ses toits recourbés et ses lanternes, avec les portraits des personnages principaux), textes et zone de saisie plus grands, cases du tableau assez larges pour leur texte.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-apothecarydle/main/screenshots/1.png"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.blackdle",
-      "name": "BlackDle",
-      "repo": "NDesumeur/neodex-plugin-blackdle",
-      "version": "1.5.0",
-      "category": "Jeux · Devinettes",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "files"
-      ],
-      "description": "Jeu de devinettes de Black Clover : trouve le personnage mystère en tapant des noms. En mode Classique, chaque essai compare genre, espèce, magie et d'autres colonnes (vert : pareil, orange : proche) ; les modes Indices, Emoji, Image, Ombre et Flou dévoilent un indice de plus à chaque essai raté. Un défi par jour et par mode, le même pour tous, des parties libres et ta série gardée. Version 1.4.0 : bandeau illustré en pixel art (le ciel du royaume du Trèfle et ses grimoires qui volent, avec les portraits des personnages principaux), textes et zone de saisie plus grands, cases du tableau assez larges pour leur texte.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-blackdle/main/screenshots/1.png"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.bleachdle",
-      "name": "BleachDle",
-      "repo": "NDesumeur/neodex-plugin-bleachdle",
-      "version": "1.5.0",
-      "category": "Jeux · Devinettes",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "files"
-      ],
-      "description": "Jeu de devinettes de Bleach : trouve le personnage mystère en tapant des noms. En mode Classique, chaque essai compare genre, race, affiliation et d'autres colonnes (vert : pareil, orange : proche) ; les modes Indices, Emoji, Image, Ombre et Flou dévoilent un indice de plus à chaque essai raté. Un défi par jour et par mode, le même pour tous, des parties libres et ta série gardée. Version 1.4.0 : bandeau illustré en pixel art (les murs blancs du Seireitei, à la Soul Society, avec les portraits des personnages principaux), textes et zone de saisie plus grands, cases du tableau assez larges pour leur texte.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-bleachdle/main/screenshots/1.png"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.durararadle",
-      "name": "DurararaDle",
-      "repo": "NDesumeur/neodex-plugin-durararadle",
-      "version": "1.5.0",
-      "category": "Jeux · Devinettes",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "files"
-      ],
-      "description": "Jeu de devinettes de Durarara!! : trouve le personnage mystère en tapant des noms. En mode Classique, chaque essai compare genre, nature (humain, dullahan…), nationalité et d'autres colonnes (vert : pareil, orange : proche) ; les modes Indices, Emoji, Image, Ombre et Flou dévoilent un indice de plus à chaque essai raté. Un défi par jour et par mode, le même pour tous, des parties libres et ta série gardée. Version 1.4.0 : bandeau illustré en pixel art (Ikebukuro la nuit, ses immeubles et ses néons, avec les portraits des personnages principaux), textes et zone de saisie plus grands, cases du tableau assez larges pour leur texte.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-durararadle/main/screenshots/1.png"
-      ],
-      "syncMode": "progression",
-      "syncInfo": "Série, statistiques, partie du jour.",
       "compatibility": [
         "windows",
         "linux"
@@ -1039,7 +567,7 @@
       "name": "Outils texte",
       "repo": "NDesumeur/neodex-plugin-outils-texte",
       "version": "1.3.0",
-      "category": "Écriture et langues",
+      "category": "Bureautique",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1063,7 +591,7 @@
       "name": "Couleurs",
       "repo": "NDesumeur/neodex-plugin-couleurs",
       "version": "1.2.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1089,7 +617,7 @@
       "name": "GIF & stickers",
       "repo": "NDesumeur/neodex-plugin-gif-stickers",
       "version": "1.2.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1117,7 +645,7 @@
       "name": "Journal",
       "repo": "NDesumeur/neodex-plugin-journal",
       "version": "1.2.0",
-      "category": "Écriture et langues",
+      "category": "Bureautique",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1141,7 +669,7 @@
       "name": "Paint",
       "repo": "NDesumeur/neodex-plugin-paint",
       "version": "1.3.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1166,7 +694,7 @@
       "name": "Convertir",
       "repo": "NDesumeur/neodex-plugin-convertir",
       "version": "1.3.0",
-      "category": "Utilitaires",
+      "category": "Outils",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1187,33 +715,11 @@
       ]
     },
     {
-      "id": "neodex.demarrage",
-      "name": "Démarrage",
-      "repo": "NDesumeur/neodex-plugin-demarrage",
-      "version": "1.2.0",
-      "category": "Système",
-      "system": true,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "system:startup",
-        "system:info"
-      ],
-      "description": "Les programmes qui se lancent avec Windows, avec leur icône, leur origine et leur commande, et un interrupteur pour chacun : comme l'onglet Démarrage du Gestionnaire des tâches, avec les mêmes réglages. Désactiver ne désinstalle rien, le changement compte au prochain démarrage ; les programmes de tous les utilisateurs restent réservés à l'administrateur. S'adapte à la taille de l'écran : les programmes se rangent sur deux colonnes quand il y a la place, textes et icônes plus grands ; un nom trop long est coupé proprement (survole-le pour le lire en entier).",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : les programmes au démarrage sont ceux de ce PC.",
-      "compatibility": [
-        "windows"
-      ]
-    },
-    {
       "id": "neodex.meteo",
       "name": "Météo",
       "repo": "NDesumeur/neodex-plugin-meteo",
       "version": "1.3.0",
-      "category": "Voyage",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1239,36 +745,11 @@
       ]
     },
     {
-      "id": "neodex.processus",
-      "name": "Processus",
-      "repo": "NDesumeur/neodex-plugin-processus",
-      "version": "1.2.0",
-      "category": "Système",
-      "system": true,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "system:info",
-        "system:processes"
-      ],
-      "description": "Un gestionnaire des tâches simple : les programmes regroupés par nom avec leur processeur et leur mémoire, actualisés toutes les 2 secondes, filtre et tri, fermeture forcée comme « Fin de tâche » (programmes de Windows protégés). Pour chaque plugin de NeoDex : processeur, mémoire, données téléchargées, place sur le disque, et un bouton pour le décharger. Chaque programme est expliqué en clair : ce qui fait partie de Windows et ne doit pas être fermé, ce qui est sans danger, ce qui mérite d’être vérifié.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-processus/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé.",
-      "compatibility": [
-        "windows"
-      ]
-    },
-    {
       "id": "neodex.terminal",
       "name": "Terminal",
       "repo": "NDesumeur/neodex-plugin-terminal",
       "version": "1.3.0",
-      "category": "Système",
+      "category": "Mon PC",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1291,7 +772,7 @@
       "name": "Système",
       "repo": "NDesumeur/neodex-plugin-systeme",
       "version": "1.2.1",
-      "category": "Système",
+      "category": "Mon PC",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1316,7 +797,7 @@
       "name": "NeoMe",
       "repo": "NDesumeur/neodex-plugin-neome",
       "version": "1.5.0",
-      "category": "Compagnon",
+      "category": "Loisirs et actus",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1340,7 +821,7 @@
       "name": "Sorties anime",
       "repo": "NDesumeur/neodex-plugin-sorties-anime",
       "version": "1.4.0",
-      "category": "Anime",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1369,7 +850,7 @@
       "name": "Mise à jour",
       "repo": "NDesumeur/neodex-plugin-miseajour",
       "version": "1.3.0",
-      "category": "Système",
+      "category": "Mon PC",
       "system": true,
       "type": "app",
       "mobile": false,
@@ -1391,7 +872,7 @@
       "name": "Invocateur",
       "repo": "NDesumeur/neodex-plugin-lol",
       "version": "1.5.0",
-      "category": "Jeux · Infos",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1413,7 +894,7 @@
       "name": "Atelier",
       "repo": "NDesumeur/neodex-plugin-atelier",
       "version": "1.4.0",
-      "category": "Création",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1431,37 +912,11 @@
       ]
     },
     {
-      "id": "neodex.neotha",
-      "name": "NeoTha",
-      "repo": "NDesumeur/neodex-plugin-neotha",
-      "version": "1.8.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme à la souris : les notes arrivent du fond d'un tunnel vers une grille de 3 × 3, place ton curseur dessus au moment où elles se posent. Les 1200 morceaux de Rythme en 4 difficultés, ou des niveaux créés depuis un fichier audio ou ta bibliothèque NeoMusic (tempo détecté). Combo jusqu'au double des points, note de S à D, décalage audio et curseur réglables. Chaque morceau a son tunnel (forme et couleurs), et l'écran de fin montre la courbe de précision. Import des maps de Sound Space et Rhythia (.sspm), vitesse d'approche et distance réglables, mods Fondu, Fantôme et Miroir, couleurs par figure, défis de grille, carte des ratés et niveau du joueur. Nouveau : la vitesse du morceau (0,75× à 1,5×) et revoir sa partie.",
-      "dependencies": {
-        "neodex.music": ">=1.3.0"
-      },
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages, curseur.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.enigmes",
       "name": "Valcendre",
       "repo": "NDesumeur/neodex-plugin-enigmes",
       "version": "1.4.0",
-      "category": "Jeux · Aventure",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -1488,7 +943,7 @@
       "name": "Presse-papiers",
       "repo": "NDesumeur/neodex-plugin-presse-papiers",
       "version": "1.1.1",
-      "category": "Utilitaires",
+      "category": "Outils",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1513,7 +968,7 @@
       "name": "Flux",
       "repo": "NDesumeur/neodex-plugin-flux",
       "version": "1.0.6",
-      "category": "Internet",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1543,80 +998,11 @@
       ]
     },
     {
-      "id": "neodex.reseau",
-      "name": "Réseau",
-      "repo": "NDesumeur/neodex-plugin-reseau",
-      "version": "1.2.0",
-      "category": "Système",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "system:main"
-      ],
-      "description": "Teste ta connexion en une quinzaine de secondes : ping, gigue et pertes vers ta box, vers Internet et vers un serveur de jeu, vitesse du DNS, et une phrase qui dit d'où vient le problème (box, opérateur, DNS, Wi-Fi lent). Liste aussi les réseaux Wi-Fi enregistrés sur ton PC, avec leur mot de passe à afficher ou copier. Le serveur de jeu se choisit dans une liste : Riot EUW (League of Legends, Valorant), Steam (Paris, Francfort, Amsterdam), Fortnite Europe ou Battle.net Europe ; ton choix est gardé. L'appli s'adapte à la taille de l'écran (cartes et Wi-Fi sur plusieurs colonnes en grand écran). Surveille aussi les coupures en continu (toutes les 10 s) et en garde un relevé daté, avec la cause (box ou opérateur), à copier ou enregistrer en CSV pour ton opérateur.",
-      "screenshots": [
-        "https://raw.githubusercontent.com/NDesumeur/neodex-plugin-reseau/main/screenshots/1.jpg"
-      ],
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé.",
-      "compatibility": [
-        "windows"
-      ]
-    },
-    {
-      "id": "neodex.puissance4",
-      "name": "Puissance 4",
-      "repo": "NDesumeur/neodex-plugin-puissance4",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Aligne 4 jetons de ta couleur avant l'autre sur une grille de 7 × 6, à l'horizontale, à la verticale ou en diagonale. Contre l'ordinateur, qui prévoit 2, 4 ou 6 coups selon le niveau, à deux sur le même écran, ou à distance avec un ami grâce à un code de partie. Clic ou flèches et Entrée, annulation du dernier coup, et bilan des victoires et défaites par niveau. Les jetons tombent et rebondissent avec un petit « toc », bouton plein écran et jeu à la taille de l'écran.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "phone": "1.0.1"
-    },
-    {
-      "id": "neodex.plumo",
-      "name": "Plumo",
-      "repo": "NDesumeur/neodex-plugin-plumo",
-      "version": "1.3.0",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'adresse à une touche : un petit oiseau retombe sans cesse, chaque clic ou appui sur Espace le fait remonter d'un battement d'ailes pour passer entre les colonnes. Les ouvertures se resserrent et la vitesse monte, le ciel passe du jour au soir, à la nuit puis à l'aube tous les 25 points. Médailles de bronze à 10 points jusqu'au platine à 100. Quatre oiseaux à débloquer avec les médailles, colonnes qui bougent et rafales de vent après 50 points, jeu à la manette, plein écran et zone de jeu à la taille de l'écran. Quatre mondes (prairie, forêt, ville, neige), un vol différent par oiseau, une médaille à chaque palier.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "gamepad": true,
-      "phone": "1.0.0"
-    },
-    {
       "id": "neodex.neonrush",
       "name": "Néon Rush",
       "repo": "NDesumeur/neodex-plugin-neonrush",
       "version": "2.1.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Adresse",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1633,54 +1019,11 @@
       ]
     },
     {
-      "id": "neodex.compote",
-      "name": "Compote",
-      "repo": "NDesumeur/neodex-plugin-compote",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de fusion de fruits : vise à la souris et lâche des fruits dans la caisse ; deux fruits pareils qui se touchent fusionnent en un plus gros, parfois en cascade. Onze fruits de la cerise à la citrouille, des fruits qui roulent et se poussent, et deux citrouilles qui disparaissent avec un gros bonus. La partie s'arrête quand un fruit reste au-dessus de la ligne rouge. Fruits plus gros et souriants, fusion animée, cuisine autour de la caisse, fruits gelés ou gâtés de temps en temps, manette, plein écran, s'adapte à la taille de l'écran. Un défi du jour : la même suite de fruits pour tout le monde.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.orbite",
-      "name": "Orbite",
-      "repo": "NDesumeur/neodex-plugin-orbite",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'adresse à une touche : ton vaisseau tourne seul autour d'un soleil sur trois orbites, tu choisis seulement laquelle. Évite les astéroïdes qui traversent l'écran, quitte l'orbite intérieure quand le soleil clignote avant l'éruption, ramasse les cristaux à la suite pour un multiplicateur jusqu'à ×5. La vitesse monte, record et statistiques gardés. Plein écran et jeu à la taille de l'écran. Des systèmes stellaires aux orbites en ellipse, un turbo, un frein, un canon et quatre bonus.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "phone": "1.0.0"
-    },
-    {
       "id": "neodex.lanterne",
       "name": "Lanterne",
       "repo": "NDesumeur/neodex-plugin-lanterne",
       "version": "1.3.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Adresse",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1697,74 +1040,11 @@
       ]
     },
     {
-      "id": "neodex.funambule",
-      "name": "Funambule",
-      "repo": "NDesumeur/neodex-plugin-funambule",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'équilibre : un funambule avance tout seul sur un fil tendu au-dessus de quatre villes qui se suivent avec la distance (Paris, Venise, New York la nuit, un canyon), et tu le rattrapes en penchant sa perche avec ← et → ou à la souris. Plus il penche, plus il tombe vite, et ses bras se mettent à mouliner ; le vent forcit avec la distance et des rafales, annoncées par des traits blancs, le bousculent. Plein écran, distance, poteaux franchis et record. Des pigeons et des ballons qui gênent, et huit contrats avec un plateau de verres.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.triexpress",
-      "name": "Tri express",
-      "repo": "NDesumeur/neodex-plugin-triexpress",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Un jeu de réflexes au centre de tri : envoie chaque colis du tapis dans le bac de sa couleur avec ← ↓ →, avant qu'il passe la ligne. Les bacs se mélangent tous les 15 colis, les bombes doivent passer sans être triées, le combo multiplie les points jusqu'à ×5 et le tapis accélère. Trois erreurs et la journée est finie. Bouton plein écran et jeu à la taille de l'écran, tapis et colis plus grands, colis fragiles et doubles, et les bombes ne bloquent plus le jeu : elles filent vers le trou, et ↑ les y jette tout de suite. La règle change en route : par couleur, par forme ou par poids, annoncée par le patron.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.grattciel",
-      "name": "Gratte-ciel",
-      "repo": "NDesumeur/neodex-plugin-grattciel",
-      "version": "1.2.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de rythme : chaque étage glisse au-dessus de la tour, lâche-le d'un clic ou à Espace pour qu'il tombe pile sur le précédent. Ce qui dépasse est coupé et la tour rétrécit ; un étage pile dessus garde sa largeur, et trois parfaits à la suite l'élargissent. Les étages vont de plus en plus vite et le ciel change jusqu'à l'espace : monte le plus haut possible. Étages dessinés (hall, fenêtres allumées, balcons), une note plus haut à chaque parfait de la série, un toit avec antenne pour la tour finie. Souris, clavier ou manette, plein écran, à la taille de la fenêtre.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.football",
       "name": "Football",
       "repo": "NDesumeur/neodex-plugin-football",
       "version": "1.2.0",
-      "category": "Sport",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -1792,7 +1072,7 @@
       "name": "Formule 1",
       "repo": "NDesumeur/neodex-plugin-f1",
       "version": "1.1.2",
-      "category": "Sport",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -1818,7 +1098,7 @@
       "name": "Prix des jeux",
       "repo": "NDesumeur/neodex-plugin-prixjeux",
       "version": "1.2.0",
-      "category": "Jeux · Infos",
+      "category": "Loisirs et actus",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1852,7 +1132,7 @@
       "name": "Studio de plugins",
       "repo": "NDesumeur/neodex-plugin-studio",
       "version": "3.0.0",
-      "category": "Création",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -1871,290 +1151,11 @@
       ]
     },
     {
-      "id": "neodex.pulsar",
-      "name": "Pulsar",
-      "repo": "NDesumeur/neodex-plugin-pulsar",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme en cercle : les notes foncent vers une étoile depuis huit directions. Tourne le bouclier à la souris ou aux flèches pour attraper les notes bleues, frappe avec Espace ou un clic les anneaux roses quand ils se posent sur le cercle. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. L'étoile centrale bat avec la musique et change de couleur, écran de fin avec la courbe de précision le long du morceau. Notes rouges à éviter, spirales à suivre, taille du bouclier réglable, notes cachées, supernova au plein combo, stick de la manette.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "gamepad": true
-    },
-    {
-      "id": "neodex.mosaique",
-      "name": "Mosaïque",
-      "repo": "NDesumeur/neodex-plugin-mosaique",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Grilles logiques à noircir, en 5 × 5 pour débuter, 10 × 10, 15 × 15 et 20 × 20 : les nombres de chaque ligne et colonne donnent les blocs de cases noires, à toi de déduire lesquelles noircir. Clic pour noircir, clic droit pour une croix, glisser pour plusieurs cases ; les lignes justes se grisent. 22 grilles qui révèlent une image en couleur, des grilles au hasard sans fin dans chaque taille, chronomètre et temps gardés, plein écran et jeu à la taille de l'écran. Un album garde en couleur chaque image révélée.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.code",
-      "name": "Code secret",
-      "repo": "NDesumeur/neodex-plugin-code",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de déduction : trouve le code de 4 couleurs (parmi 6) en 10 essais. Après chaque proposition, une fiche noire par couleur juste et bien placée, une blanche par couleur juste mais ailleurs. Couleurs en double possibles ou non, saisie à la souris ou aux touches 1 à 6, et statistiques : victoires, moyenne d'essais, meilleure partie. Mode expert (5 trous, 8 couleurs), pions et fiches en relief posés avec un petit son, manette, plein écran, s'adapte à la taille de l'écran. Jeu de déduction : trouve le code de 4 couleurs (parmi 6) en 10 essais. Après chaque proposition, une fiche noire par couleur juste et bien placée, une blanche par couleur juste mais ailleurs. Mode inverse : l'ordinateur devine ton code avec la méthode de Knuth (5 essais au plus) en montrant les codes encore possibles, et une aide qui les compte dans tes parties. Couleurs en double ou non, mode expert (5 trous, 8 couleurs), statistiques, manette, plein écran.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.echo",
-      "name": "Écho",
-      "repo": "NDesumeur/neodex-plugin-echo",
-      "version": "1.2.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de mémoire : quatre cristaux s'allument dans un ordre précis, chacun avec sa note, et tu rejoues la suite à la souris, aux touches 1 à 4 ou aux flèches. Chaque tour ajoute un cristal et accélère un peu ; une erreur termine la partie et montre le bon cristal. Trois vitesses de départ et un record de plus longue suite. Chaque cristal qui s'allume gonfle, lance des étincelles et éclaire la grotte de sa couleur. Le jeu prend la taille de l'écran, plein écran compris.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.lucioles",
-      "name": "Lucioles",
-      "repo": "NDesumeur/neodex-plugin-lucioles",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Casse-tête de lumières : dans un pré de 5 × 5 lucioles, toucher une luciole l'allume ou l'éteint, elle et ses quatre voisines. Allume-les toutes en le moins de coups possible. Des prés toujours faisables, de 3 à 12 coups, qui s'ouvrent l'un après l'autre, et trois étoiles si tu fais aussi bien que le jeu. Grandes lucioles qui décollent de leur tige quand elles s'allument et volettent en battant des ailes ; jeu à la taille de l'écran et plein écran. Pré du jour avec série de jours, et la solution expliquée par l’algèbre (25 équations résolues par élimination).",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.reussite",
-      "name": "Réussite",
-      "repo": "NDesumeur/neodex-plugin-reussite",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le solitaire classique (Klondike) : range les 52 cartes dans les quatre familles de l'As au Roi en les déplaçant entre sept colonnes, par ordre décroissant et couleurs alternées. Glisse les cartes ou clique pour les envoyer à la meilleure place, pioche une ou trois cartes, annule sans limite ; fin automatique, temps, coups et meilleur temps gardés. Un bouton met le jeu en plein écran, et la table grandit avec la fenêtre. Aussi FreeCell et Spider (une ou deux couleurs), et les cartes qui rebondissent à la victoire.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.entrepot",
-      "name": "Entrepôt",
-      "repo": "NDesumeur/neodex-plugin-entrepot",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Casse-tête de caisses : pousse toutes les caisses sur les marques jaunes, une à la fois, sans jamais pouvoir les tirer. 40 entrepôts conçus à la main, rangés du plus simple au plus dur, qui s'ouvrent l'un après l'autre, et des entrepôts au hasard toujours solubles. Caisses qui glissent avec un bruit de bois, flèches, ZQSD, souris ou manette, annulation pas à pas illimitée, plein écran. Pas, poussées et record de pas par niveau. Deuxième collection : 128 niveaux Microban de David W. Skinner.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.tuyaux",
-      "name": "Tuyaux",
-      "repo": "NDesumeur/neodex-plugin-tuyaux",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Un jeu de réflexion : fais pivoter les tuyaux d'un clic pour amener l'eau du château d'eau, au centre, jusqu'à toutes les maisons. Réseaux sans boucle et toujours solubles, grilles de 5 × 5 à 8 × 8, jusqu'à 3 étoiles selon le nombre de coups comparé au minimum, et une option de réseaux au hasard. Bouton plein écran, la grille remplit tout le cadre, et des grilles plus grandes en avançant, jusqu'à 12 × 12. L’eau coule pour de vrai à la fin ; bords reliés et réseau du jour avec série de jours.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.reversi",
-      "name": "Reversi",
-      "repo": "NDesumeur/neodex-plugin-reversi",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Le jeu de pions à retourner sur un plateau de 8 × 8 : pose un pion pour encadrer ceux de l'ordinateur en ligne, en colonne ou en diagonale, et ils passent à ta couleur. Les cases jouables sont marquées, on passe son tour sans coup possible, le plus de pions à la fin gagne. Trois niveaux, jusqu'à un adversaire qui prévoit 4 coups ; bilan par niveau. Un bouton met le jeu en plein écran, et le plateau grandit avec la fenêtre. À deux sur le même PC ou à distance par un code.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.bulles",
-      "name": "Bulles",
-      "repo": "NDesumeur/neodex-plugin-bulles",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de tir de bulles en pixel art : vise à la souris, au clavier ou à la manette (le pointillé montre les rebonds), tire, et regroupe au moins trois bulles de la même couleur pour les faire éclater en gouttes ; tout ce qui ne tient plus au plafond tombe, et plusieurs grappes d'un coup font un combo. Bombe, bulle arc-en-ciel et pierres qui ne cassent jamais ; le plafond descend tous les 7 tirs, X échange la bulle avec la suivante, chaque plateau vidé en amène un nouveau avec une couleur de plus. Plein écran, et l'aquarium s'adapte à la taille de la fenêtre. Un mode aventure de 12 niveaux faits main (libérer les poissons, faire tomber le coffre), avec la bulle de glace et l'aimant.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.alunissage",
-      "name": "Alunissage",
-      "repo": "NDesumeur/neodex-plugin-alunissage",
-      "version": "1.3.0",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'adresse : pilote un module spatial et pose-le en douceur sur l'une des trois plateformes avant d'être à court de carburant. Une partie, c'est 3 vies et un score qui s'additionne, à travers cinq mondes : la Lune, Mars et son vent, Europe et sa glace qui fait glisser, un astéroïde sous les météores, Titan et son air épais, avec des canyons et des plateformes qui bougent. Clavier, souris ou manette, plein écran. Nouveau : chaque atterrissage est noté sur 12 (vitesse, angle, centrage, carburant), de D à PARFAIT ; la vraie gravité de chaque astre en m/s² ; un cinquième monde, Titan, où l'air épais freine tout.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "gamepad": true
-    },
-    {
-      "id": "neodex.yams",
-      "name": "Yams",
-      "repo": "NDesumeur/neodex-plugin-yams",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Le jeu de dés en solo : cinq dés, trois lancers par tour en gardant ceux que tu veux, et treize cases à remplir (chiffres, brelan, carré, full, suites, Yams, chance). La feuille montre ce que rapporterait chaque case, 63 points en haut donnent 35 de bonus, et une case peut être sacrifiée à 0. Au clavier ou à la souris. Le jeu de dés seul, contre l'ordinateur ou jusqu'à 4 sur le même PC (une colonne par joueur) : cinq dés, trois lancers par tour en gardant ceux que tu veux, et treize cases à remplir (chiffres, brelan, carré, full, suites, Yams, chance). La feuille montre ce que rapporterait chaque case, 63 points en haut donnent 35 de bonus, et une case peut être sacrifiée à 0. Au clavier ou à la souris Et à distance par un code, contre un ami sur un autre PC : chacun lance ses dés chez lui, la feuille avance des deux côtés.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.labyrinthe",
-      "name": "Labyrinthe",
-      "repo": "NDesumeur/neodex-plugin-labyrinthe",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Explore un labyrinthe dans le noir à la lueur d'une lanterne : trouve la clé, cachée au plus loin du départ, puis la porte, au plus loin de la clé. Ce que la lanterne a éclairé reste sur le plan. Labyrinthes générés et toujours faisables, plus grands à chaque niveau, plan fixe par niveau ou au hasard, et record de temps par niveau. Pièges dès le niveau 2 : des trappes qui s'ouvrent (tomber renvoie au départ) et des grilles qui se ferment un moment. Jeu à la taille de l'écran et plein écran. Une craie pour marquer son chemin dans le noir.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.minigolf",
       "name": "Minigolf",
       "repo": "NDesumeur/neodex-plugin-minigolf",
       "version": "1.3.0",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2165,50 +1166,6 @@
       "description": "Minigolf de neuf trous (par 31) : clique, tire en arrière pour viser et doser la force, lâche pour frapper. Le sable freine, l'eau ramène la balle avec un coup de pénalité, les bordures font rebondir. Trois parcours à thème (île aux pirates, banquise, station spatiale) avec des obstacles qui bougent (moulin, pont-levis, tapis roulant), de la glace et des trous noirs, et un parcours au hasard de neuf nouveaux trous à chaque partie ; résultat par trou (birdie, bogey…), meilleur parcours et trous en un ; plein écran et jeu à la taille de l'écran. Jusqu'à quatre joueurs sur le même PC, chacun son tour.",
       "syncMode": "aucune",
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.traversee",
-      "name": "Traversée",
-      "repo": "NDesumeur/neodex-plugin-traversee",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Un poussin avance le plus loin possible sur un chemin sans fin : prairies avec des arbres à contourner, routes pleines de voitures et de camions, rivières à franchir de tronc en tronc. L'écran avance tout seul et la difficulté monte jusqu'à la rangée 160. Au clavier ou à la souris. Le jeu s'adapte à la taille de l'écran, et un bouton le met en plein écran. Trois personnages à débloquer avec ton record (canard, lapin, robot) et de nouveaux terrains plus loin : voie ferrée, glace et lave. Huit personnages, et cinq d'entre eux emmènent dans leur monde (ville du futur, banquise, cimetière, jungle, planète).",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.prisme",
-      "name": "Prisme",
-      "repo": "NDesumeur/neodex-plugin-prisme",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme au clavier : les notes jaillissent d'un cristal central vers quatre socles, frappe la bonne flèche (ou ZQSD) quand elles s'y posent, avec accords à deux touches et notes longues à tenir. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique. Parfait, Bien ou OK, combo, note de S à D et décalage réglé tout seul. Écran de fin avec la courbe de précision le long du morceau. Socles qui tournent, trajectoires courbes, notes de réfraction, mode miroir, cristal qui change de forme, collection de facettes.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
       "compatibility": [
         "windows",
         "linux"
@@ -2241,51 +1198,6 @@
       ]
     },
     {
-      "id": "neodex.sillage",
-      "name": "Sillage",
-      "repo": "NDesumeur/neodex-plugin-sillage",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme en vol : ton vaisseau file sur quatre altitudes au-dessus d'une ville de nuit. Monte et descends pour cueillir les étoiles à la hauteur de leur son, suis les rubans des notes longues et franchis les portes d'énergie d'un coup de turbo. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles ou ta propre musique ; combo, note de S à D. Se joue à la manette ; l'écran de fin montre la courbe de précision le long du morceau. L'altitude suit la mélodie, la ville réagit à la musique, traînée de la couleur des étoiles, dessin du vol à la fin.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "gamepad": true
-    },
-    {
-      "id": "neodex.inondation",
-      "name": "Inondation",
-      "repo": "NDesumeur/neodex-plugin-inondation",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Casse-tête de couleurs : ta tache part du coin, prend la couleur choisie et avale ses voisines de même couleur. Couvre les 196 cases de la grille dans le nombre de coups permis, de 30 au niveau 1 jusqu'à 22. Une grille fixe par niveau pour battre ton record, ou des grilles au hasard ; couleurs au clic ou aux touches 1 à 6, avec un motif par couleur et le chiffre de sa touche. Grandes cases, l'eau qui s'écoule depuis le coin à chaque coup, jeu à la taille de l'écran et plein écran. Un duel contre l’ordi ou à deux, et une grille du jour.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.alignements",
       "name": "Alignements",
       "repo": "NDesumeur/neodex-plugin-alignements",
@@ -2308,117 +1220,11 @@
       "gamepad": true
     },
     {
-      "id": "neodex.joyaux",
-      "name": "Joyaux",
-      "repo": "NDesumeur/neodex-plugin-joyaux",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'alignement : échange deux pierres voisines, au clic ou en glissant, pour en aligner trois ou plus de la même sorte. Elles disparaissent, les autres tombent, et chaque alignement en cascade multiplie les points. 25 coups par partie, un échange inutile ne coûte rien, le plateau se mélange s'il est bloqué, et chaque pierre a sa forme pour se passer des couleurs. Aligne 4 pierres pour une bombe qui explose en 3 × 3, 5 pour une étoile qui efface toute une couleur. Les pierres brillent, le jeu prend la taille de l'écran et passe en plein écran. Nouveau mode Combat : chacun son tour contre six monstres, les pierres rouges frappent, les vertes soignent, les bleues protègent et les autres chargent un sort.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.billes",
-      "name": "Billes",
-      "repo": "NDesumeur/neodex-plugin-billes",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Le solitaire : clique une bille, puis le trou allumé ; elle saute en arc par-dessus sa voisine, qui roule dans la rigole du plateau en bois. Chaque plateau part d'un trou d'où l'on peut finir avec une seule bille, et un indicateur dit en direct si c'est encore possible. Six plateaux (croix anglaise, croix française, petite croix, pyramide, asymétrique, hexagone), 30 énigmes à étoiles sur sept plateaux, annulation sans limite. Nouveau : un indice qui montre le prochain bon coup, un plateau hexagonal de 37 trous où l'on saute aussi en diagonale, et un sulfure de verre à gagner pour chaque énigme réussie (30 à collectionner dans une vitrine).",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.binaire",
-      "name": "Binaire",
-      "repo": "NDesumeur/neodex-plugin-binaire",
-      "version": "1.3.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Casse-tête de logique : remplis la grille de soleils et de lunes, jamais trois pareils à la suite, autant de chaque par ligne et par colonne, et deux lignes jamais identiques. Grilles de 6, 8 ou 10 cases générées avec une solution unique, grands soleils et lunes dessinés, ciel qui passe du jour à la nuit, vague dorée à la victoire ; clic pour alterner, clic droit pour une lune, compteurs au bord, chrono en pause quand tu quittes l'onglet, plein écran, et l'affichage s'adapte à la taille de la fenêtre. Grille du jour avec série de jours, et des indices qui apprennent les techniques (paire, encadrement, comptage).",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.ponts",
-      "name": "Ponts",
-      "repo": "NDesumeur/neodex-plugin-ponts",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Casse-tête logique : relie toutes les îles par des ponts droits, un ou deux entre deux îles voisines, sans croisement, pour former un seul archipel. Le chiffre de chaque île dit combien de ponts en partent ; elle devient verte quand c'est juste. Glisser pour poser un pont, retour arrière pour annuler, archipels au hasard de 7 × 7 ou 9 × 9 et record de temps. Archipels de 7 × 7 à 13 × 13, plein écran et jeu à la taille de l'écran. Archipel du jour avec série de jours, et un indice qui explique le pont forcé.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
-      "id": "neodex.flotte",
-      "name": "Flotte",
-      "repo": "NDesumeur/neodex-plugin-flotte",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "La bataille navale contre l'ordinateur : deux grilles de 10 × 10, cinq navires dessinés de chaque côté (porte-avions, cuirassé, croiseur, sous-marin, torpilleur) que tu places toi-même en les glissant et en les tournant, ou au hasard, sans qu'ils se touchent. Un tir à tour de rôle, avec explosions et gerbes d'eau animées ; qui touche rejoue, et l'eau autour d'un navire coulé est marquée d'office. Amiral facile ou normal, plein écran, victoires et victoire la plus rapide par niveau. À distance contre un ami, par un code.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.archer",
       "name": "Archer",
       "repo": "NDesumeur/neodex-plugin-archer",
       "version": "1.3.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2439,7 +1245,7 @@
       "name": "Mineur",
       "repo": "NDesumeur/neodex-plugin-mineur",
       "version": "1.3.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2456,32 +1262,11 @@
       ]
     },
     {
-      "id": "neodex.raquettes",
-      "name": "Raquettes",
-      "repo": "NDesumeur/neodex-plugin-raquettes",
-      "version": "1.3.0",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Duel de raquettes contre l'ordinateur sur un terrain de nuit : déplace ta raquette à la souris ou aux flèches et renvoie la balle sans la laisser passer. Le bord de la raquette renvoie en biais, la balle accélère à chaque échange, le premier à 7 points gagne. Trois niveaux d'adversaire qui anticipe les rebonds, victoires et meilleur écart gardés. Le jeu prend toute la place de l'écran, et un bouton le met en plein écran. Mode à deux sur le même clavier, effets de balle et bonus.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "compatibility": [
-        "windows",
-        "linux"
-      ]
-    },
-    {
       "id": "neodex.bitwise",
       "name": "Bitwise",
       "repo": "NDesumeur/neodex-plugin-bitwise",
       "version": "1.1.0",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2504,7 +1289,7 @@
       "name": "Pattern",
       "repo": "NDesumeur/neodex-plugin-pattern",
       "version": "1.0.1",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2527,7 +1312,7 @@
       "name": "Cipher",
       "repo": "NDesumeur/neodex-plugin-cipher",
       "version": "1.0.2",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2550,7 +1335,7 @@
       "name": "Graphix",
       "repo": "NDesumeur/neodex-plugin-graphix",
       "version": "1.1.0",
-      "category": "Utilitaires",
+      "category": "Sciences",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2573,7 +1358,7 @@
       "name": "Jeu de la vie",
       "repo": "NDesumeur/neodex-plugin-vie",
       "version": "1.1.1",
-      "category": "Création",
+      "category": "Sciences",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2596,7 +1381,7 @@
       "name": "AlgoFlow",
       "repo": "NDesumeur/neodex-plugin-algoflow",
       "version": "1.1.0",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2619,7 +1404,7 @@
       "name": "Gateworks",
       "repo": "NDesumeur/neodex-plugin-gateworks",
       "version": "1.1.0",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2642,7 +1427,7 @@
       "name": "Motion",
       "repo": "NDesumeur/neodex-plugin-motion",
       "version": "1.2.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2665,7 +1450,7 @@
       "name": "Qraft",
       "repo": "NDesumeur/neodex-plugin-qraft",
       "version": "1.1.0",
-      "category": "Utilitaires",
+      "category": "Outils",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2689,7 +1474,7 @@
       "name": "PixelFont",
       "repo": "NDesumeur/neodex-plugin-pixelfont",
       "version": "1.1.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2712,7 +1497,7 @@
       "name": "PixelStudio",
       "repo": "NDesumeur/neodex-plugin-pixelstudio",
       "version": "1.1.0",
-      "category": "Création",
+      "category": "Dessin et vidéo",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2735,7 +1520,7 @@
       "name": "BitTune",
       "repo": "NDesumeur/neodex-plugin-bittune",
       "version": "1.3.0",
-      "category": "Création",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2758,7 +1543,7 @@
       "name": "DataForge",
       "repo": "NDesumeur/neodex-plugin-dataforge",
       "version": "1.2.0",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2781,7 +1566,7 @@
       "name": "SoundDeck",
       "repo": "NDesumeur/neodex-plugin-sounddeck",
       "version": "1.2.0",
-      "category": "Création",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2804,7 +1589,7 @@
       "name": "NetWorld",
       "repo": "NDesumeur/neodex-plugin-networld",
       "version": "1.0.1",
-      "category": "Utilitaires",
+      "category": "Programmation",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2827,7 +1612,7 @@
       "name": "ClipForge",
       "repo": "NDesumeur/neodex-plugin-clipforge",
       "version": "3.1.0",
-      "category": "Utilitaires",
+      "category": "Dessin et vidéo",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -2846,53 +1631,11 @@
       "phone": "1.0.0"
     },
     {
-      "id": "neodex.beffroi",
-      "name": "Beffroi",
-      "repo": "NDesumeur/neodex-plugin-beffroi",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de saut en pixel art : monte les étages d'un clocher en courant et en sautant. Plus tu cours vite et plus tu gardes la touche, plus tu sautes haut, et les murs te renvoient l'élan. Le clocher change en montant (caves, charpente, salle des cloches, horloge, vitraux, sommet sous les étoiles) ; des cloches pour rebondir, des notes à ramasser, des oiseaux qui gênent, des poutres qui bougent, cassent ou glissent. Dès le 5e étage, il défile de plus en plus vite. Combos, record, manette et plein écran. Nouveau : les gros combos annoncés en grand (de BIEN à LÉGENDAIRE, avec étincelles et arpège), trois personnages aux sauts différents (le sonneur, la funambule, l'acrobate et son second saut) et six succès de figure.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
-      "id": "neodex.carrefour",
-      "name": "Carrefour",
-      "repo": "NDesumeur/neodex-plugin-carrefour",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de réflexe : règle les feux d'un carrefour où voitures, bus, tracteurs, vélos et ambulances prioritaires arrivent de tous les côtés. Un clic (ou une touche) passe un feu au vert ou au rouge. Évite l'accident et ne laisse personne attendre trop longtemps. Quatre carrefours à débloquer : croisement, passage à niveau avec son train, rond-point, étoile à six voies. Plein écran, record par carrefour. Un cinquième carrefour : deux carrefours reliés, où chaque feu compte pour l'autre.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
       "id": "neodex.faisceaux",
       "name": "Faisceaux",
       "repo": "NDesumeur/neodex-plugin-faisceaux",
       "version": "1.3.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2913,7 +1656,7 @@
       "name": "Cheminée",
       "repo": "NDesumeur/neodex-plugin-cheminee",
       "version": "1.3.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Adresse",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2931,32 +1674,11 @@
       "phone": "1.0.0"
     },
     {
-      "id": "neodex.gabarit",
-      "name": "Gabarit",
-      "repo": "NDesumeur/neodex-plugin-gabarit",
-      "version": "1.3.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de formes : dans une forge, une pièce de métal chaud tombe vers un moule creusé dans le sol. Tourne-la, retourne-la et place-la pour qu'elle le remplisse exactement avant qu'elle ne touche le sol. Des moules de plus en plus grands, des faux moules presque pareils pour te piéger et une chute de plus en plus rapide. Trois ratés permis. Score et record. Plein écran. Six commandes de clients à forger contre la montre, et des pièces en relief.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
       "id": "neodex.bistrot",
       "name": "Bistrot",
       "repo": "NDesumeur/neodex-plugin-bistrot",
       "version": "1.3.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -2973,35 +1695,11 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
     },
     {
-      "id": "neodex.tambour",
-      "name": "Tambour",
-      "repo": "NDesumeur/neodex-plugin-tambour",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme au tambour : les notes rouges (coup au centre, F ou J) et bleues (coup sur le bord, D ou K) défilent vers le cercle, avec grosses notes à frapper des deux mains et roulements, sous les lanternes d'une fête de nuit. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. Se joue à la manette ; l'écran de fin montre la courbe de précision le long du morceau. Branches de difficulté qui changent en cours de morceau, ballons et kusudama, épreuves Dan de 4 morceaux, import des morceaux .tja, lanternes qui s'allument avec le combo. NeoMe, la mascotte, danse au bord de la scène en tenue de fête.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true
-    },
-    {
       "id": "neodex.cataclysme",
       "name": "Cataclysme",
       "repo": "NDesumeur/neodex-plugin-cataclysme",
       "version": "1.3.0",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3022,7 +1720,7 @@
       "name": "Virage",
       "repo": "NDesumeur/neodex-plugin-virage",
       "version": "1.3.0",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3039,140 +1737,11 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
     },
     {
-      "id": "neodex.culbute",
-      "name": "Culbute",
-      "repo": "NDesumeur/neodex-plugin-culbute",
-      "version": "1.3.0",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'adresse : une bouteille d'eau saute de meuble en meuble, du salon à la cuisine, la chambre et le jardin. Maintiens pour charger le saut, lâche pour la lancer, et maintiens en l'air pour la faire tourner plus vite : elle doit retomber debout. Le fantôme de la bouteille montre où et dans quel sens elle va retomber. Trois bouteilles par partie, culbutes parfaites au ralenti qui comptent double, sauts par-dessus un meuble et séries. Manette et plein écran. Score et record. Un mode facile à un seul geste, quatre objets (bouteille, canette, livre, téléphone), des doubles et des triples.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "phone": "1.0.0"
-    },
-    {
-      "id": "neodex.toboggan",
-      "name": "Toboggan",
-      "repo": "NDesumeur/neodex-plugin-toboggan",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de construction de circuits à billes en pixel art : pose des rampes, des entonnoirs, des trampolines et des aiguillages pour mener les billes jusqu'aux pots, en passant par des tunnels et en évitant les pics. Une vraie physique (roulis, rebonds, chocs entre billes), dix niveaux, et trois étoiles pour qui trouve le circuit le plus court. Bouton plein écran. Trente niveaux, avec trois nouvelles pièces (tapis roulant, ventilateur, aimant) et des billes vertes et jaunes à trier dans les pots de leur couleur. Un bac à sable libre : on pose aussi les distributeurs, les pots, les murs et les pics.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
-      "id": "neodex.sauterelle",
-      "name": "Sauterelle",
-      "repo": "NDesumeur/neodex-plugin-sauterelle",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de saut en pixel art : une sauterelle bondit de feuille en feuille, toujours plus haut, du jardin au ciel, au crépuscule, à la nuit puis aux étoiles. Feuilles qui glissent, feuilles sèches qui cassent, nuages d'un seul saut, champignons ressorts, ailes de libellule et guêpes à écraser. Un record en mètres. Le décor change en montant (herbes hautes, arbres, gros nuages, puis la lune), les feuilles sont dessinées une à une, une coccinelle amie te porte un moment, et un bouton met le jeu en plein écran. Sept costumes à gagner, une fusée, une bulle protectrice et des araignées.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
-      "id": "neodex.taupiniere",
-      "name": "Taupinière",
-      "repo": "NDesumeur/neodex-plugin-taupiniere",
-      "version": "1.2.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de réflexe : pendant une minute, des taupes sortent de neuf trous dans un potager. Tape-les avant qu'elles ne rentrent, à la souris, au doigt ou au pavé numérique. Taupes dorées qui rapportent gros, taupes casquées qui demandent deux coups, hérissons à ne pas toucher, et un multiplicateur pour les séries. Score et record. Bouton plein écran ; un jardinier râle quand on rate ; mode survie : une taupe qui s'échappe coûte une vie.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
-      "id": "neodex.spirale",
-      "name": "Spirale",
-      "repo": "NDesumeur/neodex-plugin-spirale",
-      "version": "1.2.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu d'adresse : une balle rebondit sur les plateaux d'une tour en spirale dessinée en pixel art. Tourne la tour pour la faire tomber par les trous, évite les cases rouges, et enchaîne trois plateaux pour arriver lancée et tout casser. Des niveaux de plus en plus serrés, une arrivée dorée au fond. Meilleur niveau et meilleur score. Bouton plein écran, et la tour grandit avec la fenêtre.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "phone": "1.0.0"
-    },
-    {
-      "id": "neodex.bousculade",
-      "name": "Bousculade",
-      "repo": "NDesumeur/neodex-plugin-bousculade",
-      "version": "1.3.0",
-      "category": "Jeux · Cartes et plateau",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "rooms"
-      ],
-      "description": "Jeu de plateau en pixel art : éléphants contre rhinocéros sur un plateau de 5 × 5, à qui poussera le premier un rocher hors du plateau. Entrer, se déplacer, se tourner, sortir ou pousser : la force de chaque poussée dépend du regard des animaux alignés. Contre l'ordinateur (facile, normal, difficile) à deux sur le même PC, ou à distance avec un ami grâce à un code de partie. Avant de pousser, la force s'affiche sur chaque animal de la file ; l'éléphant barrit et le rhinocéros souffle quand ils poussent ; plein écran, et le plateau s'adapte à la taille de la fenêtre.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
       "id": "neodex.potager",
       "name": "Potager",
       "repo": "NDesumeur/neodex-plugin-potager",
       "version": "1.3.0",
-      "category": "Jeux · Stratégie et gestion",
+      "category": "Jeux · Gestion et stratégie",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3193,7 +1762,7 @@
       "name": "Grimpette",
       "repo": "NDesumeur/neodex-plugin-grimpette",
       "version": "1.4.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3214,7 +1783,7 @@
       "name": "Veillée",
       "repo": "NDesumeur/neodex-plugin-veillee",
       "version": "1.3.1",
-      "category": "Jeux · Aventure",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3231,32 +1800,11 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
     },
     {
-      "id": "neodex.sesame",
-      "name": "Sésame",
-      "repo": "NDesumeur/neodex-plugin-sesame",
-      "version": "1.3.1",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de logique : invente un mot de passe qui respecte seize règles de plus en plus tordues. Chaque règle respectée en dévoile une nouvelle et les anciennes doivent rester vraies : les chiffres doivent faire 20 alors qu'il faut aussi un calcul et l'heure qu'il est, un fromage mais pas plus de trois E, une capitale, une devinette, une longueur qui est un nombre premier… Meilleur temps. Bouton plein écran : la case et les règles prennent tout l'écran. Des règles tirées au hasard à chaque partie, et une partie du jour.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
       "id": "neodex.plusmoins",
       "name": "Plus ou Moins",
       "repo": "NDesumeur/neodex-plugin-plusmoins",
       "version": "1.4.0",
-      "category": "Jeux · Devinettes",
+      "category": "Jeux · Quiz et devinettes",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3294,104 +1842,11 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
     },
     {
-      "id": "neodex.lynx",
-      "name": "Lynx",
-      "repo": "NDesumeur/neodex-plugin-lynx",
-      "version": "1.3.0",
-      "category": "Jeux · Réflexion",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu des différences en pixel art : deux images presque pareilles, un jardin, une plage, une ville la nuit, une forêt, les fonds marins, l'espace, l'hiver, un château, le désert ou la ferme, et 5 à 7 différences à trouver avant la fin du temps. Chaque niveau dessine une nouvelle scène, des étoiles selon le temps restant, des indices si tu bloques. Plein écran.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
-      "id": "neodex.cavale",
-      "name": "Cavale",
-      "repo": "NDesumeur/neodex-plugin-cavale",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme en course : les chauves-souris arrivent en l'air (J ou K), les gelées au sol (F ou D), deux monstres à la fois et des rubans dorés à tenir, sur un chemin au coucher du soleil. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. Trois personnages (coureuse, chat, robot), trois chemins selon les étoiles (forêt, neige, ville), manette, courbe de précision en fin de morceau. Boss sur les passages les plus chargés, pouvoirs et niveaux des personnages, coups selon le jugement, musique de victoire, notes cachées. Trois nouveaux chemins : le désert, le château et le pont d'un bateau.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages."
-    },
-    {
-      "id": "neodex.valse",
-      "name": "Valse",
-      "repo": "NDesumeur/neodex-plugin-valse",
-      "version": "2.1.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme à une touche : le soleil et la lune tournent l'un autour de l'autre sur un chemin de dalles dessiné par la musique ; tape pile quand l'astre touche la dalle suivante. Trop tôt ou trop tard, la partie est perdue : on reprend au dernier drapeau (toutes les 32 dalles). Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D, manette, entraînement depuis 25, 50 ou 75 % du morceau.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true,
-      "phone": "1.0.0"
-    },
-    {
-      "id": "neodex.ricochet",
-      "name": "Ricochet",
-      "repo": "NDesumeur/neodex-plugin-ricochet",
-      "version": "1.4.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme en rebonds : une étincelle file entre les quatre murs d'une cour de pierre ; frappe la flèche du mur qu'elle va toucher au moment où elle sonne le gong, et garde la touche sur les glissades dorées. Le rythme se lit dans sa trajectoire. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. La cour change selon le morceau (cour de briques, temple, jardin japonais, glace), on joue aussi à la manette, et l'écran de fin montre la courbe de précision le long du morceau. Nouveau : deux étincelles à suivre en même temps, l'orange et la bleue (records à part). Aussi : des cours en hexagone et en triangle, et des murs qui bougent en musique.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true
-    },
-    {
       "id": "neodex.panier",
       "name": "Panier",
       "repo": "NDesumeur/neodex-plugin-panier",
       "version": "1.3.1",
-      "category": "Jeux · Arcade",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3408,32 +1863,11 @@
       "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
     },
     {
-      "id": "neodex.neoman",
-      "name": "Neo-Man",
-      "repo": "NDesumeur/neodex-plugin-neoman",
-      "version": "1.3.1",
-      "category": "Jeux · Arcade",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Jeu de labyrinthe en pixel art : NeoMe mange toutes les notes de musique pendant que quatre petits fantômes la poursuivent, chacun à sa façon (Prune la traque, Menthe lui coupe la route, Miel la prend à revers, Groseille rôde). Les disques les font fuir : c'est le moment de les attraper. Objets bonus du Studio, niveaux de plus en plus rapides, une vie de plus à 10 000 points. NeoMe a ses vrais sprites de NeoBestiary Studio. Quatre labyrinthes (Disco, Cristal, Jardin, Braise) qui changent tous les 3 niveaux ; plein écran et jeu à la taille de l'écran. Un mode Championnat de 5 minutes avec des fantômes endormis qui s'accrochent en file, et sept labyrinthes.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil."
-    },
-    {
       "id": "neodex.anagrammes",
       "name": "Anagrammes",
       "repo": "NDesumeur/neodex-plugin-anagrammes",
       "version": "1.3.1",
-      "category": "Jeux",
+      "category": "Jeux · Mots",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3455,7 +1889,7 @@
       "name": "Calcul mental",
       "repo": "NDesumeur/neodex-plugin-calcul",
       "version": "1.2.0",
-      "category": "Jeux",
+      "category": "Jeux · Quiz et devinettes",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3477,7 +1911,7 @@
       "name": "Capsule temporelle",
       "repo": "NDesumeur/neodex-plugin-capsule",
       "version": "1.2.0",
-      "category": "Outils",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3500,7 +1934,7 @@
       "name": "Ciel ce soir",
       "repo": "NDesumeur/neodex-plugin-ciel",
       "version": "1.2.0",
-      "category": "Outils",
+      "category": "Sciences",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3525,7 +1959,7 @@
       "name": "Géo",
       "repo": "NDesumeur/neodex-plugin-geo",
       "version": "1.3.0",
-      "category": "Jeux",
+      "category": "Jeux · Quiz et devinettes",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3544,33 +1978,11 @@
       "gamepad": true
     },
     {
-      "id": "neodex.glace",
-      "name": "Glace",
-      "repo": "NDesumeur/neodex-plugin-glace",
-      "version": "1.3.0",
-      "category": "Jeux",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Glace, un casse-tête en pixel art : sur la glace, le pingouin glisse jusqu'au prochain rocher. Trouve le chemin jusqu'au drapeau en le moins de coups possible. 80 niveaux tous vérifiés faisables, de la neige qui arrête net, puis de la glace fissurée qui casse après ton passage, des tas de neige à pousser et des téléporteurs ; des étoiles pour le plus court chemin, un indice si tu bloques. Clavier, souris ou manette, plein écran. Un niveau du jour et un éditeur pour créer et partager ses niveaux par un code.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "gamepad": true
-    },
-    {
       "id": "neodex.metronome",
       "name": "Métronome",
       "repo": "NDesumeur/neodex-plugin-metronome",
       "version": "1.1.0",
-      "category": "Musique",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3587,33 +1999,11 @@
       "syncInfo": "Tempo, mesure, sons et accents."
     },
     {
-      "id": "neodex.miroirs",
-      "name": "Miroirs",
-      "repo": "NDesumeur/neodex-plugin-miroirs",
-      "version": "1.3.0",
-      "category": "Jeux",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage"
-      ],
-      "description": "Miroirs, un casse-tête en pixel art : tourne les miroirs pour guider le laser jusqu'à tous les cristaux. 80 niveaux construits à partir du trajet du laser, donc toujours faisables, avec des murs et des miroirs pièges ; à partir du niveau 41, des filtres de couleur, des cristaux de couleur et un prisme qui sépare le laser en deux. Laser lumineux avec étincelles sur les miroirs. Étoiles pour les niveaux faits en peu de coups, indices si tu bloques. Souris, clavier ou manette, plein écran. Un niveau du jour avec prisme, le même pour tous, et une série de jours.",
-      "syncMode": "aucune",
-      "syncInfo": "Rien n'est synchronisé : tes records restent sur cet appareil.",
-      "gamepad": true
-    },
-    {
       "id": "neodex.periodique",
       "name": "Périodique",
       "repo": "NDesumeur/neodex-plugin-periodique",
       "version": "1.0.2",
-      "category": "Outils",
+      "category": "Sciences",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3635,7 +2025,7 @@
       "name": "Radio",
       "repo": "NDesumeur/neodex-plugin-radio",
       "version": "1.3.0",
-      "category": "Musique",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3657,7 +2047,7 @@
       "name": "Radio Ado",
       "repo": "NDesumeur/neodex-plugin-radioado",
       "version": "1.0.0",
-      "category": "Musique",
+      "category": "Musique et son",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3682,7 +2072,7 @@
       "name": "Soldes",
       "repo": "NDesumeur/neodex-plugin-soldes",
       "version": "1.1.0",
-      "category": "Outils",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3707,7 +2097,7 @@
       "name": "Tilemap",
       "repo": "NDesumeur/neodex-plugin-tilemap",
       "version": "1.2.0",
-      "category": "Outils",
+      "category": "Dessin et vidéo",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3728,7 +2118,7 @@
       "name": "Ram Altman",
       "repo": "NDesumeur/neodex-plugin-ramaltman",
       "version": "1.3.0",
-      "category": "Jeux",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3750,7 +2140,7 @@
       "name": "VPN",
       "repo": "NDesumeur/neodex-plugin-vpn",
       "version": "1.1.0",
-      "category": "Système",
+      "category": "Sécurité et réseau",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3772,7 +2162,7 @@
       "name": "Bloqueur de pubs",
       "repo": "NDesumeur/neodex-plugin-adblock",
       "version": "1.1.1",
-      "category": "Système",
+      "category": "Sécurité et réseau",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3795,7 +2185,7 @@
       "name": "Chronobox",
       "repo": "NDesumeur/neodex-plugin-chronobox",
       "version": "1.3.0",
-      "category": "Outils",
+      "category": "Vie pratique",
       "system": false,
       "type": "app",
       "mobile": true,
@@ -3839,7 +2229,7 @@
       "name": "TypeNova",
       "repo": "NDesumeur/neodex-plugin-typenova",
       "version": "1.1.1",
-      "category": "Jeux",
+      "category": "Jeux · Mots",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -3859,78 +2249,6 @@
       ],
       "syncMode": "progression",
       "syncInfo": "Niveau, succès, records, réglages et historique des parties."
-    },
-    {
-      "id": "neodex.forge",
-      "name": "Forge",
-      "repo": "NDesumeur/neodex-plugin-forge",
-      "version": "1.2.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme à la forge, en trois actes : la lame (martèle les lingots qui arrivent sur l'enclume, tiens les barres pour l'étirer), la garde (les pièces arrivent des deux côtés : frappe du bon, ← ou D/F, → ou J/K), puis le pommeau (serti les gemmes qui tombent, les doubles avec les deux mains). La précision de chaque acte choisit le métal de sa pièce : fer, bronze, acier, damas, mithril ou étoile. Six formes d'armes (dague, épée, sabre, hache, lance, marteau) : 36 lames à collectionner, les dernières posées sur le râtelier. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. Se joue à la manette. Touches au choix dans les options. Nouveau : la commande du jour (un client choisit l'arme, le métal et ta façon de jouer) et l'armurerie avec toute ta collection. Au choix, un 4e acte : l'enchantement (grave des runes à gauche puis à droite ; ta précision fait briller l'arme de braises, de givre, de foudre ou d'étoiles).",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true
-    },
-    {
-      "id": "neodex.constellation",
-      "name": "Orbites",
-      "repo": "NDesumeur/neodex-plugin-constellation",
-      "version": "1.2.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme dans l'espace : une planète tourne autour de son étoile, sur trois orbites, un tour toutes les deux mesures. Sur chaque note, une étoile filante attend sur l'orbite voisine et une comète arrive sur la tienne : saute pile sur le temps, vers l'extérieur (↑ ou J/K) ou l'intérieur (↓ ou F/D), pour l'attraper. Le mauvais sens, c'est la comète. Une traînée dorée : garde la touche jusqu'à son bout. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. Se joue au clavier ou à la manette. Touches au choix dans les options. Nouveau : chaque morceau dessine sa constellation, gardée dans « Mon ciel ».",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true
-    },
-    {
-      "id": "neodex.aiguillage",
-      "name": "Aiguillage",
-      "repo": "NDesumeur/neodex-plugin-aiguillage",
-      "version": "1.2.0",
-      "category": "Jeux · Rythme",
-      "system": false,
-      "type": "app",
-      "mobile": false,
-      "compatibility": [
-        "windows",
-        "linux"
-      ],
-      "approved": true,
-      "permissions": [
-        "storage",
-        "documents",
-        "music"
-      ],
-      "description": "Jeu de rythme en train à travers la campagne : à chaque aiguillage, une voie porte un wagon et l'autre finit sur un butoir. Change l'aiguillage du bon côté (← ou D/F à gauche, → ou J/K à droite, ou un clic sur la moitié de l'écran) pile quand la locomotive y arrive. Chaque wagon pris allonge le train, une impasse le raccourcit. Les 1200 morceaux de Rythme notés de 1 à 10 étoiles, ou des niveaux créés depuis ta musique ; combo, note de S à D. Se joue à la manette. Touches au choix dans les options. Nouveau : les wagons livrés bâtissent ta ville, partie après partie (12 bâtiments). Aussi : les saisons, des tunnels où l'on joue à l'oreille, des ponts-levis et des trains qui arrivent en face.",
-      "syncMode": "progression",
-      "syncInfo": "Scores et notes par niveau, réglages.",
-      "gamepad": true
     },
     {
       "id": "neodex.themeaquarium",
@@ -5114,7 +3432,7 @@
       "name": "Fracas",
       "repo": "NDesumeur/neodex-plugin-fracas",
       "version": "1.0.0",
-      "category": "Jeux",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -5136,7 +3454,7 @@
       "name": "Rupture",
       "repo": "NDesumeur/neodex-plugin-rupture",
       "version": "1.0.0",
-      "category": "Jeux",
+      "category": "Jeux · Action et aventure",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -5157,7 +3475,7 @@
       "name": "Podium",
       "repo": "NDesumeur/neodex-plugin-podium",
       "version": "1.0.0",
-      "category": "Jeux",
+      "category": "Jeux · Sport et course",
       "system": false,
       "type": "app",
       "mobile": false,
@@ -5174,6 +3492,98 @@
         "linux"
       ],
       "gamepad": true
+    },
+    {
+      "id": "neodex.neodle",
+      "name": "NeoDle",
+      "repo": "NDesumeur/neodex-plugin-neodle",
+      "version": "0.0.0",
+      "category": "Jeux · Quiz et devinettes",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "files",
+        "network:fr.wiktionary.org",
+        "network:raw.githubusercontent.com"
+      ],
+      "description": "Tous les défis du jour dans une seule appli : 39 jeux et 212 défis à trouver chaque jour, les mêmes pour tout le monde. Devine le champion de League of Legends, le Pokémon, le combattant de Smash Bros., l’objet d’Isaac, l’agent de Valorant, la créature de Minecraft, le brawler de Brawl Stars, la carte de Clash Royale, le héros d’Overwatch ou de Dota 2, la tenue de Fortnite, le personnage de Genshin Impact, d’Honkai: Star Rail, de Dead by Daylight, de Star Wars ou d’Harry Potter, le super-héros, ou le personnage de Naruto, One Piece, Dragon Ball, Demon Slayer, Jujutsu Kaisen, Hunter × Hunter, L’Attaque des Titans, My Hero Academia, Chainsaw Man, Fullmetal Alchemist, Fairy Tail, JoJo, Haikyu!!, Tokyo Ghoul, One-Punch Man, Bleach, Black Clover, Durarara!!, Monogatari et des Carnets de l’Apothicaire, puis le pays et le mot du jour. Classique, Indices, Emoji, Pixels, Ombre, Flou, Zoom, Silhouette, Compétence, Illustration, Citation, Cri, Drapeau, Capitale : chaque jeu a ses modes. Tes séries et tes statistiques sont gardées et synchronisées.",
+      "syncMode": "progression",
+      "syncInfo": "Séries, statistiques, défis du jour.",
+      "compatibility": [
+        "windows",
+        "linux"
+      ]
+    },
+    {
+      "id": "neodex.neurodex",
+      "name": "Neurodex",
+      "repo": "NDesumeur/neodex-plugin-neurodex",
+      "version": "0.0.0",
+      "category": "Jeux · Réflexion",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "files"
+      ],
+      "description": "40 casse-tête posés sur ta table, en vrais objets de bois, de laiton et de marbre en 3D. Chiffres : Sudoku, Kakuro, Inégalités, Gratte-ciel, Le compte, Fusion, Démineur sans jamais deviner, Mosaïque, Binaire. Logique : Échecs, Reines, Ponts, Tentes, Lanternes, Flotte, Code secret, Lucioles, Inondation. Pièces : Cube, Mahjong, Hanoï, Taquin, Gabarit, Billes, Fioles. Parcours : Parking, Câbles, Fil, Entrepôt, Tuyaux, Labyrinthe, Toboggan, Glace, Miroirs. Mémoire : Mémoire, Écho, Gobelets, Lynx, Trio, Sésame. Chaque casse-tête a 60 niveaux de plus en plus durs avec leurs étoiles, et une grille du jour, la même pour tout le monde. Indices, retour en arrière et partie en cours gardée partout. Ta progression est synchronisée.",
+      "syncMode": "progression",
+      "syncInfo": "Étoiles, grilles du jour, parties en cours.",
+      "compatibility": [
+        "windows",
+        "linux"
+      ]
+    },
+    {
+      "id": "neodex.neotable",
+      "name": "NeoTable",
+      "repo": "NDesumeur/neodex-plugin-neotable",
+      "version": "0.0.0",
+      "category": "Jeux · Cartes et plateau",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "files",
+        "rooms"
+      ],
+      "description": "37 jeux de société en pixel art, contre l’ordinateur, à plusieurs sur le même PC ou entre amis. Un seul salon pour tous les jeux : ouvre-le, donne le code, et enchaînez les parties jusqu’à 8. Stratégie : Échecs, Dames, Puissance 4, Reversi, Gomoku, Go, Hex, Moulin, Awalé, Dames chinoises, Bousculade, Bataille navale, Couloirs, Shogi, Conquête. Dés et parcours : Backgammon, Petits chevaux, Serpents et échelles, Yams, Dix mille, Dés menteurs, Le Grand Quartier, Dominos, Paires. Cartes : Réussite, Président, Dame de pique, Belote, Huit américain, Menteur, Rami, Tarot, Poker avec des jetons pour de faux. Ambiance, entre amis : Dessine et devine, Téléphone dessiné, Le mot interdit, L’intrus. Chaque jeu a son décor. Chaque jeu a ses adversaires, classés par Elo du débutant au plus fort, et ton propre Elo suit tes parties. L’ordinateur prend aussi les places libres. Si l’hôte part, la partie continue. Ta partie contre l’ordinateur est gardée, et ta progression est synchronisée.",
+      "syncMode": "progression",
+      "syncInfo": "Victoires, réglages, parties en cours contre l’ordinateur.",
+      "compatibility": [
+        "windows",
+        "linux"
+      ]
+    },
+    {
+      "id": "neodex.neoarcadex",
+      "name": "NeoArcadex",
+      "repo": "NDesumeur/neodex-plugin-neoarcadex",
+      "version": "0.0.0",
+      "category": "Jeux · Arcade",
+      "system": false,
+      "type": "app",
+      "mobile": false,
+      "approved": true,
+      "permissions": [
+        "storage",
+        "files",
+        "rooms"
+      ],
+      "description": "Une vraie salle d’arcade en pixel art : 50 bornes, 50 petits jeux d’adresse et d’arcade refaits de zéro, et des défis entre amis.",
+      "syncMode": "progression",
+      "syncInfo": "Records, achats et réglages.",
+      "compatibility": [
+        "windows",
+        "linux"
+      ]
     }
   ],
   "revoked": [
