@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-24T20:22:27.357Z",
+ "updated": "2026-12-25T03:25:06.524Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -582,12 +582,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-abyss",
    "name": "Décor Abysses",
    "description": "Les abysses, au fond de la mer : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:39Z",
+   "updated": "2026-12-25T02:31:37Z",
    "langs": [
     "fr",
     "en"
@@ -607,12 +607,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-aurora",
    "name": "Décor Aurore boréale",
    "description": "Une aurore boréale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:42Z",
+   "updated": "2026-12-25T02:31:43Z",
    "langs": [
     "fr",
     "en"
@@ -632,12 +632,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-automne",
    "name": "Décor Automne",
    "description": "L’automne : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:44Z",
+   "updated": "2026-12-25T02:31:49Z",
    "langs": [
     "fr",
     "en"
@@ -657,12 +657,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-bambou",
    "name": "Décor Bambouseraie",
    "description": "Une bambouseraie : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:46Z",
+   "updated": "2026-12-25T02:31:55Z",
    "langs": [
     "fr",
     "en"
@@ -682,12 +682,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-banquise",
    "name": "Décor Banquise",
    "description": "La banquise : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:49Z",
+   "updated": "2026-12-25T02:32:01Z",
    "langs": [
     "fr",
     "en"
@@ -707,12 +707,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-chateau",
    "name": "Décor Château",
    "description": "Un château : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:51Z",
+   "updated": "2026-12-25T02:32:06Z",
    "langs": [
     "fr",
     "en"
@@ -732,12 +732,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-city",
    "name": "Décor Ville néon",
    "description": "Une ville néon la nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:54Z",
+   "updated": "2026-12-25T02:32:12Z",
    "langs": [
     "fr",
     "en"
@@ -757,12 +757,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-cristaux",
    "name": "Décor Cristaux",
    "description": "Une grotte de cristaux : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:56Z",
+   "updated": "2026-12-25T02:32:18Z",
    "langs": [
     "fr",
     "en"
@@ -782,12 +782,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-desert",
    "name": "Décor Désert",
    "description": "Le désert : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:59Z",
+   "updated": "2026-12-25T02:32:23Z",
    "langs": [
     "fr",
     "en"
@@ -807,12 +807,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-fireflies",
    "name": "Décor Lucioles",
    "description": "Des lucioles : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:01Z",
+   "updated": "2026-12-25T02:32:30Z",
    "langs": [
     "fr",
     "en"
@@ -832,12 +832,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-floating",
    "name": "Décor Îles flottantes",
    "description": "Des îles flottantes : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:03Z",
+   "updated": "2026-12-25T02:32:36Z",
    "langs": [
     "fr",
     "en"
@@ -857,12 +857,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-foire",
    "name": "Décor Fête foraine",
    "description": "Une fête foraine : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:06Z",
+   "updated": "2026-12-25T02:32:42Z",
    "langs": [
     "fr",
     "en"
@@ -882,12 +882,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-forest",
    "name": "Décor Forêt",
    "description": "Une forêt : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:09Z",
+   "updated": "2026-12-25T02:32:48Z",
    "langs": [
     "fr",
     "en"
@@ -907,12 +907,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-fuji",
    "name": "Décor Mont Fuji",
    "description": "Le mont Fuji : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:11Z",
+   "updated": "2026-12-25T02:32:54Z",
    "langs": [
     "fr",
     "en"
@@ -932,12 +932,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-galion",
    "name": "Décor Galion",
    "description": "Un galion : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:14Z",
+   "updated": "2026-12-25T02:32:59Z",
    "langs": [
     "fr",
     "en"
@@ -957,12 +957,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-jungle",
    "name": "Décor Cascade",
    "description": "Une cascade dans la jungle : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:16Z",
+   "updated": "2026-12-25T02:33:05Z",
    "langs": [
     "fr",
     "en"
@@ -982,12 +982,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-lavande",
    "name": "Décor Champs de lavande",
    "description": "Des champs de lavande : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:19Z",
+   "updated": "2026-12-25T02:33:11Z",
    "langs": [
     "fr",
     "en"
@@ -1007,12 +1007,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-lilas",
    "name": "Décor Lilas",
    "description": "Des lilas en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:21Z",
+   "updated": "2026-12-25T02:33:17Z",
    "langs": [
     "fr",
     "en"
@@ -1032,12 +1032,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-marais",
    "name": "Décor Marais",
    "description": "Un marais : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:24Z",
+   "updated": "2026-12-25T02:33:22Z",
    "langs": [
     "fr",
     "en"
@@ -1057,12 +1057,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-mars",
    "name": "Décor Mars",
    "description": "La planète Mars : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:26Z",
+   "updated": "2026-12-25T02:33:28Z",
    "langs": [
     "fr",
     "en"
@@ -1082,12 +1082,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-mountains",
    "name": "Décor Crépuscule",
    "description": "Des montagnes au crépuscule : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:29Z",
+   "updated": "2026-12-25T02:33:34Z",
    "langs": [
     "fr",
     "en"
@@ -1107,12 +1107,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-ocean",
    "name": "Décor Océan",
    "description": "L’océan : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:31Z",
+   "updated": "2026-12-25T02:33:39Z",
    "langs": [
     "fr",
     "en"
@@ -1132,12 +1132,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-orage",
    "name": "Décor Orage sur la mer",
    "description": "Un orage sur la mer : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:34Z",
+   "updated": "2026-12-25T02:33:45Z",
    "langs": [
     "fr",
     "en"
@@ -1157,12 +1157,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-orbit",
    "name": "Décor Station orbitale",
    "description": "Une station orbitale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:36Z",
+   "updated": "2026-12-25T02:33:50Z",
    "langs": [
     "fr",
     "en"
@@ -1182,12 +1182,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-plage",
    "name": "Décor Plage tropicale",
    "description": "Une plage tropicale : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:38Z",
+   "updated": "2026-12-25T02:33:56Z",
    "langs": [
     "fr",
     "en"
@@ -1207,12 +1207,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-pluie",
    "name": "Décor Pluie sur la ville",
    "description": "La pluie sur la ville : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:41Z",
+   "updated": "2026-12-25T02:34:02Z",
    "langs": [
     "fr",
     "en"
@@ -1232,12 +1232,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-recif",
    "name": "Décor Récif de corail",
    "description": "Un récif de corail : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:44Z",
+   "updated": "2026-12-25T02:34:07Z",
    "langs": [
     "fr",
     "en"
@@ -1257,12 +1257,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-rooftops",
    "name": "Décor Toits la nuit",
    "description": "Les toits d’une ville la nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 10,
-   "updated": "2026-12-24T19:24:46Z",
+   "updated": "2026-12-25T02:34:13Z",
    "langs": [
     "fr",
     "en"
@@ -1282,12 +1282,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-sakura",
    "name": "Décor Cerisiers",
    "description": "Des cerisiers en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:24:49Z",
+   "updated": "2026-12-25T02:34:19Z",
    "langs": [
     "fr",
     "en"
@@ -1307,12 +1307,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-savane",
    "name": "Décor Savane",
    "description": "La savane : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:51Z",
+   "updated": "2026-12-25T02:34:25Z",
    "langs": [
     "fr",
     "en"
@@ -1332,12 +1332,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-skylanterns",
    "name": "Décor Lanternes",
    "description": "Des lanternes qui montent dans le ciel : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:53Z",
+   "updated": "2026-12-25T02:34:30Z",
    "langs": [
     "fr",
     "en"
@@ -1357,12 +1357,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-space",
    "name": "Décor Espace",
    "description": "L’espace, ses nébuleuses et ses étoiles filantes : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:56Z",
+   "updated": "2026-12-25T02:34:35Z",
    "langs": [
     "fr",
     "en"
@@ -1382,12 +1382,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-synthwave",
    "name": "Décor Synthwave",
    "description": "Un paysage synthwave : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:24:58Z",
+   "updated": "2026-12-25T02:34:41Z",
    "langs": [
     "fr",
     "en"
@@ -1407,12 +1407,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-train",
    "name": "Décor Train de nuit",
    "description": "Un train de nuit : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:25:01Z",
+   "updated": "2026-12-25T02:34:47Z",
    "langs": [
     "fr",
     "en"
@@ -1432,12 +1432,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-trounoir",
    "name": "Décor Trou noir",
    "description": "Un trou noir : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:25:03Z",
+   "updated": "2026-12-25T02:34:52Z",
    "langs": [
     "fr",
     "en"
@@ -1457,12 +1457,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-vangogh",
    "name": "Décor Nuit étoilée",
    "description": "Une nuit étoilée, à la manière de Van Gogh : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:25:10Z",
+   "updated": "2026-12-25T02:34:58Z",
    "langs": [
     "fr",
     "en"
@@ -1482,12 +1482,12 @@
    "repo": "NDesumeur/neodex-plugin-decor-volcano",
    "name": "Décor Volcan",
    "description": "Un volcan : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Décors",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:25:12Z",
+   "updated": "2026-12-25T02:35:04Z",
    "langs": [
     "fr",
     "en"
@@ -3057,12 +3057,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-abysses",
    "name": "Thème Abysses",
    "description": "Fond marin : bleus profonds, lueurs bioluminescentes, cadres fins. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:38Z",
+   "updated": "2026-12-25T02:29:14Z",
    "langs": [
     "fr",
     "en"
@@ -3082,12 +3082,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-ado",
    "name": "Thème Ado",
    "description": "Un thème bleu et noir en hommage à Ado : son illustration en fond, des roses bleues dans les coins avec des autocollants gyaru qui scintillent, Abo (la peluche du mème « I am Ado ») assis au bord de chaque cadre et qui se promène dans la barre des tâches, la liste de ses chansons qui défile en bas et un titre NeoDex gras et lisible, repris sur la barre des tâches. Thème de fan, sans lien officiel avec l'artiste.",
-   "version": "1.0.2",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 40,
-   "updated": "2026-12-24T19:22:13Z",
+   "updated": "2026-12-25T02:29:20Z",
    "langs": [
     "fr",
     "en"
@@ -3132,12 +3132,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-arcade",
    "name": "Thème Borne d’arcade",
    "description": "Une salle d’arcade : rouge, jaune et bleu francs, gros contours noirs, chiffres à points. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:42Z",
+   "updated": "2026-12-25T02:29:26Z",
    "langs": [
     "fr",
     "en"
@@ -3157,12 +3157,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-ardoise",
    "name": "Thème Tableau noir",
    "description": "Un vrai tableau noir d’école : traits à la craie blanche, rose et bleue, cadre en bois, traces de chiffon. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:45Z",
+   "updated": "2026-12-25T02:29:32Z",
    "langs": [
     "fr",
     "en"
@@ -3182,12 +3182,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-aurore",
    "name": "Thème Aurore boréale",
    "description": "Une nuit polaire : des voiles verts et violets ondulent dans le ciel, les cadres luisent comme la glace. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:47Z",
+   "updated": "2026-12-25T02:29:37Z",
    "langs": [
     "fr",
     "en"
@@ -3207,12 +3207,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-bonbon",
    "name": "Thème Bonbons",
    "description": "Une confiserie : rayures de sucre d’orge, coins tout ronds, couleurs acidulées, tuiles qui rebondissent. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:50Z",
+   "updated": "2026-12-25T02:29:43Z",
    "langs": [
     "fr",
     "en"
@@ -3232,12 +3232,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-cyber",
    "name": "Thème Cyberpunk",
    "description": "Néon jaune et cyan sur béton nocturne : coins coupés, bandes de danger, texte qui grésille. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 7,
-   "updated": "2026-12-24T19:22:52Z",
+   "updated": "2026-12-25T02:29:48Z",
    "langs": [
     "fr",
     "en"
@@ -3257,12 +3257,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-foret",
    "name": "Thème Forêt enchantée",
    "description": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:54Z",
+   "updated": "2026-12-25T02:29:54Z",
    "langs": [
     "fr",
     "en"
@@ -3282,12 +3282,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-givre",
    "name": "Thème Givre",
    "description": "Tout est gelé : panneaux de glace flous, givre dans les coins, éclats de neige. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:22:57Z",
+   "updated": "2026-12-25T02:29:59Z",
    "langs": [
     "fr",
     "en"
@@ -3307,12 +3307,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-grimoire",
    "name": "Thème Grimoire",
    "description": "Les boîtes de dialogue d’un jeu de rôle : double cadre doré sur parchemin sombre. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:00Z",
+   "updated": "2026-12-25T02:30:06Z",
    "langs": [
     "fr",
     "en"
@@ -3332,12 +3332,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-holo",
    "name": "Thème Hologramme",
    "description": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 10,
-   "updated": "2026-12-24T19:23:03Z",
+   "updated": "2026-12-25T02:30:12Z",
    "langs": [
     "fr",
     "en"
@@ -3357,12 +3357,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-hud",
    "name": "Thème Cockpit",
    "description": "L’affichage tête haute d’un vaisseau : coins de visée au lieu des cadres, lignes fines cyan, alertes orange. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:05Z",
+   "updated": "2026-12-25T02:30:18Z",
    "langs": [
     "fr",
     "en"
@@ -3382,12 +3382,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-jardin",
    "name": "Thème Jardin fleuri",
    "description": "Plantes et petites fleurs : une prairie au bas de l’écran, des lianes le long des barres, des fleurs aux coins des panneaux. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 10,
-   "updated": "2026-12-24T19:23:08Z",
+   "updated": "2026-12-25T02:30:24Z",
    "langs": [
     "fr",
     "en"
@@ -3407,12 +3407,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-lave",
    "name": "Thème Volcan",
    "description": "Obsidienne et lave : cadres qui rougeoient, titre en fusion, chaleur qui monte du bas de l’écran. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:10Z",
+   "updated": "2026-12-25T02:30:29Z",
    "langs": [
     "fr",
     "en"
@@ -3432,12 +3432,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-manga",
    "name": "Thème Manga",
    "description": "Noir et blanc, traits épais, ombres portées franches et trame de points. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:13Z",
+   "updated": "2026-12-25T02:30:35Z",
    "langs": [
     "fr",
     "en"
@@ -3457,12 +3457,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-neige",
    "name": "Thème Neige",
    "description": "Un soir d’hiver bien au chaud : la neige tombe doucement, et elle s’entasse sur les panneaux et les barres. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:15Z",
+   "updated": "2026-12-25T02:30:41Z",
    "langs": [
     "fr",
     "en"
@@ -3482,12 +3482,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-plan",
    "name": "Thème Plan d’architecte",
    "description": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:17Z",
+   "updated": "2026-12-25T02:30:46Z",
    "langs": [
     "fr",
     "en"
@@ -3507,12 +3507,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-poche",
    "name": "Thème Console de poche",
    "description": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:20Z",
+   "updated": "2026-12-25T02:30:52Z",
    "langs": [
     "fr",
     "en"
@@ -3532,12 +3532,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-sakura",
    "name": "Thème Sakura",
    "description": "Pastel doux, rose et vert tendre, coins ronds, sans balayage. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:22Z",
+   "updated": "2026-12-25T02:30:58Z",
    "langs": [
     "fr",
     "en"
@@ -3557,12 +3557,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-sepia",
    "name": "Thème Vieux film",
    "description": "Une pellicule des années 20 : sépia, rayures et grain qui tremblent, perforations de film autour des barres. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:25Z",
+   "updated": "2026-12-25T02:31:03Z",
    "langs": [
     "fr",
     "en"
@@ -3582,12 +3582,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-steampunk",
    "name": "Thème Steampunk",
    "description": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:27Z",
+   "updated": "2026-12-25T02:31:09Z",
    "langs": [
     "fr",
     "en"
@@ -3607,12 +3607,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-synthwave",
    "name": "Thème Synthwave",
    "description": "Coucher de soleil rétro : dégradés rose et orange, titres chromés, grille d’horizon. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:29Z",
+   "updated": "2026-12-25T02:31:15Z",
    "langs": [
     "fr",
     "en"
@@ -3632,12 +3632,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-terminal",
    "name": "Thème Terminal",
    "description": "Écran à phosphore vert : une seule police de console, du texte qui luit, un balayage marqué. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:32Z",
+   "updated": "2026-12-25T02:31:20Z",
    "langs": [
     "fr",
     "en"
@@ -3657,12 +3657,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-vapor",
    "name": "Thème Vaporwave 95",
    "description": "Un vieux bureau d’ordinateur en pastel : fenêtres en relief, barres de titre dégradées, grille rose à l’horizon. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 5,
-   "updated": "2026-12-24T19:23:35Z",
+   "updated": "2026-12-25T02:31:26Z",
    "langs": [
     "fr",
     "en"
@@ -3682,12 +3682,12 @@
    "repo": "NDesumeur/neodex-plugin-theme-verre",
    "name": "Thème Verre dépoli",
    "description": "Moderne : panneaux translucides et flous, coins arrondis, texte net. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.0.0",
+   "version": "1.1.0",
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
    "installs": 6,
-   "updated": "2026-12-24T19:23:37Z",
+   "updated": "2026-12-25T02:31:31Z",
    "langs": [
     "fr",
     "en"
