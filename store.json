@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-27T10:22:30.164Z",
+ "updated": "2026-12-28T15:23:14.271Z",
  "plugins": [
   {
    "id": "mrkazar.serveridle",
@@ -170,31 +170,6 @@
    "en": {
     "name": "Astropolis",
     "description": "A pixel-art incremental game, rebuilt from scratch: build a space city that makes credits even with NeoDex closed, zoom into its districts and their inhabitants, catch ships, parties, meteors and the merchant. Four layers that change the rules: colonies on six planets with exclusive doctrines and challenges, singularities and dark matter, then a galaxy to conquer."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.atelier",
-   "repo": "NDesumeur/neodex-plugin-atelier",
-   "name": "Atelier",
-   "description": "L'environnement de développement de NeoDex : ouvre un dossier de ton PC ou un projet de l'Atelier. Éditeur avec coloration, autocomplétion (mots-clés, extraits, API de NeoDex) et problèmes signalés pendant que tu tapes, plan du fichier, recherche dans tout le projet, historique de chaque fichier, Git (fichiers modifiés, comparaison, commit) et terminal. Aperçu web et Markdown mis à jour en tapant, console, scripts JavaScript dans un bac à sable et Python avec celui de ton PC. Modèles de plugins prêts à tester dans un cadre isolé, validation de plugin.json et export en .zip pour publier.",
-   "version": "1.4.0",
-   "category": "Programmation",
-   "approved": true,
-   "stars": 1,
-   "installs": 9,
-   "updated": "2026-11-24T16:14:05Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Workshop",
-    "description": "NeoDex's development environment: open a folder of your PC or a Workshop project. Editor with highlighting, autocomplete (keywords, snippets, NeoDex API) and problems reported as you type, file outline, search across the project, history of each file, Git (changed files, comparison, commit) and terminal. Web and Markdown previews updated as you type, console, JavaScript scripts in a sandbox and Python with your PC's own. Plugin templates ready to test in an isolated frame, plugin.json validation and .zip export to publish."
    },
    "rating": {
     "average": 0,
@@ -828,31 +803,6 @@
    }
   },
   {
-   "id": "neodex.decorfloating",
-   "repo": "NDesumeur/neodex-plugin-decor-floating",
-   "name": "Décor Îles flottantes",
-   "description": "Des îles flottantes : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.1.0",
-   "category": "Décors",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:32:36Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Floating islands decor",
-    "description": "Floating islands: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.decorfoire",
    "repo": "NDesumeur/neodex-plugin-decor-foire",
    "name": "Décor Fête foraine",
@@ -903,31 +853,6 @@
    }
   },
   {
-   "id": "neodex.decorfuji",
-   "repo": "NDesumeur/neodex-plugin-decor-fuji",
-   "name": "Décor Mont Fuji",
-   "description": "Le mont Fuji : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.1.0",
-   "category": "Décors",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:32:54Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Mount Fuji decor",
-    "description": "Mount Fuji: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.decorgalion",
    "repo": "NDesumeur/neodex-plugin-decor-galion",
    "name": "Décor Galion",
@@ -970,31 +895,6 @@
    "en": {
     "name": "Cascade decor",
     "description": "A waterfall in the jungle: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.decorlavande",
-   "repo": "NDesumeur/neodex-plugin-decor-lavande",
-   "name": "Décor Champs de lavande",
-   "description": "Des champs de lavande : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.1.0",
-   "category": "Décors",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:33:11Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Lavender fields decor",
-    "description": "Lavender fields: a pixel art decor for NeoDex's background, moving gently behind your windows."
    },
    "rating": {
     "average": 0,
@@ -1070,31 +970,6 @@
    "en": {
     "name": "Mars decor",
     "description": "The planet Mars: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.decormountains",
-   "repo": "NDesumeur/neodex-plugin-decor-mountains",
-   "name": "Décor Crépuscule",
-   "description": "Des montagnes au crépuscule : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.1.0",
-   "category": "Décors",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:33:34Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Dusk decor",
-    "description": "Mountains at dusk: a pixel art decor for NeoDex's background, moving gently behind your windows."
    },
    "rating": {
     "average": 0,
@@ -1264,38 +1139,9 @@
    "installs": 10,
    "updated": "2026-12-25T02:34:13Z",
    "langs": [
-    "fr",
-    "en"
+    "fr"
    ],
-   "en": {
-    "name": "Rooftops at night decor",
-    "description": "The rooftops of a city at night: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.decorsakura",
-   "repo": "NDesumeur/neodex-plugin-decor-sakura",
-   "name": "Décor Cerisiers",
-   "description": "Des cerisiers en fleurs : un décor en pixel art pour le fond de NeoDex, qui bouge doucement derrière tes fenêtres.",
-   "version": "1.1.0",
-   "category": "Décors",
-   "approved": true,
-   "stars": 0,
-   "installs": 6,
-   "updated": "2026-12-25T02:34:19Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Cherry trees decor",
-    "description": "Cherry trees in bloom: a pixel art decor for NeoDex's background, moving gently behind your windows."
-   },
+   "en": null,
    "rating": {
     "average": 0,
     "count": 0,
@@ -1520,31 +1366,6 @@
    "en": {
     "name": "Space defense",
     "description": "Tower defence: place and upgrade 9 towers (laser, plasma, frost, tesla, missiles, rail, acid, nova, relay), each with a choice of two specialisations at level 3, along the route to stop waves of enemies that split, armour up, regenerate or ignore slowing, with a mothership every 10 waves. 30 maps, 4 difficulties, a medal at wave 50, and bonus crystals when you call the wave early. Glowing route with arrows showing which way the enemies go, fullscreen."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.discord",
-   "repo": "NDesumeur/neodex-plugin-discord",
-   "name": "Discord",
-   "description": "Discord dans un onglet de NeoDex : l'application web officielle, avec serveurs, messages privés, appels et partage d'écran. Tu te connectes une fois, les messages privés et mentions non lus s'affichent sur l'onglet et sur l'icône de la barre de gauche, même onglet fermé, avec une notification à chaque nouveau message, les notifications passent par les autorisations des sites, et les couleurs suivent ton thème (désactivable dans Paramètres → Apparence). NeoDex ne lit rien de ton compte.",
-   "version": "1.1.0",
-   "category": "Loisirs et actus",
-   "approved": true,
-   "stars": 1,
-   "installs": 11,
-   "updated": "2026-11-16T16:43:11Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Discord",
-    "description": "Discord in a NeoDex tab: the official web app, with servers, direct messages, calls and screen sharing. You sign in once, unread private messages and mentions show on the tab and on the icon of the left bar, even with the tab closed, with a notification for each new message, notifications go through site permissions, and the colours follow your theme (can be turned off in Settings → Appearance). NeoDex reads nothing from your account."
    },
    "rating": {
     "average": 0,
@@ -1803,31 +1624,6 @@
    }
   },
   {
-   "id": "neodex.gifstickers",
-   "repo": "NDesumeur/neodex-plugin-gif-stickers",
-   "name": "GIF & stickers",
-   "description": "Ta bibliothèque de GIF animés et d'images : ajoute-les depuis ton PC, un lien ou une page Giphy, ou colle-les, puis copie-les en un clic pour les coller dans Discord, WhatsApp ou un mail, toujours animés. Favoris, récents, collections par mots-clés, recherche et stickers NeoDex fournis, synchronisés entre tes PC. S'adapte à la taille de l'écran (vignettes et colonne des collections qui suivent la fenêtre) ; une bibliothèque vide affiche de nouveau l'aide au lieu de « Rien ne correspond ».",
-   "version": "1.2.0",
-   "category": "Dessin et vidéo",
-   "approved": true,
-   "stars": 1,
-   "installs": 11,
-   "updated": "2026-11-24T16:13:46Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "GIFs & stickers",
-    "description": "Your library of animated GIFs and images: add them from your PC, a link or a Giphy page, or paste them, then copy them in one click to paste into Discord, WhatsApp or an email, still animated. Favourites, recent, keyword collections, search and the bundled NeoDex stickers, synced between your PCs. Fits the screen size (thumbnails and collections column follow the window); an empty library shows the help again instead of “Nothing matches”."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.graphix",
    "repo": "NDesumeur/neodex-plugin-graphix",
    "name": "Graphix",
@@ -2078,31 +1874,6 @@
    }
   },
   {
-   "id": "neodex.motion",
-   "repo": "NDesumeur/neodex-plugin-motion",
-   "name": "Motion",
-   "description": "L'animateur : formes, textes et images animés par images clés sur une timeline (position, échelle, rotation, opacité, flou, couleur), 12 effets tout prêts, accélérations réglables, export en vidéo WebM, en HTML/CSS ou en PNG. Et l'éditeur de courbes : Bézier ou ressort, comparées côte à côte, CSS prêt à copier. Timeline plus grande (rangées, règle, noms et images clés plus faciles à viser), textes plus grands, et la scène grandit avec l'écran tout en laissant voir la timeline.",
-   "version": "1.2.0",
-   "category": "Dessin et vidéo",
-   "approved": true,
-   "stars": 1,
-   "installs": 9,
-   "updated": "2026-11-24T16:12:47Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Motion",
-    "description": "The animator: shapes, texts and images animated with keyframes on a timeline (position, scale, rotation, opacity, blur, color), 12 ready-made effects, adjustable easing, export as WebM video, HTML/CSS or PNG. And the curve editor: Bézier or spring, compared side by side, CSS ready to copy. Bigger timeline (rows, ruler, names and keyframes easier to hit), bigger text, and the stage grows with the screen while keeping the timeline in view."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.motsmeles",
    "repo": "NDesumeur/neodex-plugin-mots-meles",
    "name": "Mots mêlés",
@@ -2245,31 +2016,6 @@
    "en": {
     "name": "NeoMe",
     "description": "Your companion: it lives on the home page and walks along the taskbar. Cuddles on click, tickles on double-click, a right-click menu to feed it, play ball (combo and record), put it to bed or rename it. Belly, joy and energy drop over time; it sleeps at night, dances to your music and levels up with every bit of attention. Fits the screen size: the big NeoMe grows with the window without going past its height; the empty wardrobe no longer shows. Three games of the day, one round each per day for a little XP: No Shadow (push crates and lanterns to stay in the shadows), Midnight Waves (mirrors to wake the creatures in order) and Hatching (roll the shell through a night garden). Its 17 auras (some shift colour or breathe) unlock as it levels up. New: never a chore. Time alone never makes it sad, it gently asks for food, and when you come back after a long absence, it throws a party."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.neotable",
-   "repo": "NDesumeur/neodex-plugin-neotable",
-   "name": "NeoTable",
-   "description": "37 jeux de société en pixel art, contre l’ordinateur, à plusieurs sur le même PC ou entre amis. Un seul salon pour tous les jeux : ouvre-le, donne le code, et enchaînez les parties jusqu’à 8. Stratégie : Échecs, Dames, Puissance 4, Reversi, Gomoku, Go, Hex, Moulin, Awalé, Dames chinoises, Bousculade, Bataille navale, Couloirs, Shogi, Conquête. Dés et parcours : Backgammon, Petits chevaux, Serpents et échelles, Yams, Dix mille, Dés menteurs, Le Grand Quartier, Dominos, Paires. Cartes : Réussite, Président, Dame de pique, Belote, Huit américain, Menteur, Rami, Tarot, Poker avec des jetons pour de faux. Ambiance, entre amis : Dessine et devine, Téléphone dessiné, Le mot interdit, L’intrus. Chaque jeu a son décor. Chaque jeu a ses adversaires, classés par Elo du débutant au plus fort, et ton propre Elo suit tes parties. L’ordinateur prend aussi les places libres. Si l’hôte part, la partie continue. Ta partie contre l’ordinateur est gardée, et ta progression est synchronisée.",
-   "version": "1.0.0",
-   "category": "Jeux · Cartes et plateau",
-   "approved": true,
-   "stars": 0,
-   "installs": 2,
-   "updated": "2026-12-24T19:21:25Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "NeoTable",
-    "description": "37 pixel-art board games, against the computer, with several people on one PC, or with friends. One room for every game: open it, share the code, and play game after game with up to 8 people. Strategy: Chess, Draughts, Four in a Row, Reversi, Gomoku, Go, Hex, Mill, Oware, Chinese Checkers, Bousculade, Battleship, Corridors, Shogi, Conquest. Dice and race: Backgammon, Ludo, Snakes & Ladders, Yahtzee, Ten Thousand, Liar’s Dice, The Big District, Dominoes, Pairs. Cards: Solitaire, President, Hearts, Belote, Crazy Eights, Liar, Rummy, French Tarot, Poker with pretend chips. Party, with friends: Draw and Guess, Drawing Telephone, The Forbidden Word, The Odd One Out. Every game has its own scenery. Every game has its own opponents, rated by Elo from beginner to strongest, and your own Elo follows your games. The computer also takes the empty seats. If the host leaves, the game goes on. Your game against the computer is saved, and your progress is synced."
    },
    "rating": {
     "average": 0,
@@ -2639,13 +2385,9 @@
    "installs": 5,
    "updated": "2026-12-24T19:22:06Z",
    "langs": [
-    "fr",
-    "en"
+    "fr"
    ],
-   "en": {
-    "name": "Zingi Sports",
-    "description": "Thirteen one-on-one 3D sports: tennis, boxing, bowling, penalties, archery, 100 m, golf, baseball, swimming, clay shooting, pool, pétanque and basketball. Against the CPU, two players on the same PC or with friends online. A 20-tournament season with a world ranking, rivals and sponsors, cups, 65 challenges and a locker room to unlock. Day, night under floodlights, or rain."
-   },
+   "en": null,
    "rating": {
     "average": 0,
     "count": 0,
@@ -2670,31 +2412,6 @@
    "en": {
     "name": "Clipboard",
     "description": "The history of everything you copy in Windows, text and images, even with NeoDex in the background. Ctrl+Alt+H opens a small list over the app you are in: type to search, Enter pastes right away, always without formatting. Search, pinned items that never go away, duplicates moved to the top, pause and clear. The last 200 texts and 40 images are kept on your PC, and passwords copied from a password manager are never saved."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.prixjeux",
-   "repo": "NDesumeur/neodex-plugin-prixjeux",
-   "name": "Prix des jeux",
-   "description": "Les jeux offerts sur l'Epic Games Store cette semaine et la suivante, et ailleurs (GOG, Steam, Prime Gaming), les promos du moment sur Steam, GOG (en euros) et Humble (en dollars), et ta liste de jeux Steam et GOG à surveiller avec un prix cible, à remplir d'un clic depuis les promos. La liste est vérifiée toutes les 3 heures, même onglet fermé : une notification arrive quand un jeu passe sous ton prix ou qu'un nouveau jeu gratuit sort. Textes plus grands.",
-   "version": "1.2.0",
-   "category": "Loisirs et actus",
-   "approved": true,
-   "stars": 1,
-   "installs": 12,
-   "updated": "2026-11-24T16:12:10Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Game prices",
-    "description": "The games given away on the Epic Games Store this week and next, and elsewhere (GOG, Steam, Prime Gaming), current deals on Steam, GOG (in euros) and Humble (in dollars), and your list of Steam and GOG games to watch with a target price, filled with one click from the deals. The list is checked every 3 hours, even with the tab closed: a notification arrives when a game drops below your price or a new free game comes out. Bigger text."
    },
    "rating": {
     "average": 0,
@@ -2903,31 +2620,6 @@
    }
   },
   {
-   "id": "neodex.soldes",
-   "repo": "NDesumeur/neodex-plugin-soldes",
-   "name": "Soldes",
-   "description": "Colle le lien d'un produit en ligne, ou clique « SURVEILLER CE PRIX » dans la barre d'adresse de NeoDex sur la page du produit : NeoDex relève son prix toutes les 6 heures, trace sa courbe et te prévient quand il baisse ou passe sous ton prix cible. Pour un site qui bloque, le bouton relève le prix de la page affichée, ou tu le notes à la main.",
-   "version": "1.1.0",
-   "category": "Vie pratique",
-   "approved": true,
-   "stars": 1,
-   "installs": 5,
-   "updated": "2026-11-24T16:15:14Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Sales",
-    "description": "Paste the link of a product online, or click “WATCH THIS PRICE” in the NeoDex address bar on the product page: NeoDex checks its price every 6 hours, draws its curve and tells you when it drops or goes below your target price. For a site that blocks, the button reads the price of the page you see, or you note it by hand."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.sortiesanime",
    "repo": "NDesumeur/neodex-plugin-sorties-anime",
    "name": "Sorties anime",
@@ -3128,31 +2820,6 @@
    }
   },
   {
-   "id": "neodex.themearcade",
-   "repo": "NDesumeur/neodex-plugin-theme-arcade",
-   "name": "Thème Borne d’arcade",
-   "description": "Une salle d’arcade : rouge, jaune et bleu francs, gros contours noirs, chiffres à points. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:29:26Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Arcade cabinet theme",
-    "description": "An arcade room: bold red, yellow and blue, thick black outlines, dot digits. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.themeardoise",
    "repo": "NDesumeur/neodex-plugin-theme-ardoise",
    "name": "Thème Tableau noir",
@@ -3203,31 +2870,6 @@
    }
   },
   {
-   "id": "neodex.themebonbon",
-   "repo": "NDesumeur/neodex-plugin-theme-bonbon",
-   "name": "Thème Bonbons",
-   "description": "Une confiserie : rayures de sucre d’orge, coins tout ronds, couleurs acidulées, tuiles qui rebondissent. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:29:43Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Sweets theme",
-    "description": "A sweet shop: candy-cane stripes, very round corners, tangy colours, bouncing tiles. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.themecyber",
    "repo": "NDesumeur/neodex-plugin-theme-cyber",
    "name": "Thème Cyberpunk",
@@ -3245,31 +2887,6 @@
    "en": {
     "name": "Cyberpunk theme",
     "description": "Yellow and cyan neon on night concrete: cut corners, hazard stripes, crackling text. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.themeforet",
-   "repo": "NDesumeur/neodex-plugin-theme-foret",
-   "name": "Thème Forêt enchantée",
-   "description": "Mousse et bois : cadres en bois arrondis, lueurs de lucioles, vert profond. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:29:54Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Enchanted forest theme",
-    "description": "Moss and wood: rounded wooden frames, firefly glows, deep green. A colour and frame theme for NeoDex."
    },
    "rating": {
     "average": 0,
@@ -3320,56 +2937,6 @@
    "en": {
     "name": "Grimoire theme",
     "description": "The dialog boxes of a role-playing game: a double golden frame on dark parchment. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.themeholo",
-   "repo": "NDesumeur/neodex-plugin-theme-holo",
-   "name": "Thème Hologramme",
-   "description": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 10,
-   "updated": "2026-12-25T02:30:12Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Hologram theme",
-    "description": "Iridescent reflections that change colour: rainbow frames, a holographic title that waves. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.themehud",
-   "repo": "NDesumeur/neodex-plugin-theme-hud",
-   "name": "Thème Cockpit",
-   "description": "L’affichage tête haute d’un vaisseau : coins de visée au lieu des cadres, lignes fines cyan, alertes orange. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:30:18Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Cockpit theme",
-    "description": "A spaceship’s head-up display: aiming corners instead of frames, thin cyan lines, orange alerts. A colour and frame theme for NeoDex."
    },
    "rating": {
     "average": 0,
@@ -3503,31 +3070,6 @@
    }
   },
   {
-   "id": "neodex.themepoche",
-   "repo": "NDesumeur/neodex-plugin-theme-poche",
-   "name": "Thème Console de poche",
-   "description": "Les verts d’un écran LCD de console portable, de gros pixels et une trame de points. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 6,
-   "updated": "2026-12-25T02:30:52Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Handheld console theme",
-    "description": "The greens of a handheld console’s LCD screen, big pixels and a dot grid. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.themesakura",
    "repo": "NDesumeur/neodex-plugin-theme-sakura",
    "name": "Thème Sakura",
@@ -3570,31 +3112,6 @@
    "en": {
     "name": "Old film theme",
     "description": "A 1920s film reel: sepia, shaking scratches and grain, film perforations around the bars. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.themesteampunk",
-   "repo": "NDesumeur/neodex-plugin-theme-steampunk",
-   "name": "Thème Steampunk",
-   "description": "Laiton, cuivre et rivets : des engrenages aux coins des panneaux, des barres en métal riveté. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 6,
-   "updated": "2026-12-25T02:31:09Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Steampunk theme",
-    "description": "Brass, copper and rivets: gears in the panel corners, riveted metal bars. A colour and frame theme for NeoDex."
    },
    "rating": {
     "average": 0,
@@ -3653,31 +3170,6 @@
    }
   },
   {
-   "id": "neodex.themevapor",
-   "repo": "NDesumeur/neodex-plugin-theme-vapor",
-   "name": "Thème Vaporwave 95",
-   "description": "Un vieux bureau d’ordinateur en pastel : fenêtres en relief, barres de titre dégradées, grille rose à l’horizon. Un thème de couleurs et de cadres pour NeoDex.",
-   "version": "1.1.0",
-   "category": "Thèmes",
-   "approved": true,
-   "stars": 0,
-   "installs": 5,
-   "updated": "2026-12-25T02:31:26Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Vaporwave 95 theme",
-    "description": "An old computer desktop in pastel: raised windows, gradient title bars, pink grid on the horizon. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
    "id": "neodex.themeverre",
    "repo": "NDesumeur/neodex-plugin-theme-verre",
    "name": "Thème Verre dépoli",
@@ -3695,31 +3187,6 @@
    "en": {
     "name": "Frosted glass theme",
     "description": "Modern: translucent blurred panels, rounded corners, crisp text. A colour and frame theme for NeoDex."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.tilemap",
-   "repo": "NDesumeur/neodex-plugin-tilemap",
-   "name": "Tilemap",
-   "description": "Dessine des cartes en tuiles 16×16 pour tes jeux 2D : 32 tuiles en pixel art (sol, eau, murs, arbres, coffres, portes…), deux calques, crayon, remplissage, rectangle, gomme, pipette et annulation. Exporte en PNG ou au format Tiled (.tmj et sa planche de tuiles), lisible par Tiled, Godot, Phaser ou LDtk. Trois nouveaux jeux de tuiles (grotte, ville, neige : 26 tuiles de plus) et un tri de la palette par jeu ; la colonne d'outils et la carte suivent la taille de l'écran.",
-   "version": "1.2.0",
-   "category": "Dessin et vidéo",
-   "approved": true,
-   "stars": 1,
-   "installs": 8,
-   "updated": "2026-11-24T16:13:34Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Tilemap",
-    "description": "Draw 16×16 tile maps for your 2D games: 32 pixel art tiles (ground, water, walls, trees, chests, doors…), two layers, pencil, fill, rectangle, eraser, picker and undo. Export to PNG or Tiled format (.tmj and its tileset), readable by Tiled, Godot, Phaser or LDtk. Three new tile sets (cave, town, snow: 26 more tiles) and a palette filter by set; the tool column and the map follow the screen size."
    },
    "rating": {
     "average": 0,
@@ -3795,31 +3262,6 @@
    "en": {
     "name": "TypeNova",
     "description": "The space typing game: words fly across the screen, type them before they reach your rocket. Five difficulty levels, combos, golden words and power-ups, game modifiers, a tutorial and a game guide. Fight the NEXUS-7 boss in keyboard duels, discover the story, and level up to unlock rocket skins, cursors, themes, typing sounds and 94 achievements. Profile, records and history of your games; 16 fonts and 4 languages (French, English, Spanish, German)."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.unites",
-   "repo": "NDesumeur/neodex-plugin-unites",
-   "name": "Unités",
-   "description": "Un convertisseur d'unités en 19 catégories : longueur, masse, volume, surface, temps, vitesse, température, pression, énergie, puissance, données, débit internet, consommation, cuisine, pointure, monnaies et plus. La valeur s'affiche dans l'unité choisie et dans toutes les autres à la fois ; 31 devises aux taux du jour de la Banque centrale européenne. Textes et tableau plus grands, onglets des catégories qui passent à la ligne sans se chevaucher, colonnes selon la taille de l'écran.",
-   "version": "1.4.0",
-   "category": "Outils",
-   "approved": true,
-   "stars": 1,
-   "installs": 13,
-   "updated": "2026-11-24T16:14:51Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Units",
-    "description": "A unit converter in 19 categories: length, mass, volume, area, time, speed, temperature, pressure, energy, power, data, internet speed, fuel consumption, cooking, shoe size, currencies and more. The value is shown in the chosen unit and in all the others at once; 31 currencies at the European Central Bank's daily rates. Larger text and table, category tabs that wrap without overlapping, columns sized to the screen."
    },
    "rating": {
     "average": 0,
