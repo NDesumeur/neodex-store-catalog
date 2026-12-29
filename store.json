@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-29T05:31:19.976Z",
+ "updated": "2026-12-29T20:23:15.912Z",
  "plugins": [
   {
    "id": "mrkazar.puresnipeur",
@@ -370,31 +370,6 @@
    "en": {
     "name": "Calculator",
     "description": "A scientific calculator: type a whole expression on the keyboard or click the keys, and the result shows live. Precedence and parentheses, powers, factorial, percent, trigonometry in degrees or radians, logarithms, roots, π, e, Ans and implicit multiplication (2π). The last 50 calculations stay in a history; click a result to reuse it."
-   },
-   "rating": {
-    "average": 0,
-    "count": 0,
-    "list": []
-   }
-  },
-  {
-   "id": "neodex.capsule",
-   "repo": "NDesumeur/neodex-plugin-capsule",
-   "name": "Capsule temporelle",
-   "description": "Écris un message à toi-même et scelle-le : il ne s'ouvre qu'à la date choisie, dans un mois, un an ou dix ans. NeoDex te prévient le jour venu. Les capsules sont enterrées dans un petit jardin en pixel art, et celles qui sont prêtes brillent. Tu peux y joindre une photo ou un son, et le jardin change avec les saisons.",
-   "version": "1.2.0",
-   "category": "Vie pratique",
-   "approved": true,
-   "stars": 1,
-   "installs": 5,
-   "updated": "2026-11-24T16:14:20Z",
-   "langs": [
-    "fr",
-    "en"
-   ],
-   "en": {
-    "name": "Time Capsule",
-    "description": "Write a message to yourself and seal it: it only opens on the date you pick, in a month, a year or ten years. NeoDex lets you know when the day comes. Capsules are buried in a little pixel art garden, and the ready ones glow. You can attach a photo or a sound, and the garden changes with the seasons."
    },
    "rating": {
     "average": 0,
