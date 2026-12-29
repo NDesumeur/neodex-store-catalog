@@ -1,7 +1,32 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-28T16:23:19.504Z",
+ "updated": "2026-12-29T05:31:19.976Z",
  "plugins": [
+  {
+   "id": "mrkazar.puresnipeur",
+   "repo": "MrKazar/neodex-plugin-puresnipeur",
+   "name": "Pure Snipeur",
+   "description": "Un toit, une balle, et le vent. Remonte le réseau de la Marée Rouge à travers Port-Basalte : 16 contrats, 12 défis, 7 armes, 8 types de munitions, et une caméra qui suit la balle au ralenti. Jeu de tireur d'élite en 3D, souris et clavier.",
+   "version": "1.40.1",
+   "category": "Jeux",
+   "approved": false,
+   "stars": 1,
+   "installs": 0,
+   "updated": "2026-12-29T05:17:11Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Pure Snipeur",
+    "description": "One rooftop, one bullet, and the wind. Track the Red Tide network across Port-Basalte: 16 contracts, 12 challenges, 7 weapons, 8 types of ammunition, and a camera that follows the bullet in slow motion. A 3D sniper game for mouse and keyboard. The game itself is in French."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
   {
    "id": "mrkazar.serveridle",
    "repo": "MrKazar/neodex-plugin-serveridle",
