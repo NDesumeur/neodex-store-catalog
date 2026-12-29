@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-29T21:22:37.722Z",
+ "updated": "2026-12-29T22:21:54.411Z",
  "plugins": [
   {
    "id": "mrkazar.puresnipeur",
@@ -89,9 +89,13 @@
    "installs": 11,
    "updated": "2026-11-16T04:15:24Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "AlgoFlow",
+    "description": "Watch algorithms work, step by step: 8 sorts (bubble, insertion, selection, merge, quick, heap, Shell, counting), 2 searches (linear, binary) and 4 graph traversals on a grid you draw (breadth-first, depth-first, Dijkstra, A*) with walls, mud and mazes. The pseudo-code lights up line by line, comparisons and writes are counted, and you step forward, back or change the speed at will. New: a race between two sorts on the same array."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -260,9 +264,13 @@
    "installs": 9,
    "updated": "2026-11-24T16:12:27Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "BitTune",
+    "description": "Compose chiptune music: 5 voices (two squares, triangle, noise with 6 drums, sawtooth), 8 patterns of 32 steps over 3 octaves, per-note effects (vibrato, arpeggios, slides, staccato, volume), panning, echo, swing, scales, mute and solo. Playback with an oscilloscope, WAV and MIDI export, songs to save and 3 examples."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -556,9 +564,13 @@
    "installs": 11,
    "updated": "2026-11-24T16:13:40Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "Colors",
+    "description": "The colour tool: an eyedropper that picks a colour anywhere on the screen, its HEX, RGB, HSL, CMYK and CSS codes to copy, harmonies (complementary, analogous, triad, square, shades), the WCAG contrast of text on a background, and palettes to create, extract from an image, copy as CSS or export, synced between your PCs. Fits the screen size: swatches, preview and harmony names follow the window, one column on a narrow screen."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -1552,9 +1564,13 @@
    "installs": 11,
    "updated": "2026-11-16T16:43:11Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "Discord",
+    "description": "Discord in a NeoDex tab: the official web app, with servers, direct messages, calls and screen sharing. You sign in once, unread private messages and mentions show on the tab and on the icon of the left bar, even with the tab closed, with a notification for each new message, notifications go through site permissions, and the colours follow your theme (can be turned off in Settings → Appearance). NeoDex reads nothing from your account."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -1848,9 +1864,13 @@
    "installs": 10,
    "updated": "2026-11-16T04:48:54Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "Graphix",
+    "description": "Plot up to 6 functions and change their parameters live: sliders a, b and c, animated time t, natural writing (2x, x², |x|, sin x, 2.5). Move around with the mouse, zoom with the wheel, read values on hover, show derivatives, and find zeros, minimums, maximums and intersections in the visible area. Table of values and PNG export. Sequences (with n, or recursive « u0 ; formula »), scatter plots with their trend line, shaded area under the curve with the integral, and 3D surfaces z = f(x, y) you rotate with the mouse. The layout follows the screen size."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -2069,9 +2089,13 @@
    "installs": 11,
    "updated": "2026-12-24T19:22:00Z",
    "langs": [
-    "fr"
+    "fr",
+    "en"
    ],
-   "en": null,
+   "en": {
+    "name": "Update",
+    "description": "System plugin: your NeoDex and Electron versions, the installation type, on-demand update checks, download with a progress bar then restart in one click (signature checked before installing), release notes, and the list of plugins with a new version in the NeoStore. Fits the screen size: on big screens the version and plugin updates sit side by side, bigger text; the list of plugins to update no longer vanishes on first display. If a version gives you trouble, go back to one of the 5 previous ones in one click (signed and checked, data kept)."
+   },
    "rating": {
     "average": 0,
     "count": 0,
@@ -2729,6 +2753,31 @@
    }
   },
   {
+   "id": "neodex.quatuor",
+   "repo": "NDesumeur/neodex-plugin-quatuor",
+   "name": "Quatuor",
+   "description": "Jeu de mots : seize mots cachent quatre groupes de quatre. Trouve ce qui les relie, des fruits rouges aux mots qui suivent « coup de » en passant par les pays cachés dans un mot. Quatre-vingts grilles écrites à la main, avec des pièges : des mots qui semblent aller dans deux groupes. Quatre erreurs permises. Grilles réussies et sans faute. Plein écran et jeu à la taille de l'écran. Jeu de mots : seize mots cachent quatre groupes de quatre. Trouve ce qui les relie, des fruits rouges aux mots qui suivent « coup de » en passant par les pays cachés dans un mot. Quatre-vingts grilles écrites à la main avec des pièges, une grille du jour avec sa série, et des grilles surprises sans fin tirées d'une banque de près de 400 groupes, du jaune (simple) au violet (retors). Quatre erreurs permises. Plein écran et jeu à la taille de l'écran.",
+   "version": "1.4.0",
+   "category": "Jeux · Mots",
+   "approved": true,
+   "stars": 1,
+   "installs": 9,
+   "updated": "2026-11-25T17:27:06Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Quartet",
+    "description": "Word game in French: sixteen words hide four groups of four. Find what links them, from red fruits to words that follow « coup de » and countries hidden inside a word. Eighty handwritten grids, with traps: words that seem to fit two groups. Four mistakes allowed. Grids solved and perfect grids. Full screen and a game that fits the screen. Word game: sixteen words hide four groups of four. Find what links them, from red fruits to words that follow « coup de » and countries hidden in a word. Eighty handwritten grids with traps, a daily grid with its streak, and endless surprise grids drawn from a bank of nearly 400 groups, from yellow (easy) to purple (tricky). Four mistakes allowed. Full screen and sized to your screen."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
    "id": "neodex.radio",
    "repo": "NDesumeur/neodex-plugin-radio",
    "name": "Radio",
@@ -2771,6 +2820,31 @@
    "en": {
     "name": "Radio Ado",
     "description": "A real radio that only plays songs by Ado, taken from her official YouTube channel: her own songs, her covers (歌ってみた) and new releases as soon as they come out. You don't pick: everyone hears the same song at the same moment, like on the radio. What plays next with its time, your favourites and when they play next, with each song's cover art and a spectrum that follows the music. The sound keeps playing when you switch tabs, turns on from its widget on the home page, and Radio Ado is also a station in the Radio app."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
+   "id": "neodex.ramaltman",
+   "repo": "NDesumeur/neodex-plugin-ramaltman",
+   "name": "Ram Altman",
+   "description": "Ram Altman, un jeu d'horreur et de survie : veilleur de nuit chez Brockman & Fils, tu gardes la Barrette, 64 Go de mémoire, de minuit à 6 h, face au robot qui se fait appeler Ram Altman. Caméras, portes, lumières, trappe et un courant qui s'épuise. 6 nuits, une histoire à reconstituer, deux fins, une nuit cachée. Textes en français ou en anglais, voix en anglais, toujours sous-titrées. Dessiné au pinceau, pas en pixels. Une galerie des personnages, 14 succès à débloquer, et le plein écran (touche F).",
+   "version": "1.3.0",
+   "category": "Jeux · Action et aventure",
+   "approved": true,
+   "stars": 1,
+   "installs": 6,
+   "updated": "2026-11-25T17:27:12Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Ram Altman",
+    "description": "Ram Altman, a survival horror game: night watchman at Brockman & Sons, you guard the Stick, 64 GB of memory, from midnight to 6 AM, against the robot that calls itself Ram Altman. Cameras, doors, lights, a hatch and power that runs out. 6 nights, a story to piece together, two endings, a hidden night. Text in English or French, voices in English, always subtitled. Hand-painted, not pixel art. A character gallery, 14 achievements to unlock, and full screen (F key)."
    },
    "rating": {
     "average": 0,
@@ -2971,6 +3045,31 @@
    "en": {
     "name": "My PC",
     "description": "Find out what is slowing your PC down. The overview checks the processor, memory, disks, graphics card, startup and connection, then tells you in plain words what is wrong, with a button to act on it. The drawn case lives with your measurements: fans, memory sticks and disks move with the load. Also: charts of the last 5 minutes, open programs explained in plain words and ready to close, what each NeoDex plugin uses, the programs launched at startup, a connection test all the way to the game server, a log of Internet outages for your provider, and saved Wi-Fi networks. Brings together System, Network, Processes and Startup."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
+   "id": "neodex.terminal",
+   "repo": "NDesumeur/neodex-plugin-terminal",
+   "name": "Terminal",
+   "description": "Un vrai terminal dans un onglet de NeoDex : PowerShell, PowerShell 7, Invite de commandes, Git Bash ou WSL (selon ce qui est installé), avec les couleurs, l'invite et l'historique du shell lui-même ; les programmes plein écran comme vim, htop ou ssh marchent. Plusieurs terminaux en onglets (bouton +, Ctrl+Maj+T, Ctrl+Maj+W pour fermer), la taille suit la fenêtre, Ctrl+C copie quand du texte est choisi et Ctrl+V colle. Rien n'est enregistré. Demande NeoDex 3.4.2 ; avant, ou si la pseudo-console de Windows manque, l'ancien terminal ligne par ligne prend le relais.",
+   "version": "1.3.0",
+   "category": "Mon PC",
+   "approved": true,
+   "stars": 1,
+   "installs": 11,
+   "updated": "2026-11-24T16:17:17Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Terminal",
+    "description": "A real terminal in a NeoDex tab: PowerShell, PowerShell 7, Command Prompt, Git Bash or WSL (whichever are installed), with the shell's own colors, prompt and history; full-screen programs like vim, htop or ssh work. Several terminals in tabs (+ button, Ctrl+Shift+T, Ctrl+Shift+W to close), the size follows the window, Ctrl+C copies when text is selected and Ctrl+V pastes. Nothing is saved. Needs NeoDex 3.4.2; before that, or if the Windows pseudo console is missing, the old line-by-line terminal takes over."
    },
    "rating": {
     "average": 0,
@@ -3646,6 +3745,31 @@
    "en": {
     "name": "Tilemap",
     "description": "Draw 16×16 tile maps for your 2D games: 32 pixel art tiles (ground, water, walls, trees, chests, doors…), two layers, pencil, fill, rectangle, eraser, picker and undo. Export to PNG or Tiled format (.tmj and its tileset), readable by Tiled, Godot, Phaser or LDtk. Three new tile sets (cave, town, snow: 26 more tiles) and a palette filter by set; the tool column and the map follow the screen size."
+   },
+   "rating": {
+    "average": 0,
+    "count": 0,
+    "list": []
+   }
+  },
+  {
+   "id": "neodex.traducteur",
+   "repo": "NDesumeur/neodex-plugin-traducteur",
+   "name": "Traducteur",
+   "description": "Traduit pendant que tu écris, entre 16 langues (français, anglais, espagnol, allemand, japonais, chinois, arabe…), avec la détection automatique de la langue de départ, un bouton pour inverser le sens et la copie en un clic. Les longs textes sont découpés aux fins de phrases. Service MyMemory, gratuit et sans compte (environ 5 000 caractères par jour) ; rien n'est enregistré. Zones de texte plus grandes, à la hauteur de la fenêtre, et textes agrandis ; sur un écran étroit, les deux zones passent l'une sous l'autre.",
+   "version": "1.4.0",
+   "category": "Bureautique",
+   "approved": true,
+   "stars": 1,
+   "installs": 15,
+   "updated": "2026-11-24T16:14:57Z",
+   "langs": [
+    "fr",
+    "en"
+   ],
+   "en": {
+    "name": "Translator",
+    "description": "Translates as you type, between 16 languages (French, English, Spanish, German, Japanese, Chinese, Arabic…), with automatic detection of the source language, a button to swap direction and one-click copy. Long texts are split at sentence ends. MyMemory service, free and with no account (about 5,000 characters a day); nothing is stored. Larger text areas that fill the window height, and bigger text; on a narrow screen, the two areas stack."
    },
    "rating": {
     "average": 0,
