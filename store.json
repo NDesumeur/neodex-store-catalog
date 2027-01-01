@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2026-12-31T23:22:31.529Z",
+ "updated": "2027-01-01T00:42:59.299Z",
  "plugins": [
   {
    "id": "mrkazar.puresnipeur",
@@ -3211,7 +3211,7 @@
    "category": "Thèmes",
    "approved": true,
    "stars": 0,
-   "installs": 0,
+   "installs": 5,
    "updated": "2026-12-25T02:29:37Z",
    "langs": [
     "fr",
