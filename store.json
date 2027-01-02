@@ -1,6 +1,6 @@
 {
  "storeVersion": 1,
- "updated": "2027-01-01T00:42:59.299Z",
+ "updated": "2027-01-02T04:23:25.314Z",
  "plugins": [
   {
    "id": "mrkazar.puresnipeur",
@@ -2436,7 +2436,7 @@
    "category": "Jeux · Sport et course",
    "approved": true,
    "stars": 1,
-   "installs": 9,
+   "installs": 10,
    "updated": "2026-12-03T13:25:12Z",
    "langs": [
     "fr",
